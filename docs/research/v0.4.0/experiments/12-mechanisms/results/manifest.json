@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "c7ccc739a30d09c0e82f5c0348bfe96e5fd174a2c258959d5db8d8a8f16c13e8",
+  "archive_bytes": 152587,
+  "file_count": 831,
+  "canonical_audit": {
+    "status": "consistent public evidence; not provider authentication or independent intent adjudication",
+    "mechanism_queries": 52,
+    "governance_queries": 110,
+    "actual_applies": 3,
+    "expected_gate_refusals": 3,
+    "receipt_count": 88,
+    "held_out_access": false,
+    "llm_calls": 0
+  },
+  "disposition": {
+    "classification": "public exploratory engineering only; all outcomes retained",
+    "base_commit": "9b715e343cefa2ef82f962d6435d0eff5ac732be",
+    "canonical_runs": [
+      "mechanism-run-final",
+      "governance-run-2"
+    ],
+    "attempts": {
+      "mechanism-run-1": "28 queries completed; initial public probes before serialization prototypes",
+      "mechanism-run-2": "28 queries completed then byte-equality assertion failed because reconstructed definition order differed; raw inputs/output and driver snapshot preserved",
+      "mechanism-run-3": "52 queries completed after dependency-order fix; final version additionally reads serialized profile/manifest from disk",
+      "mechanism-run-final": "52 queries completed with actual serialized representation consumption",
+      "governance-run-1": "initialization and 22 queries completed; product-scope Constraint overlay correctly refused missing Consequences heading",
+      "governance-run-2": "completed three applies and 110 queries after heading and explicit product-scope ledger correction"
+    },
+    "source_limits": "Final drivers and mechanism-run-2 driver snapshot retained; exact complete earlier development driver versions were not separately snapshotted. Raw tool commands, formal inputs and outputs retained for all attempts. No scientific observations excluded or scored. Historical 64-slot trials remain unchanged outside this additional package.",
+    "additional_checker_development": [
+      "test wrongly expected source-pin miss despite redundant guard-to-BR association; corrected without claiming a miss",
+      "audit initially assumed applied:true success field; corrected to real dryRun/actions/exit/completed/materialized evidence"
+    ],
+    "llm_calls_by_executable_drivers": 0,
+    "automatic_retries": 0,
+    "private_cases_accessed": false,
+    "formal_guarantees": "trusted-engine satisfiability over supplied QF_LIA formulas, not code proofs or independently validated prose interpretation"
+  }
+}

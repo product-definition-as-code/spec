@@ -1,3 +1,17 @@
+# G2 — REVISE AND NARROW delivered; next owner decision pending
+
+Owner [REVISE AND NARROW](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7246092759) authorized the small exploratory prototypes below. [Executable findings](../reports/12d-narrowed-mechanisms.md) · [source/reproduction](../experiments/12-mechanisms/README.md) · [raw evidence](../experiments/12-mechanisms/results/).
+
+- Explicit synthetic authority and product-scope handling: three real ProductShape applies, draft/impact refusals retained; one product-scope and three artifact-cause judgments supplied explicitly. No claim of real human product acceptance or removal of governance costs.
+- 52 adversarial/architecture queries + 110 governance queries, Z3/cvc5 agreement, zero runtime LLM calls. Counterexamples expose missing guards/frames, weakened contracts, obsolete lead/domain obligations and double release. Non-vacuity checks distinguish empty guards from meaningful preservation.
+- Conventional tooling with equivalent metadata and B/C/D prototypes produce identical obligations. Inventory/formal-reference checks work externally; wrong source associations remain a common blind spot. Native semantics alone does not establish adequacy or intent fidelity.
+- Eight regressions and offline history/materialization audit pass. Public exploratory cases are author-designed; no fresh independent semantic adjudication, new scored study or benefit-rate claim. Both earlier trials, their independent assessments and the failed benefit screen remain unchanged.
+
+**Recommendation / owner action at G2:** authorize a bounded non-normative external-integration and adequacy-guidance synthesis, or request a specified missing-mechanism investigation, pause or stop. Native semantics and normative extension are not justified by the evidence. Early synthesis #140 requires explicit disposition of unused #136–139; no automatic waiver, phase-3 activation or new cohort trial. Any future scored evaluation must first freeze claims/controls and maintain independent held-out custody.
+
+<details>
+<summary>Preserved renewed comparative trial and earlier gate history</summary>
+
 # G2 — renewed trial completed; owner decision pending
 
 **Recommendation: REVISE the controlled evaluation; do not start phase 3 or normative work.** [Actual results/evidence/limits](../reports/12c-renewed-comparison.md), [independent findings](../review/renewed-trial-findings.md), [deterministic public audit](../evaluation/audit_renewed.py).
@@ -38,5 +52,7 @@ No further trial, phase 3, new held-outs/thresholds, RFC, package or release fol
 5. Return to G2 with valid comparative evidence or the preserved blocker/unknowns. No automatic G2 approval, phase 3, RFC, release or methodological extension.
 
 No product-intent change is recommended. The actual owner choice is **approve this bounded revise-and-repeat scope, narrow it, pause or stop**. This record does not supply that approval. A screen pass alone would still not establish general correctness, mutant-detection benefit, human effort savings or a need to evolve PDaC.
+
+</details>
 
 </details>

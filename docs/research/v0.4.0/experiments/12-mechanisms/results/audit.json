@@ -1,0 +1,10 @@
+{
+  "status": "consistent public evidence; not provider authentication or independent intent adjudication",
+  "mechanism_queries": 52,
+  "governance_queries": 110,
+  "actual_applies": 3,
+  "expected_gate_refusals": 3,
+  "receipt_count": 88,
+  "held_out_access": false,
+  "llm_calls": 0
+}
