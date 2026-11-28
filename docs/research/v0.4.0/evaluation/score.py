@@ -40,6 +40,23 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def approval_binds_manifest(approval, manifest_sha):
+    if not isinstance(approval,dict) or approval.get('frozen_manifest_sha256')!=manifest_sha:return False
+    url=approval.get('url','')
+    if url.startswith('https://github.com/product-definition-as-code/spec/issues/130#issuecomment-'):return True
+    if not url.startswith('https://github.com/product-definition-as-code/spec/issues/135#issuecomment-'):return False
+    renewal=approval.get('renewal',{})
+    if not isinstance(renewal,dict):return False
+    old=renewal.get('original_g1_approval',{})
+    return (renewal.get('one_trial') is True and isinstance(old,dict)
+            and old.get('url','').startswith('https://github.com/product-definition-as-code/spec/issues/130#issuecomment-')
+            and old.get('frozen_manifest_sha256')==renewal.get('original_manifest_sha256')
+            and isinstance(renewal.get('original_manifest_sha256'),str)
+            and re.fullmatch('[a-f0-9]{64}',renewal['original_manifest_sha256']) is not None
+            and renewal['original_manifest_sha256']!=manifest_sha
+            and all(re.fullmatch('[a-f0-9]{64}',renewal.get(k,'')) for k in ('preflight_sha256','public_canary_sha256')))
+
+
 def write_json(path, data):
     path.write_text(json.dumps(data, indent=2, sort_keys=True) + '\n')
 
@@ -323,10 +340,8 @@ def score(manifest_path, cases_path, output, ledger):
     if commitment is not None and commitment != digest(case_bytes):
         raise ValueError('held-out cases commitment mismatch')
     approval = manifest.get('g1_approval')
-    if approval is not None and (not isinstance(approval, dict) or
-            approval.get('frozen_manifest_sha256') != manifest.get('frozen_manifest_sha256') or
-            not approval.get('url', '').startswith('https://github.com/product-definition-as-code/spec/issues/130#issuecomment-')):
-        raise ValueError('G1 approval receipt does not bind the frozen manifest')
+    if approval is not None and not approval_binds_manifest(approval,manifest.get('frozen_manifest_sha256')):
+        raise ValueError('G1 approval or G2 renewal chain does not bind the frozen manifest')
     cases = validate_cases(json.loads(case_bytes, parse_constant=reject_constant))
     submissions = manifest['submissions']
     identities = [(x['cohort'], str(x['seed']), str(x['episode'])) for x in submissions]

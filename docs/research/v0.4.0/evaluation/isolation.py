@@ -24,3 +24,8 @@ def namespace(work, command, auth=None, tools=None, network=True, readonly=()):
 def environment():
     # Never inherit API keys, connector credentials, host CODEX_HOME or user configuration.
     return {'PATH':'/usr/local/bin:/usr/bin:/bin','HOME':str(Path.home()),'LANG':'C.UTF-8','XDG_RUNTIME_DIR':os.environ.get('XDG_RUNTIME_DIR',f'/run/user/{os.getuid()}')}
+
+
+def model_permissions():
+    # Outer mount/PID isolation remains mandatory. Hide client auth from every generated tool.
+    return ['-c','default_permissions="research"','-c','permissions.research.filesystem={":root"="read","/work"="write","/tmp"="write","/codex"="deny"}','-c','permissions.research.network.enabled=false']

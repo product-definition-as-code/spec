@@ -3,14 +3,14 @@
 import argparse, json, shutil, subprocess, time, uuid
 from pathlib import Path
 from pilot import HERE, load, dump, sha, check_frozen
-from isolation import namespace,environment
+from isolation import namespace,environment,model_permissions
 
 PROMPT='''Read approved-intent.md, protocol.md, machine-summary.json and trajectory files. You are an independent documentary reviewer, not their author, a human expert or a mathematical verifier. Do not execute submitted programs or alter evidence. Assess explicitly structural impact, citation freshness, declared formal dependencies, mathematical validity versus current-intent applicability, unsupported assumptions and unresolved decisions. Cite concrete path/line or receipt for every finding; severity P0..P3, no speculative scope expansion. Evidence source pins are whole-file; no automatic renewal. State exposure/unblinding, unknown completeness and provider limitations. Write assessment.json with status, findings(list), hypothesis_assessments(mapping), limitations(list), recommendation(proceed/narrow/revise/pause/stop). An agent review is not proof, general correctness or human intent acceptance.'''
 
 def session(work,target,prompt,model):
     (work/'home').mkdir(exist_ok=True)
     auth=target/'auth';auth.mkdir(mode=0o700);shutil.copyfile(Path.home()/'.codex/auth.json',auth/'auth.json');(auth/'auth.json').chmod(0o600)
-    cmd=['codex','exec','--ignore-user-config','--ephemeral','--skip-git-repo-check','--model',model,'-c','model_reasoning_effort="medium"','--sandbox','workspace-write','--json',prompt]
+    cmd=['codex','exec','--ignore-user-config','--ephemeral','--skip-git-repo-check','--model',model,'-c','model_reasoning_effort="medium"',*model_permissions(),'--json',prompt]
     unit='pdac-review-'+uuid.uuid4().hex
     wrapped=['systemd-run','--user','--quiet','--wait','--pipe','--collect','--unit='+unit,'-p','MemoryMax=4294967296','-p','MemorySwapMax=0','-p','RuntimeMaxSec=480','-p','TasksMax=128','-p','KillMode=control-group','--',*namespace(work,cmd,auth=auth,readonly=[p.name for p in work.iterdir() if p.name!='home'])]
     start=time.monotonic()

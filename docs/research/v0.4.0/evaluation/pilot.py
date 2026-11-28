@@ -2,9 +2,9 @@
 """Freeze approved inputs, isolate fresh sessions and preserve immutable attempts; no approval synthesis."""
 import argparse, ast, concurrent.futures, hashlib, json, os, shutil, subprocess, sys, time, uuid
 from pathlib import Path
-from isolation import namespace, environment
+from isolation import namespace, environment, model_permissions
 from preflight import preflight
-from solver_gateway import Gateway, CLIENT, PRODUCTSHAPE_CLIENT, SOLVER_LOCK, run as bounded
+from solver_gateway import PipeGateway as Gateway, CLIENT, PRODUCTSHAPE_CLIENT, SOLVER_LOCK, run as bounded
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[3]
 COHORTS={1:'ordinary requirements; no PDaC or formal tools',2:'released PDaC/ProductShape; no formal tools',3:'ordinary requirements/traceability plus formal tools; no PDaC',4:'released PDaC/ProductShape plus identical formal tools'}
@@ -118,30 +118,33 @@ def author(out,f,job):
         if prior_record['status']!='completed':dump(target/'receipt.json',{'job':job,'status':'blocked by failed predecessor','returncode':125});return
     work=target/'work';inputpins=packet(work,f,job,prior)
     packet_bytes=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and '.git' not in p.relative_to(work).parts)
-    auth=target/'auth';auth.mkdir(mode=0o700);shutil.copyfile(Path.home()/'.codex/auth.json',auth/'auth.json');(auth/'auth.json').chmod(0o600)
-    mounts={};gateway=None;method_gateway=None
-    if job['cohort'] in [2,4]:
-        method_sock=target/'method.sock';method_gateway=Gateway(method_sock,{},target/'method-receipts',queries=0,work=work,package=f['productshape']);mounts['productshape.sock']=str(method_sock);method_gateway.__enter__()
-    if job['cohort'] in [3,4]:
-        sock=target/'solver.sock';gateway=Gateway(sock,{k:v['path'] for k,v in f['tools'].items()},target/'solver-receipts');mounts['solver.sock']=str(sock)
-        gateway.__enter__()
-    prompt=f'Assigned cohort {job["cohort"]}: {COHORTS[job["cohort"]]}. Execute only current episode {job["episode"]}. Read AGENTS.md and assigned inputs. Complete concrete files; no owner approval is needed for routine research commands within frozen G1. Tool limits:480s author wall; formal cohorts only z3 FILE/cvc5 FILE wrappers,64 calls/2048 queries,30s/2GiB per process. No external API/network calls or reference-source lookup. Preserve old evidence and report unknowns. Finish with concise handoff. Do not commit; coordinator records history.'
-    command=['codex','exec','--ignore-user-config','--ephemeral','--skip-git-repo-check','--model',f['model_requested'],'-c','model_reasoning_effort="medium"','--sandbox','workspace-write','--json',prompt]
-    unit='pdac-author-'+uuid.uuid4().hex
-    wrapped=['systemd-run','--user','--quiet','--wait','--pipe','--collect','--unit='+unit,'-p','RuntimeMaxSec=480','-p','MemoryMax=4294967296','-p','MemorySwapMax=0','-p','TasksMax=128','-p','KillMode=control-group','--',*namespace(work,command,auth=auth,tools=mounts)]
+    auth=target/'auth';auth.mkdir(mode=0o700)
+    mounts={};gateway=None;method_gateway=None;cleanup_defects=[];command=[]
     start=time.monotonic()
+    unit='pdac-author-'+uuid.uuid4().hex
     try:
-        try:r=subprocess.run(wrapped,env=environment(),capture_output=True,timeout=495)
-        except OSError as e:r=subprocess.CompletedProcess(wrapped,127,b'',str(e).encode())
-        except subprocess.TimeoutExpired as e:
-            subprocess.run(['systemctl','--user','kill','--kill-whom=all',unit],capture_output=True);r=subprocess.CompletedProcess(wrapped,124,e.stdout or b'',e.stderr or b'')
+        shutil.copyfile(Path.home()/'.codex/auth.json',auth/'auth.json');(auth/'auth.json').chmod(0o600)
+        if job['cohort'] in [2,4]:
+            method_sock=target/'method.sock';method_gateway=Gateway(method_sock,{},target/'method-receipts',queries=0,work=work,package=f['productshape']);mounts.update(method_gateway.mounts('productshape'));method_gateway.__enter__()
+        if job['cohort'] in [3,4]:
+            sock=target/'solver.sock';gateway=Gateway(sock,{k:v['path'] for k,v in f['tools'].items()},target/'solver-receipts');mounts.update(gateway.mounts('solver'));gateway.__enter__()
+        prompt=f'Assigned cohort {job["cohort"]}: {COHORTS[job["cohort"]]}. Execute only current episode {job["episode"]}. Read AGENTS.md and assigned inputs. Complete concrete files; no owner approval is needed for routine research commands within frozen G1. Tool limits:480s author wall; formal cohorts only z3 FILE/cvc5 FILE wrappers,64 calls/2048 queries,30s/2GiB per process. No external API/network calls or reference-source lookup. Preserve old evidence and report unknowns. Finish with concise handoff. Do not commit; coordinator records history.'
+        command=['codex','exec','--ignore-user-config','--ephemeral','--skip-git-repo-check','--model',f['model_requested'],'-c','model_reasoning_effort="medium"',*model_permissions(),'--json',prompt]
+        wrapped=['systemd-run','--user','--quiet','--wait','--pipe','--collect','--unit='+unit,'-p','RuntimeMaxSec=480','-p','MemoryMax=4294967296','-p','MemorySwapMax=0','-p','TasksMax=128','-p','KillMode=control-group','--',*namespace(work,command,auth=auth,tools=mounts)]
+        r=subprocess.run(wrapped,env=environment(),capture_output=True,timeout=495)
+    except subprocess.TimeoutExpired as e:
+        subprocess.run(['systemctl','--user','kill','--kill-whom=all',unit],capture_output=True);r=subprocess.CompletedProcess(command,124,e.stdout or b'',e.stderr or b'')
+    except Exception as e:
+        r=subprocess.CompletedProcess(command,127,b'',(type(e).__name__+': '+str(e)).encode())
     finally:
-        if gateway:gateway.__exit__()
-        if method_gateway:method_gateway.__exit__()
+        for service in (gateway,method_gateway):
+            if service is not None:
+                try:service.__exit__()
+                except Exception as e:cleanup_defects.append(type(e).__name__+': '+str(e))
         (auth/'auth.json').unlink(missing_ok=True)
     (target/'events.jsonl').write_bytes(r.stdout);(target/'stderr').write_bytes(r.stderr)
     unchanged=all((work/p).is_file() and not (work/p).is_symlink() and sha(work/p)==pin for p,pin in inputpins.items())
-    receipt={'job':job,'returncode':r.returncode,'wall_seconds':round(time.monotonic()-start,3),'input_pins':inputpins,'packet_bytes_before_author':packet_bytes,'inputs_unchanged':unchanged,'command':command,'events_sha256':sha(target/'events.jsonl'),'usage':None,'status':'completed' if r.returncode==0 and unchanged else 'failed; no automatic retry'}
+    receipt={'job':job,'returncode':r.returncode,'wall_seconds':round(time.monotonic()-start,3),'input_pins':inputpins,'packet_bytes_before_author':packet_bytes,'cleanup_defects':cleanup_defects,'inputs_unchanged':unchanged,'command':command,'events_sha256':sha(target/'events.jsonl'),'usage':None,'status':'completed' if r.returncode==0 and unchanged else 'failed; no automatic retry'}
     for line in r.stdout.decode(errors='replace').splitlines():
         try:
             event=json.loads(line)
@@ -161,6 +164,7 @@ def author(out,f,job):
     if not any(p.is_symlink() for p in work.rglob('*')):
         git(work,'add','.');git(work,'commit','--allow-empty','-qm','Preserve '+job['episode']+' authored output and limitations');receipt['revision']=git(work,'rev-parse','HEAD')
     if receipt['readiness_defects']:receipt['status']='blocked handoff; no automatic retry'
+    if cleanup_defects:receipt['status']='failed cleanup; no automatic retry'
     receipt['outputs']={name:sha(work/name) for name in ['decision.py','contract.smt2','report.json'] if (work/name).is_file() and not (work/name).is_symlink()}
     dump(target/'receipt.json',receipt)
 

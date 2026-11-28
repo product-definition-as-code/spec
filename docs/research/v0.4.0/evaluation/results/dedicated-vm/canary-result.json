@@ -1,0 +1,42 @@
+{
+  "execution_source_pins": {
+    "pilot.py": "a226353d839ba6f64ac4a28ee073acf0ebbac3b223efd0ca672a54a713504f44",
+    "solver_gateway.py": "36d9656c661c16b5e2a99203f031589cea193775d8effd95cd49121f73e40320",
+    "isolation.py": "e282ee74a52182d55a65846a36179281959669a9492360a293bbf8d8b436daa3",
+    "review.py": "736109a8eec2e2e5cc9b4eca6e5a42f07aae0c18175e83c54a148ed9f7b2a7bd",
+    "score.py": "b98c1dfc4ad8067859a147044426c55ab8c6c80f706df4a9d49b0e45122ed788",
+    "deterministic-worker.py": "681eb535d24c095943dcc9aa8ebcf4ef210a230031055b921428f8265bfa3293"
+  },
+  "author_configuration_sha256": "5821a2634c5c02195553cbda6e62938bffe12939852d78d0efdf5036eef82097",
+  "author_receipt_sha256": "8842d10927d4059a7be74aa57024739b2fefff7c6ed8645fdb6833953eb3b681",
+  "public_scoring_inputs": {
+    "cases_sha256": "d08ae7bf28c82e1a5761e93163367ff071d6f80d05d81093c883a495f6d88086",
+    "manifest_sha256": "0eedbaa316a9549f4a5718a3fd8cfdadd820560a4456f98dcab40416638b3c69",
+    "scorer_sha256": "b98c1dfc4ad8067859a147044426c55ab8c6c80f706df4a9d49b0e45122ed788",
+    "worker_sha256": "681eb535d24c095943dcc9aa8ebcf4ef210a230031055b921428f8265bfa3293"
+  },
+  "independent_review_receipt_sha256": "fda255f26f51f5e0ef0e6051e4ed067c3060bec64e7cbad21458e4ac30713ed9",
+  "qualification_scope": "Runtime components above were exercised; canary/admin/docs/test edits are not trial runtime components. Preflight is independently requalified. No claim that all files in a future commit were exercised.",
+  "status": "complete-chain passed on public unscored fixture",
+  "actual_agent_author_sessions": 1,
+  "independent_agent_review_sessions": 1,
+  "public_cases": 9,
+  "correct_cases": 9,
+  "typed_formal_cases": 8,
+  "scoring_solver_processes": 2,
+  "scoring_queries": 32,
+  "heldout_inputs": 0,
+  "comparative_claim": false,
+  "human_expert_review": false,
+  "automatic_retries": 0,
+  "tools": {
+    "z3": {
+      "path": "/tmp/pdac-v040-tools/Z3Prover/z3-5.3.3-x64-glibc-2.39/bin/z3",
+      "sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01"
+    },
+    "cvc5": {
+      "path": "/tmp/pdac-v040-tools/cvc5/cvc5-Linux-x86_64-static/bin/cvc5",
+      "sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102"
+    }
+  }
+}
