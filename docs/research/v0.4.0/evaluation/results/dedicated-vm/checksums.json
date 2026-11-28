@@ -1,0 +1,13 @@
+{
+  "SHA512SUMS": "7903a2f8422e19b6a713f11cfbb01f47e85ae73fc4256a4c60e8442f47ff1025",
+  "canary-result.json": "6f1c9dfc10e65f3058a69c2b9a6dffea45434b7a44dd94c0039b8fe70d4023c0",
+  "custody-check.md": "4231b41d4f5d25a8a2f039edbca1bfa599049080d647de132ecb15379d63ede2",
+  "executor-security-review.md": "7517fe13b9964a84ba69dbbee966cfd8a47e840cd2ba4de1c662500ee5b549d4",
+  "guest-qualified-state.json": "5f7e8fbf3e874c19b103a7d8db0ce13bc0fa87b42a0b65e00d6e116e8f497a58",
+  "kvm-probe.json": "7b92a188f301f3902a7466358dd9bb7acf9dfeda6407d68ab5ad13e32d51665c",
+  "preflight.json": "6db48a3284266136104edcf1ef3a6c0ab7cfbf5650d4e28c15e0dcebf0b7b908",
+  "public-canary.tar.gz": "3de76450b119395f2139940392347cce7b44bcbb07dc6042ea0fb775cce9aa2e",
+  "public-prior-failures-and-negative-controls.tar.gz": "98b3051e4a056cae7c9c435b6fb72b77898edf0d05aad89e23ccd2f423a01860",
+  "seed-initial-failure.txt": "f3c1eb6c8a941cb497b67210b73f01cdffe22f335b6aef28db1a6eb075b11920",
+  "vm-launch-qualified-candidate.json": "01fc779a8370af0d5d250526976bd12d24f77b3389fbed7ee0dead7721338a17"
+}

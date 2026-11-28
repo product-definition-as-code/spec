@@ -2,9 +2,9 @@ import concurrent.futures, json, socket, subprocess, tempfile, threading, time, 
 from pathlib import Path
 from unittest.mock import patch
 from pilot import approve, packet, execute, prepare, load, inputs, readiness
-from isolation import namespace, environment
+from isolation import namespace, environment, model_permissions
 from review import evaluate
-from solver_gateway import Gateway
+from solver_gateway import Gateway, PipeGateway, CLIENT, PRODUCTSHAPE_CLIENT
 
 class Preparation(unittest.TestCase):
     def setUp(self):
@@ -44,6 +44,26 @@ class Preparation(unittest.TestCase):
             self.assertEqual(called.call_count,1)
             self.assertEqual(load(self.root/'receipts/budget.json')['queries_reserved'],1)
             self.assertIn('gateway_model_sha256',load(self.root/'receipts/query-001.json'))
+
+    def test_generated_pipe_clients_complete_real_backend_round_trips(self):
+        # Exercise generated programs and real sockets, not hand-authored test requests.
+        (self.root/'model.smt2').write_text('(assert false)\n(check-sat)')
+        solver=self.root/'solver';solver.write_bytes(b'pinned fixture')
+        def fake_run(name,command,output,cwd):
+            (output/(name+'.json')).write_text('{}')
+            return subprocess.CompletedProcess(command,0,b'unsat\n',b'')
+        with patch('solver_gateway.run',side_effect=fake_run) as called:
+            for name,client,options,args,socket_name in [
+                ('z3',CLIENT,{'tools':{'z3':str(solver)}},['/work/model.smt2'],'solver.sock'),
+                ('productshape',PRODUCTSHAPE_CLIENT,{'tools':{},'work':self.root,'package':self.root},['--version'],'productshape.sock')]:
+                (self.root/name).write_text(client)
+                sock=self.root/(name+'.sock')
+                with PipeGateway(sock,logs=self.root/(name+'-receipts'),**options) as gateway:
+                    channel='solver' if name=='z3' else 'productshape'
+                    result=subprocess.run(namespace(self.root,['python3','/work/'+name,*args],tools=gateway.mounts(channel),network=False),env=environment(),capture_output=True,timeout=5)
+                    self.assertEqual(result.returncode,0,result.stderr)
+                    self.assertEqual(result.stdout,b'unsat\n')
+            self.assertEqual(called.call_count,2)
 
     def test_global_gateway_execution_serialization(self):
         tool=self.root/'solver';tool.write_bytes(b'fake');active=0;peak=0;lock=threading.Lock()

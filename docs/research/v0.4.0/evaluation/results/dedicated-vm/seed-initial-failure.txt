@@ -1,0 +1,1 @@
+Initial cloud-localds invocation failed before producing seed.img because its container root was read-only and /tmp had no writable tmpfs. No guest boot occurred. Corrected invocation adds a bounded nosuid/nodev /tmp tmpfs while retaining the read-only root, dropped capabilities, default security policies and no network.

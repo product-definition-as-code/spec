@@ -1,0 +1,15 @@
+{
+  "execution_source_pins": {
+    "preflight.py": "3ef536da76b6751d106ad30bfd35c8b8e9101dc032ed6e509f89015f3e5f79d7",
+    "isolation.py": "e282ee74a52182d55a65846a36179281959669a9492360a293bbf8d8b436daa3"
+  },
+  "codex_cli_version": "codex-cli 0.172.0",
+  "codex_launcher_sha256": "0e0c66f50074965a40cbd12f625b0a35963baf41bbd8c201a93e32fddbe2e073",
+  "returncode": 0,
+  "passed": true,
+  "model_calls": 0,
+  "benchmark_cases": 0,
+  "automatic_retries": 0,
+  "fallback_or_security_relaxation": false,
+  "purpose": "same nested tool sandbox, public read/write only; failed transport blocks preparation"
+}
