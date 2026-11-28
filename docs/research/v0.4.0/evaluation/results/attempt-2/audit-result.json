@@ -1,0 +1,44 @@
+{
+  "audit": "passed",
+  "planned_slots": 64,
+  "launched_authors": 43,
+  "histories_verified": 43,
+  "materialized_changes_verified": 8,
+  "observations": 4656,
+  "row_totals": {
+    "1": {
+      "eligible": 1164,
+      "correct": 1164,
+      "formal_applicable": 0,
+      "formal_unknown": 0,
+      "formal_mismatch": 0
+    },
+    "2": {
+      "eligible": 1164,
+      "unknown": 1164,
+      "formal_applicable": 0,
+      "formal_unknown": 0,
+      "formal_mismatch": 0
+    },
+    "3": {
+      "eligible": 1164,
+      "correct": 1164,
+      "formal_applicable": 972,
+      "formal_unknown": 0,
+      "formal_mismatch": 0
+    },
+    "4": {
+      "eligible": 1164,
+      "correct": 582,
+      "formal_applicable": 972,
+      "formal_unknown": 486,
+      "formal_mismatch": 0,
+      "unknown": 582
+    }
+  },
+  "primary_screen_both_schedules": false,
+  "LLM_calls": 0,
+  "solver_calls": 0,
+  "authored_programs_executed": 0,
+  "scope": "public provenance/accounting only; private oracle faithfulness, hidden assumptions and universal correctness are not proved"
+}

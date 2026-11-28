@@ -1,3 +1,20 @@
+# G2 — renewed trial completed; owner decision pending
+
+**Recommendation: REVISE the controlled evaluation; do not start phase 3 or normative work.** [Actual results/evidence/limits](../reports/12c-renewed-comparison.md), [independent findings](../review/renewed-trial-findings.md), [deterministic public audit](../evaluation/audit_renewed.py).
+
+- Infrastructure resolved by a qualified isolated VM; host security unchanged. One renewed trial and one private deterministic scoring invocation completed, no retries.
+- 64 slots: 43 authors, 40 complete handoffs, three blocked baselines and 21 blocked successors. Eight synthetic ProductShape applies corroborated.
+- Correct/unknown: **C1 1,164/0; C2 0/1,164; C3 1,164/0; C4 582/582**. All 40 workers/48 solver processes succeeded; 5,832/7,776 queries. Unknowns are not semantic errors.
+- C4/C3 conservative benefit **0 pp / −100 pp** across schedules; 5/10/15-point screens fail. No distinctive benefit demonstrated; ceiling, approval interpretation and missing matched human effort limit inference.
+- Nine fresh documentary/synthesis assessments completed. Synthesis recommends revise; not human expert validation. All original failures/results and frozen protocol preserved.
+
+**Owner decision required at this existing gate:** revise the bounded protocol before considering another scored trial, narrow toward non-normative final synthesis, pause/stop, or explicitly authorize a justified named next phase. Recommended revision concerns inspectable synthetic fixture authority, the observed product-scope acknowledgment, evidence handoffs and discriminatory evaluation; no new product intent or normative mechanism is selected. Do not simply repeat the ceiling-bound pilot. Early final synthesis #140 would require explicit disposition of unused #136–139; no automatic waiver.
+
+No further trial, phase 3, new held-outs/thresholds, RFC, package or release follows from merging these results or closing phase-2 work items. The coordinator stops at G2 with reproducible evidence; no new operational approval gate is introduced.
+
+<details>
+<summary>Preserved original invalid attempt and prior infrastructure decision history</summary>
+
 > **Dedicated executor qualified:** [VM, complete public author/solver/apply/scoring/review chain and operational evidence](../reports/12b-dedicated-vm-executor.md). Infrastructure dependency is resolved; prepare/freeze the single renewed trial under standing G2 REVISE. No comparative result or phase-3 approval is claimed. The earlier environment-unavailable status below is historical.
 
 > **2026-11-28: owner approved G2 REVISE.** [Decision receipt](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7234784621). Environment diagnostics are complete, but compatible CLI/tool confinement remains unavailable; [results and exact dependency](../reports/12a-renewal-environment.md). The renewed trial has not been dispatched. The standing authorization covers preflight, a full public canary and one renewed trial once compatible execution is qualified. No further routine approval or phase-3 authority is inferred. The original recommendation below is historical; its pending-approval wording is superseded by this actual decision.
@@ -21,3 +38,5 @@
 5. Return to G2 with valid comparative evidence or the preserved blocker/unknowns. No automatic G2 approval, phase 3, RFC, release or methodological extension.
 
 No product-intent change is recommended. The actual owner choice is **approve this bounded revise-and-repeat scope, narrow it, pause or stop**. This record does not supply that approval. A screen pass alone would still not establish general correctness, mutant-detection benefit, human effort savings or a need to evolve PDaC.
+
+</details>

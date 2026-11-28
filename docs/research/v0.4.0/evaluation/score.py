@@ -272,7 +272,8 @@ def summarize(rows):
         if row.get('formal_applicable'):
             groups[key]['formal_' + row['formal_outcome']] += 1
         for flag in ('execution_fault', 'formal_mismatch', 'formal_unknown', 'formal_applicable', 'invalid_experiment'):
-            groups[key][flag] += bool(row.get(flag))
+            # Keep an unknown outcome separate from the partial-unknown flag.
+            groups[key][flag + '_flag' if flag == 'formal_unknown' else flag] += bool(row.get(flag))
     counts = [dict(zip(('cohort', 'seed', 'episode', 'class'), key), **dict(value)) for key, value in sorted(groups.items())]
     paired = []
     by_identity = collections.defaultdict(dict)
