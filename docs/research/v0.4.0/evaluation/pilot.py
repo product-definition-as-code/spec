@@ -86,6 +86,11 @@ def packet(work,f,job,previous):
     git(work,'add','.');git(work,'commit','-qm','Provide '+job['episode']+' identical intent and cohort-specific method access')
     return {str(p.relative_to(work)):sha(p) for p in [work/'product-intent.md',work/'current-parameters.json',work/'public-examples.json',work/'episode-request.txt',work/'INTERFACE.md',work/'author-instructions.md',work/'AGENTS.md']}
 
+def is_apply_request(args):
+    """Argv evidence only; readiness separately requires a new completed immutable archive."""
+    if any(x in ('--help','-h','--dry-run') or x.startswith('--dry-run=') for x in args):return False
+    return any(args[i:i+2]==['change','apply'] and i+2<len(args) and not args[i+2].startswith('-') for i in range(len(args)))
+
 def readiness(work,cohort,previous=None):
     reasons=[]
     if any(p.is_symlink() for p in work.rglob('*')):return ['symlink in untrusted author output']
@@ -153,7 +158,7 @@ def author(out,f,job):
     receipt['readiness_defects']=readiness(work,job['cohort'],prior)
     if job['cohort'] in [2,4]:
         method_receipts=[load(p) for p in (target/'method-receipts').glob('query-*.json')]
-        apply_receipts=[x for x in method_receipts if x.get('returncode')==0 and any(x.get('gateway_request',{}).get('args',[])[i:i+2]==['change','apply'] for i in range(len(x.get('gateway_request',{}).get('args',[])))) and '--dry-run' not in x['gateway_request']['args']]
+        apply_receipts=[x for x in method_receipts if x.get('returncode')==0 and is_apply_request(x.get('gateway_request',{}).get('args',[]))]
         if not apply_receipts:receipt['readiness_defects'].append('no independently captured successful actual change apply')
         receipt['actual_apply_receipts']=len(apply_receipts)
         if not any(p.is_symlink() for p in work.rglob('*')):

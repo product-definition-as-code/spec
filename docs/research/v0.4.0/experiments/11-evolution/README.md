@@ -1,3 +1,5 @@
+> Controlled continuation: [shared renewed-trial manifest](run-manifest.json) and [actual comparison/G2 results](../../reports/12c-renewed-comparison.md). The exploratory integration below remains separate evidence, not another comparative run.
+
 # ProductShape changes and deterministic formal re-verification
 
 Public exploratory work for #131–133, following merged #149. Released method **0.3.0**, serialization **v1alpha2**, published **ProductShape 0.26.1**, Z3 **5.3.3**, cvc5 **1.4.2**. This is a multi-artifact evolving research fixture, not a four-cohort evaluation, adopter study or normative proposal. The artifact forms and CLI operations are real; approval states and review reasons are **synthetic test inputs**, not claims of human product approval.

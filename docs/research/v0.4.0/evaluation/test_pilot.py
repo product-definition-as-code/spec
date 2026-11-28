@@ -1,7 +1,7 @@
 import concurrent.futures, json, socket, subprocess, tempfile, threading, time, unittest
 from pathlib import Path
 from unittest.mock import patch
-from pilot import approve, packet, execute, prepare, load, inputs, readiness
+from pilot import approve, packet, execute, prepare, load, inputs, readiness, is_apply_request
 from isolation import namespace, environment, model_permissions
 from review import evaluate
 from solver_gateway import Gateway, PipeGateway, CLIENT, PRODUCTSHAPE_CLIENT
@@ -81,6 +81,12 @@ class Preparation(unittest.TestCase):
                 with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
                     result=list(pool.map(request,[self.root/'a',self.root/'b']))
         self.assertEqual(peak,1);self.assertTrue(all(r['returncode']==0 for r in result))
+    def test_help_dryrun_or_missing_id_cannot_count_as_apply(self):
+        for args in (['change','apply','--help'],['change','apply','CHG-X','--help'],['change','apply','CHG-X','-h'],['change','apply','CHG-X','--dry-run'],['change','apply','CHG-X','--dry-run=true'],['change','apply']):
+            self.assertFalse(is_apply_request(args),args)
+        self.assertTrue(is_apply_request(['change','apply','CHG-X','--format','json']))
+        self.assertTrue(is_apply_request(['--format','json','change','apply','CHG-X']))
+
     def test_existing_completed_change_cannot_satisfy_next_episode(self):
         prior=self.root/'prior';work=self.root/'work'
         for folder in [prior,work]:

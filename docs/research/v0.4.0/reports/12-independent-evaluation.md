@@ -1,3 +1,5 @@
+> Current continuation: [the single renewed comparison](12c-renewed-comparison.md) executed after dedicated-VM qualification. This document preserves the original invalid attempt, without pooling or replacing its results.
+
 # Controlled pilot attempt 1 — invalid execution, no scientific comparison
 
 **G2 recommendation: revise execution, not PDaC.** Owner-approved G1 was executed once against immutable commit `d7a255328b48d9830fd927f964de1834edaa3805`, manifest `96dbd553c7118d7f3274d0c99081e24e5f774d8b295c650ac2e7d6c6ec923a1e`. [Actual owner approval](https://github.com/product-definition-as-code/spec/issues/130#issuecomment-7228575750). A common transport defect prevented author tools from running. There are no authored decision/formal models, Product Changes or valid comparative outcomes. This is an **invalid experiment**, not refutation of H0 or a failed mathematical proof.

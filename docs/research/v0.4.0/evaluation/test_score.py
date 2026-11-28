@@ -24,6 +24,18 @@ def case(name='public-identity', expected=None):
 
 
 class ScorerTests(unittest.TestCase):
+    def test_formal_unknown_outcome_and_flag_are_not_double_counted(self):
+        row={'cohort':4,'seed':'17','episode':'B0','id':'public','class':'public','outcome':'unknown','decision_outcome':'correct','formal_applicable':True,'formal_outcome':'unknown','formal_unknown':True}
+        counts=score.summarize([row])['counts'][0]
+        self.assertEqual(counts['eligible'],1)
+        self.assertEqual(counts['formal_unknown'],1)
+        self.assertEqual(counts['formal_unknown_flag'],1)
+        row.update(outcome='semantic_error',formal_outcome='semantic_error',formal_mismatch=True)
+        counts=score.summarize([row])['counts'][0]
+        self.assertEqual(counts['formal_semantic_error'],1)
+        self.assertEqual(counts.get('formal_unknown',0),0)
+        self.assertEqual(counts['formal_unknown_flag'],1)
+
     def test_contract_query_includes_completeness(self):
         text = score.queries(IDENTITY, [case()]).decode()
         self.assertEqual(text.count('(check-sat)'), 2)

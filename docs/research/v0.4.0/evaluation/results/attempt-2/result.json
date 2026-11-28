@@ -1,0 +1,438 @@
+{
+  "source_commit": "2d34f655777cec49633a861f7ef4ea69b50e04ab",
+  "frozen_manifest_sha256": "e1b6acab9cbe20588cf1056bee0528c155ea1554d9511343fbd100b32d492378",
+  "output_freeze_sha256": "db073993bc6f7243b1383038cde1188e5cf3f33b3e089bbe5e8a9a2347b54638",
+  "public_archive_sha256": "add0ffa5ea26815bd60aeb7c879e1196bdd7738c0279ae507c960822196ba8ea",
+  "public_file_manifest_sha256": "f826ac38c8316b1172ed4861b3629f3388e26a2e6537594c494e9ed9fa5d1c55",
+  "planned_author_slots": 64,
+  "launched_author_sessions": 43,
+  "author_statuses": {
+    "blocked handoff; no automatic retry": 3,
+    "completed": 40,
+    "blocked by failed predecessor": 21
+  },
+  "row_totals": {
+    "1": {
+      "eligible": 1164,
+      "correct": 1164,
+      "formal_applicable": 0,
+      "formal_unknown": 0,
+      "formal_mismatch": 0
+    },
+    "2": {
+      "eligible": 1164,
+      "unknown": 1164,
+      "formal_applicable": 0,
+      "formal_unknown": 0,
+      "formal_mismatch": 0
+    },
+    "3": {
+      "eligible": 1164,
+      "correct": 1164,
+      "formal_applicable": 972,
+      "formal_unknown": 0,
+      "formal_mismatch": 0
+    },
+    "4": {
+      "eligible": 1164,
+      "correct": 582,
+      "formal_applicable": 972,
+      "formal_unknown": 486,
+      "formal_mismatch": 0,
+      "unknown": 582
+    }
+  },
+  "observations": 4656,
+  "primary_screen_both_schedules": false,
+  "scoring": {
+    "aggregate_counts": {
+      "1": {
+        "correct": 1164,
+        "eligible": 1164
+      },
+      "2": {
+        "eligible": 1164,
+        "unknown": 1164
+      },
+      "3": {
+        "correct": 1164,
+        "eligible": 1164
+      },
+      "4": {
+        "correct": 582,
+        "eligible": 1164,
+        "unknown": 582
+      }
+    },
+    "author_or_handoff_failures": "24 blocked submissions retained as unknown; scorer execution_fault flag includes blocked authors, not infrastructure failure",
+    "automatic_retries": 0,
+    "blocked_attempts": 24,
+    "command": [
+      "python3",
+      "/tmp/pdac-v040-executor/spec/docs/research/v0.4.0/evaluation/score.py",
+      "--manifest",
+      "/tmp/pdac-v040-controlled-2/submissions.json",
+      "--cases",
+      "/home/juan/.local/share/pdac-v040-evaluation/g1-custody/cases.json",
+      "--output",
+      "/home/juan/.local/share/pdac-v040-evaluation/scored-attempt-2",
+      "--ledger",
+      "/home/juan/.local/share/pdac-v040-evaluation/scored-attempt-2-ledger.json"
+    ],
+    "completed_python_worker_processes": 40,
+    "completed_solver_processes": 48,
+    "contract_parse_errors": 0,
+    "end_utc": "2026-11-28T16:52:59.421650+00:00",
+    "evaluator_process_faults": 0,
+    "frozen_files_verified": 6696,
+    "frozen_manifest_sha256": "e1b6acab9cbe20588cf1056bee0528c155ea1554d9511343fbd100b32d492378",
+    "limitations": [
+      "Finite tested model consistency is not unbounded program/formal correspondence.",
+      "Dependent episodes have no independence-based statistics or p-values.",
+      "Mutation detection, continuity, human review and effort require independent evaluation.",
+      "Same-host administrative trust and same-provider/model biases remain; no human expert validation.",
+      "No general H0 advantage, original mutant-detection benefit, human-time saving or phase-3 authority follows.",
+      "Successful --help apply calls cannot establish actual Product Change materialization; documentary reviewers must audit real apply evidence.",
+      "Historical nonexposure is attested, not independently provable from file hashes."
+    ],
+    "missing_or_tampered_submissions": 0,
+    "no_feedback_basis": "coordinator explicit all-authors-stopped handoff; private material retained host-only; no local author/review runner found",
+    "nonzero_or_failed_process_receipts": 0,
+    "original_private_commitments_verified": true,
+    "output_freeze_sha256": "db073993bc6f7243b1383038cde1188e5cf3f33b3e089bbe5e8a9a2347b54638",
+    "per_job_limits": {
+      "globally_serialized": true,
+      "memory_bytes": 2147483648,
+      "network": "unshared namespace",
+      "seconds": 30,
+      "swap_bytes": 0,
+      "tasks": 64
+    },
+    "public_export_files": [
+      "summary.json",
+      "inputs.json",
+      "public-rows.json",
+      "scoring-receipts-index.json",
+      "qualification.json"
+    ],
+    "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "reserved_solver_processes": 48,
+    "reserved_solver_queries": 5832,
+    "returncode": 0,
+    "solver_call_limit": 64,
+    "solver_identities": {
+      "cvc5": {
+        "path": "/tmp/pdac-v040-tools/cvc5/cvc5-Linux-x86_64-static/bin/cvc5",
+        "sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102"
+      },
+      "z3": {
+        "path": "/tmp/pdac-v040-tools/Z3Prover/z3-5.3.3-x64-glibc-2.39/bin/z3",
+        "sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01"
+      }
+    },
+    "solver_query_limit": 7776,
+    "source_pins": {
+      "cases_sha256": "cee666adf68d58fbb98d03f37c67c57a3bbeb99389870b2eec4282dd158cb12c",
+      "manifest_sha256": "88c570bfe8aeee394be9b35782f104e8b104c38d28c4e805e2b16702999e4f58",
+      "scorer_sha256": "b98c1dfc4ad8067859a147044426c55ab8c6c80f706df4a9d49b0e45122ed788",
+      "worker_sha256": "681eb535d24c095943dcc9aa8ebcf4ef210a230031055b921428f8265bfa3293"
+    },
+    "source_revision": "2d34f655777cec49633a861f7ef4ea69b50e04ab",
+    "start_utc": "2026-11-28T16:52:33.860313+00:00",
+    "status": "single_scoring_completed"
+  },
+  "author_metrics": {
+    "cohorts": {
+      "1": {
+        "launched": 16,
+        "completed": 16,
+        "blocked_predecessor": 0,
+        "wall_seconds": 2621.1000000000004,
+        "usage": {
+          "input_tokens": 4937880,
+          "cached_input_tokens": 4488832,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 111105,
+          "reasoning_output_tokens": 6782
+        },
+        "packet_bytes_sum": 3784278,
+        "legacy_pilot_apply_command_receipts_including_help": 0,
+        "reconstruction_proxy": {
+          "reported_count": 16,
+          "unavailable_count": 0,
+          "sum_reported_seconds": 1742.332458,
+          "minimum_reported_seconds": 75.718,
+          "maximum_reported_seconds": 157.941939,
+          "limitation": "Author-reported proxy; measurement boundaries not independently enforced; not human attention or review time."
+        }
+      },
+      "2": {
+        "launched": 2,
+        "completed": 0,
+        "blocked_predecessor": 14,
+        "wall_seconds": 440.499,
+        "usage": {
+          "input_tokens": 1246075,
+          "cached_input_tokens": 1177472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 17064,
+          "reasoning_output_tokens": 1857
+        },
+        "packet_bytes_sum": 443546,
+        "legacy_pilot_apply_command_receipts_including_help": 2,
+        "reconstruction_proxy": {
+          "reported_count": 0,
+          "unavailable_count": 2,
+          "sum_reported_seconds": null,
+          "minimum_reported_seconds": null,
+          "maximum_reported_seconds": null,
+          "limitation": "Author-reported proxy; measurement boundaries not independently enforced; not human attention or review time."
+        }
+      },
+      "3": {
+        "launched": 16,
+        "completed": 16,
+        "blocked_predecessor": 0,
+        "wall_seconds": 2900.1670000000004,
+        "usage": {
+          "input_tokens": 5745422,
+          "cached_input_tokens": 5264128,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 122913,
+          "reasoning_output_tokens": 11697
+        },
+        "packet_bytes_sum": 9630838,
+        "legacy_pilot_apply_command_receipts_including_help": 0,
+        "reconstruction_proxy": {
+          "reported_count": 8,
+          "unavailable_count": 8,
+          "sum_reported_seconds": 1047.942,
+          "minimum_reported_seconds": 92.112,
+          "maximum_reported_seconds": 165,
+          "limitation": "Author-reported proxy; measurement boundaries not independently enforced; not human attention or review time."
+        }
+      },
+      "4": {
+        "launched": 9,
+        "completed": 8,
+        "blocked_predecessor": 7,
+        "wall_seconds": 1942.964,
+        "usage": {
+          "input_tokens": 5853907,
+          "cached_input_tokens": 5490816,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 79445,
+          "reasoning_output_tokens": 5734
+        },
+        "packet_bytes_sum": 11602904,
+        "legacy_pilot_apply_command_receipts_including_help": 11,
+        "reconstruction_proxy": {
+          "reported_count": 0,
+          "unavailable_count": 9,
+          "sum_reported_seconds": null,
+          "minimum_reported_seconds": null,
+          "maximum_reported_seconds": null,
+          "limitation": "Author-reported proxy; measurement boundaries not independently enforced; not human attention or review time."
+        }
+      }
+    },
+    "tools": {
+      "productshape_processes": 94,
+      "productshape_nonzero": 6,
+      "author_solver_processes": 32,
+      "author_solver_nonzero": 0
+    },
+    "explicit_successful_apply_id_command_candidates": [
+      [
+        "s17-c4-B0",
+        [
+          "change",
+          "apply",
+          "CHG-INITIAL",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-B1",
+        [
+          "change",
+          "apply",
+          "CHG-B1-LEAD-WINDOW",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-B2",
+        [
+          "change",
+          "apply",
+          "CHG-B2-FOOTPRINT",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-B3",
+        [
+          "change",
+          "apply",
+          "CHG-B3-REQUESTED-EXPIRY",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-B4",
+        [
+          "change",
+          "apply",
+          "CHG-B4-TRUSTED-ISSUER",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-B5",
+        [
+          "change",
+          "apply",
+          "CHG-B5-AUDIT-RETENTION",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-B6",
+        [
+          "change",
+          "apply",
+          "CHG-B6-CAPACITY-WORDING",
+          "--format",
+          "json"
+        ]
+      ],
+      [
+        "s17-c4-A0",
+        [
+          "change",
+          "apply",
+          "CHG-A0-OWNER-EDIT",
+          "--format",
+          "json"
+        ]
+      ]
+    ],
+    "apply_evidence_limitation": "Frozen pilot detector also counts --help; no help call is materialization. Completed histories/materialization independently reviewed. No scoring or frozen output changed."
+  },
+  "trajectory_metrics": {
+    "17-C2": {
+      "sessions": 1,
+      "completed": 0,
+      "wall_seconds": 230.575,
+      "input_tokens": 714302,
+      "cached_input_tokens": 671744,
+      "output_tokens": 8776,
+      "packet_bytes": 221773,
+      "solver_processes": 0,
+      "solver_queries": 0,
+      "method_author_processes": 15
+    },
+    "17-C1": {
+      "sessions": 8,
+      "completed": 8,
+      "wall_seconds": 1282.764,
+      "input_tokens": 2264548,
+      "cached_input_tokens": 2041472,
+      "output_tokens": 54433,
+      "packet_bytes": 1749581,
+      "solver_processes": 0,
+      "solver_queries": 0,
+      "method_author_processes": 0
+    },
+    "17-C3": {
+      "sessions": 8,
+      "completed": 8,
+      "wall_seconds": 1402.584,
+      "input_tokens": 2912538,
+      "cached_input_tokens": 2653824,
+      "output_tokens": 59693,
+      "packet_bytes": 4601057,
+      "solver_processes": 8,
+      "solver_queries": 1512,
+      "method_author_processes": 0
+    },
+    "17-C4": {
+      "sessions": 8,
+      "completed": 8,
+      "wall_seconds": 1728.092,
+      "input_tokens": 5265692,
+      "cached_input_tokens": 4935424,
+      "output_tokens": 70746,
+      "packet_bytes": 11379045,
+      "solver_processes": 6,
+      "solver_queries": 107,
+      "method_author_processes": 61
+    },
+    "29-C3": {
+      "sessions": 8,
+      "completed": 8,
+      "wall_seconds": 1497.583,
+      "input_tokens": 2832884,
+      "cached_input_tokens": 2610304,
+      "output_tokens": 63220,
+      "packet_bytes": 5029781,
+      "solver_processes": 16,
+      "solver_queries": 6206,
+      "method_author_processes": 0
+    },
+    "29-C4": {
+      "sessions": 1,
+      "completed": 0,
+      "wall_seconds": 214.872,
+      "input_tokens": 588215,
+      "cached_input_tokens": 555392,
+      "output_tokens": 8699,
+      "packet_bytes": 223859,
+      "solver_processes": 2,
+      "solver_queries": 540,
+      "method_author_processes": 7
+    },
+    "29-C2": {
+      "sessions": 1,
+      "completed": 0,
+      "wall_seconds": 209.924,
+      "input_tokens": 531773,
+      "cached_input_tokens": 505728,
+      "output_tokens": 8288,
+      "packet_bytes": 221773,
+      "solver_processes": 0,
+      "solver_queries": 0,
+      "method_author_processes": 11
+    },
+    "29-C1": {
+      "sessions": 8,
+      "completed": 8,
+      "wall_seconds": 1338.336,
+      "input_tokens": 2673332,
+      "cached_input_tokens": 2447360,
+      "output_tokens": 56672,
+      "packet_bytes": 2034697,
+      "solver_processes": 0,
+      "solver_queries": 0,
+      "method_author_processes": 0
+    }
+  },
+  "documentary_sessions": 9,
+  "documentary_assessments": 9,
+  "human_expert_validation": false,
+  "phase3_authorized": false,
+  "limitations": [
+    "Finite case results; no universal correctness, original mutation detection or human-time benefit.",
+    "Frozen summary formal_unknown double-counts the outcome and flag; row_totals independently counts each row once. No primary outcome/threshold changed.",
+    "Frozen apply receipt counter includes --help; only explicit apply-ID commands plus materialization evidence support actual changes.",
+    "Blocked trajectories reflect fixture-approval interpretation; no paid-loop repair or retrospective reclassification.",
+    "Private cases/answers/queries remain host-only; full private rerun requires authorized custody access and is not executed by the public audit."
+  ]
+}

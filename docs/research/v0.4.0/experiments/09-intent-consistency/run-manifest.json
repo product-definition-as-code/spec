@@ -1,0 +1,15 @@
+{
+  "issue": 131,
+  "trial": "controlled-attempt-2",
+  "scope": "Finite intent/decision/contract consistency within the owner-approved controlled pilot.",
+  "source_commit": "2d34f655777cec49633a861f7ef4ea69b50e04ab",
+  "frozen_manifest_sha256": "e1b6acab9cbe20588cf1056bee0528c155ea1554d9511343fbd100b32d492378",
+  "shared_evidence": "../../evaluation/results/attempt-2/result.json",
+  "shared_report": "../../reports/12c-renewed-comparison.md",
+  "authorization": "https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7241573006",
+  "independent_scoring": "one preserved invocation, original committed private cases; no regeneration or retries",
+  "reproduction": "python3 docs/research/v0.4.0/evaluation/audit_renewed.py docs/research/v0.4.0/evaluation/results/attempt-2",
+  "limitation": "Finite held-outs do not establish faithful intent formalization or universal consistency.",
+  "separate_run": false,
+  "rationale": "Issues131\u2013134 share the same frozen controlled trial; these pointers avoid duplicate experiments or divergent evidence."
+}
