@@ -1,6 +1,6 @@
 # Final owner recommendation — #140
 
-2026-11-29 · **Recommendation delivered; owner response pending.** Authority: [G2 NARROW AND COMPLETE](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7249844575). Evidence and hypothesis dispositions: [independent final synthesis](../reports/16-final-synthesis.md).
+2026-11-29 · **Accepted by the owner; research initiative formally concluded.** Authority: [G2 NARROW AND COMPLETE](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7249844575). Evidence and hypothesis dispositions: [independent final synthesis](../reports/16-final-synthesis.md).
 
 **Recommend retaining normative PDaC v0.3.0 unchanged and accepting the delivered non-normative external integration guidance as this initiative's outcome.** The [usable implementation reference](../experiments/13-implementation-bridge/README.md) connects selected intent to established-language contracts, checked/compiled execution and honest change/evidence accounting. Current evidence does not justify a normative extension; it does not prove that no future extension could have value.
 
@@ -10,6 +10,6 @@ A (no change) remains supported; B's delivered external guidance is useful witho
 
 Scope is explicitly closed as follows: #136 executed; #137 **deferred, not executed**; #138 **omitted, not executed**; #139 narrowed assurance/reproducibility review completed; #140 final synthesis delivered. Deferred and omitted work are not passes. Original invalid execution, failed screens, prototype defects, unsupported negative sample and mixed reproduction remain preserved and qualified. Clean bridge reproduction at `c9e109c` supports the corrected results.
 
-The owner may **accept, revise, pause or stop the delivered recommendation**. Acceptance records this bounded documentary outcome and its limitations. Revision should identify the requested change to these deliverables. Pause/stop authorizes no further execution. No response is inferred from silence.
+The owner [explicitly accepted the recommendation on 2026-11-29](https://github.com/product-definition-as-code/spec/issues/140#issuecomment-7252131862). Retain PDaC v0.3.0 unchanged: no normative extension, formal profile or v0.4.0 release is justified by current evidence. This acceptance concludes the bounded research initiative with all results, failed thresholds/hypotheses, governance friction, assumptions and deferred/omitted work preserved. It does not certify full intent fidelity or production readiness, and does not rule out future value. [Practical non-normative integration guidance](../../../guides/formal-verification.md) makes the accepted outcome usable.
 
 No automatic downstream work follows: no new experimental phase, cohort rerun, production integration, architecture/formalism selection, normative profile, RFC or release. Any later work requires its own explicit scope and authorization through existing processes; this recommendation adds no operational acceptance/apply gate.

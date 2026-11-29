@@ -1,3 +1,5 @@
+> **Owner acceptance, 2026-11-29:** [recommendation accepted; initiative concluded](https://github.com/product-definition-as-code/spec/issues/140#issuecomment-7252131862). The findings and limitations below are preserved. See the [integration guide](../../../guides/formal-verification.md) for practical use.
+
 # Final independent synthesis: PDaC and proof-driven development
 
 2026-11-29 · #140 · Non-normative recommendation under [G2 NARROW AND COMPLETE](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7249844575).

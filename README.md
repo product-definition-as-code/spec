@@ -76,6 +76,12 @@ The fixtures under [`conformance/cases/`](conformance/cases/) are executable exa
 - [`artifact-kinds-valid/repo/`](conformance/cases/artifact-kinds-valid/repo/) - one artifact of each of the ten kinds, plus a second Domain Term, wired into a complete graph.
 - [`dedicated-topology/repo/`](conformance/cases/dedicated-topology/repo/) - a model repository holding the product definition and no software.
 
+## PDaC with formal verification
+
+The completed research has an [owner-accepted conclusion](docs/research/v0.4.0/gates/final-recommendation.md): retain v0.3.0 unchanged. Current evidence justifies no normative extension, formal profile or v0.4.0 release. It establishes no comparative superiority or complete intent fidelity.
+
+Follow the [practical integration guide](docs/guides/formal-verification.md) and [executable booking reference](docs/research/v0.4.0/experiments/13-implementation-bridge/README.md) to connect selected intent to checked contracts, compiled code and evidence across Product Changes. The [independent synthesis](docs/research/v0.4.0/reports/16-final-synthesis.md) preserves failed thresholds, governance friction, assumptions and unexecuted work. This is non-normative guidance, not production qualification or independent human expert validation.
+
 ## How implementation disagreement has already corrected this spec
 
 [Validation](spec/validation.md) defined a content digest as SHA-256 over an artifact's "UTF-8 bytes". Two codebases read that differently: the conformance runner, then named `pdac-lint`, hashed the file's bytes, while the reference implementation hashed the re-encoding of the file's decoded text. For well-formed UTF-8 the two readings agree, so every fixture passed under both and nothing surfaced the gap. On bytes that are not well-formed UTF-8 they diverge, and the same citation is `current` under one tool and `stale` under the other.
