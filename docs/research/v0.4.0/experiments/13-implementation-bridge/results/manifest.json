@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "df5bdba720e20a9ef84157de6c03b646a6afc9ec69f1e64a16815aa95fb4da5b",
+  "archive_bytes": 624984,
+  "file_count": 1291,
+  "canonical_manifest_sha256": "4db8581b10bb72eba62ff53d01c6c1a4ac6a1f09615ab16079f4ab0713a7748c",
+  "disposition": {
+    "kind": "public bounded implementation bridge; no private data or new cohort study",
+    "base_commit": "6784f50ed376ac5cd08113fff082a2ed552017d4",
+    "qualified_source": "c9e109c1968b501330f45e80d89842d00d78816c",
+    "canonical_run": "reviewer-clean",
+    "attempts": {
+      "run-1": "original 7c75b96 implementation; positive paths checked, old-domain104 includes one unsupported current-input comparison; exact source snapshot retained",
+      "run-2": "419f5b1 corrected sequential precondition handling;68 jobs complete, canonical negative counts4/922/18/103",
+      "reviewer-reproduction": "first independent reproduction contaminated by shared-checkout edit; mixed revision, not clean reproduction; all raw outputs retained",
+      "reviewer-clean": "explicitly authorized corrective independent reproduction from isolated frozen c9e109c checkout;68 jobs complete, start/end source/distribution checks pass"
+    },
+    "development": "two malformed shared-runner CLI invocations did not launch Dafny; raw receipts retained; corrected direct bounded compilation of initial Step succeeds",
+    "interpretation": "synthetic reviewed fixture under owner delegation; not real product approval; proofs conditional on supplied semantics",
+    "independence": "fresh reviewer session, no inherited author history; same provider/host/admin; not human expert validation",
+    "automatic_retries": 0,
+    "llm_calls_by_executable_drivers": 0
+  },
+  "audit": {
+    "status": "consistent bounded bridge evidence; not proof authentication or prose-fidelity adjudication",
+    "tool_jobs": 68,
+    "external_smt_queries": 110,
+    "verified_positive_wrappers": 3,
+    "actual_product_applies": 3,
+    "negative_jobs": {
+      "initial-draft-blocked": 1,
+      "rule-unaccounted-blocked": 1,
+      "domain-unaccounted-blocked": 1,
+      "effect-mutant-verify": 4,
+      "weak-frame-runtime": 1,
+      "old-after-rule-runtime": 1,
+      "old-after-domain-runtime": 1
+    },
+    "llm_calls": 0
+  }
+}

@@ -1,3 +1,5 @@
+> **Bounded initiative completed:** [usable verified implementation reference](13-implementation-bridge/README.md), [independent synthesis](../reports/16-final-synthesis.md), and [final recommendation](../gates/final-recommendation.md). Earlier exploratory/trial sections below remain historical evidence. #137 scale work was deferred and #138 larger/adopter work omitted, not passed. No normative extension or new cohort run follows.
+
 # Executable exploration — public, non-scored
 
 2026-11-27. G1 now authorizes exploratory computation and documentary review; unavailable monetary/token metering is not a prerequisite. Existing machine/subscription only; no purchase or paid infrastructure. These are small research fixtures, not accepted product intent, a selected PDaC architecture or a frozen cohort evaluation. All computations below execute without an LLM after the explicit encodings have been supplied.

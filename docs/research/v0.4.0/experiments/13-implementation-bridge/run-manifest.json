@@ -1,0 +1,1449 @@
+{
+  "kind": "public bounded implementation reference; not cohort evaluation",
+  "source_main": "6784f50ed376ac5cd08113fff082a2ed552017d4",
+  "source_sha256": {
+    "13-implementation-bridge/bridge.py": "ef6acb96ed7dfd7e752dff8eb108d75f0937c2b8b17816b00bbe0a577cd78962",
+    "13-implementation-bridge/booking.dfy": "45524ee11efa7a31abd2c5302a63d2274ab6937b7e65e5e970ed4d8e0579cb1a",
+    "13-implementation-bridge/runtime_check.py": "ceeac9995f8539d691a013081239bdc63313decd5dd2e878c6b8fcfa64963906",
+    "12-mechanisms/governance.py": "083c25089367a63b57fd34e9ab6c2aa96711481d6fb150a549b670548390b2e6",
+    "11-evolution/experiment.py": "f0358282ddacfbf81f8c7212449e9e0f04aca8299c8ef5f6bf0831ef70345d0c",
+    "11-evolution/formal.py": "b0b63cb4beffdc9d08165b0b618e375b831676fbbad416d07cfccdc5b04c9e9c",
+    "run.py": "3b8b3ce4503b24458e91bdde4208601944bd6a357ca022027574627ff1f60e06"
+  },
+  "authority": {
+    "decision": "https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7249844575",
+    "kind": "coordinator-authored synthetic fixture delegation under owner exploratory authorization; not human product acceptance",
+    "scope": "new isolated implementation-bridge fixture only; baseline, lead and footprint changes",
+    "authorized_change_ids": [
+      "CHG-INITIAL",
+      "CHG-LEAD",
+      "CHG-FOOTPRINT"
+    ],
+    "actor": "research fixture driver",
+    "required_gates": "released ProductShape overlay validation, explicit cause judgments with exact pins, dry-run before apply, post-apply validation",
+    "prohibitions": [
+      "real product approval",
+      "normative changes",
+      "automatic product acceptance outside this fixture",
+      "claiming semantic review by ProductShape"
+    ]
+  },
+  "tool_distribution_sha256": {
+    "Boogie.AbstractInterpretation.dll": "e78fe20a8060b7e2112eea1e29e119be4b5b4f0bd77dddbca41030d7f53e75b3",
+    "Boogie.BaseTypes.dll": "e70be3b6097d638f00b5a5c7d54e0bc385c06eb53bdc43af16d9016bf6d836c7",
+    "Boogie.CodeContractsExtender.dll": "a87136a0c80c2dbee47e68ef31a51082190a60990dbe8eb6fbc9c8efc0d97d0e",
+    "Boogie.Concurrency.dll": "b62f7e3b6da673e97cf3b55a910ca075455d9373a00e071f62a4110316800ec0",
+    "Boogie.Core.dll": "51b260f8f0b8983d258dbb339eadc367b81014b764f4b52e8c910caecec9239b",
+    "Boogie.ExecutionEngine.dll": "9a9ad82d4e5a7a1052a11e549a6a721d9e9b7cab683c813650e87e04d8f48ab0",
+    "Boogie.Graph.dll": "bb0c4d78d8024fe22fc02b0755b5fa41a89ad0ec063d7742c2f433edbe272d80",
+    "Boogie.Houdini.dll": "261788110a32d8b090f16d1904e6317d4d00d1103db90017e1abc70261e1a4a9",
+    "Boogie.Model.dll": "6d93222f66c6b0112a9a5dcd9302b0e05118c719ef97975edb18dbcbc0b24528",
+    "Boogie.Provers.LeanAuto.dll": "c68a73eb261673ab19db10e40bcfa03ba91f5ce2c7222c3a6f1f8b5e768042d2",
+    "Boogie.Provers.SMTLib.dll": "20a832feeee8146afe7379b00c64c9e153bd287c175176059d45ce9a28993877",
+    "Boogie.VCExpr.dll": "e77c69b688b346630bd7623b5e49a98a5222691f18fa91f0042bd8a1d1c227b0",
+    "Boogie.VCGeneration.dll": "b57b403519b3305b3208d97ea4e267c2f522ef08443895a4115ab0e142df557a",
+    "Dafny.deps.json": "9a16f68467c87b2370e057b1d215a164c36c58f2670e17f2f60cb831c1e8df66",
+    "Dafny.dll": "3551e32edc4ad7669e2af48e2985bbfd988d20ef75ab4f1f254a16414e43b957",
+    "Dafny.runtimeconfig.json": "f9c52a08875a9e33f529c6b8ec506876cbcd499f3d4b805480256f2a4dc8f5b5",
+    "DafnyCore.dll": "6911a615966a3cfbcf81a43c3b8e9706cc1509fe64880dd5ba24307492d5c2ea",
+    "DafnyDriver": "27c75035a89ccfad1814d4f25ee13d68e8edd236d61597f259da0b641ceef079",
+    "DafnyDriver.deps.json": "0b877b410ad2aea88466837b1b29129536f6c852c40982dd7d584637667c383e",
+    "DafnyDriver.dll": "19dcdd685b3c4a4651422e780fd5160945255ff46ae6559b86b724a8eefc53fe",
+    "DafnyDriver.dll.config": "aa8718a397d9723624faa609ad35918d3be0ead1d0dcacae4f6b782796d927f1",
+    "DafnyDriver.runtimeconfig.json": "f9c52a08875a9e33f529c6b8ec506876cbcd499f3d4b805480256f2a4dc8f5b5",
+    "DafnyLanguageServer.appsettings.json": "e2061a6c784297ba40ec425401d5734544e2e107062010a5ce12b07213764935",
+    "DafnyLanguageServer.dll": "968a00650ba5554b5b42eb0e3aba43a52fffcce0ce11d4d9a3be21fddd6519aa",
+    "DafnyPipeline.dll": "e010dd0eb2d07d6927965f44b5e7a64cf3a90da35542f05ad10f69b1713207eb",
+    "DafnyPrelude.bpl": "0b3f30afee36c213f667a9e4a9d1bc7c09116eaceb3ad789565870e90ed8395f",
+    "DafnyRuntime.deps.json": "5135730ff93dfed57b72c894bde4f8d03092cdfce39450e918a857d7bbaf9b3d",
+    "DafnyRuntime.dll": "546b5a55d1c60b2c3bf5774b14a985b20f1800e0f16169913c47fab9fb307267",
+    "DafnyRuntime.jar": "d45b08b29e5699642aa85fd20f263c0af85dd121045ee374149d2a26c86665f0",
+    "DafnyServer": "61a2643d37511dc3bdbe0e9b11dfe49f9f0ab62961a6c9d3f5f89afbcab77776",
+    "DafnyServer.deps.json": "0076c165b53c0fc0a62f63a159b95c9291db6c8de4f36522400f9626ee209a4d",
+    "DafnyServer.dll": "0e44dd739e01702060356309f4c1aac62959fe799d6da5f4b24e5e27eaedad7c",
+    "DafnyServer.dll.config": "9d6a3fc60556f36067331f4b6d471ea6d9334bb48d8e6eb785a7b7c3a3362661",
+    "DafnyServer.runtimeconfig.json": "f9c52a08875a9e33f529c6b8ec506876cbcd499f3d4b805480256f2a4dc8f5b5",
+    "DafnyStandardLibraries-cs.doo": "9cea5810bdcd37294ab300a265ea93cbc298a2937929c40e16f625dd45f0ae3d",
+    "DafnyStandardLibraries-go.doo": "1802096c1cf7a4e73baae6a9ce36da02598ac003b88839615009bda915f85bfb",
+    "DafnyStandardLibraries-java.doo": "f285b537eb7ed6b796077c0ae8355542cbd19de7c1a2460a090d7315f29d317f",
+    "DafnyStandardLibraries-js.doo": "31de0c1abbbae9701d676b5c5c5c156210f004aadf6d5b83fc60aa7ea85f2c9f",
+    "DafnyStandardLibraries-notarget.doo": "b267067affd96e2670c2e34741eb273034db524aa3aa1b165e1cb6eb99aabf7a",
+    "DafnyStandardLibraries-py.doo": "086a23e618d012068e8c3fedf4d039cdb533e56affa13b29a91bb72342425e6b",
+    "DafnyStandardLibraries.doo": "091aa50a2364f231c70191e5372311983229a86b20ef900c01fe935fd431c03c",
+    "DafnyTestGeneration.dll": "87eb23b26f73df3312dd3630d7e215e754dc83351210229d608e9cb562c08422",
+    "IntervalTree.dll": "69d2638aac12c65e222fa1043e0379aa07ce386d013d22ce296d4ec64639fa74",
+    "JetBrains.Annotations.dll": "8691bf70acc78fb918141b5316198dbfd05c6ef5396a644a5eedf76238d6a1ae",
+    "MediatR.dll": "e550c060b286b10b10e83cd566908bbe0c200422ea92269fea28addf26e786cc",
+    "Microsoft.Bcl.AsyncInterfaces.dll": "5705d245072d3eb78400547b32147dbb6e2c8b02ba8bda76729798f5efdeaecb",
+    "Microsoft.CSharp.dll": "e66536e7b851b68cfc6fec374ec4cec31e993ecea5e126b35b88b26b8fa034d4",
+    "Microsoft.DotNet.PlatformAbstractions.dll": "1e31f8793861c7cb10621a38f3fda6b787d15bac348b70e38e80e3544a086e86",
+    "Microsoft.Extensions.Configuration.Abstractions.dll": "35879c28cd19a54bf38f8b29be08bac54bbcd2b931f0f5fb7e246893f04d687c",
+    "Microsoft.Extensions.Configuration.Binder.dll": "3d002de8b49fe8a536cec73c42046609b48826075decbb037c5e4271a4e87d0e",
+    "Microsoft.Extensions.Configuration.CommandLine.dll": "2a4f0f557b7402c6cf1f173fc7fa65cdb9c6973d4f09007657043ae1d9a98dcf",
+    "Microsoft.Extensions.Configuration.FileExtensions.dll": "e6d0a6bbceea061d1782ca7f746ff1f561dcb73fc9f180660878edf8f03a767d",
+    "Microsoft.Extensions.Configuration.Json.dll": "38cd246065e64618093943f655ff3aa6de12b3b401dbf7cb3ed7cbe3ea745f3f",
+    "Microsoft.Extensions.Configuration.dll": "c7dcd8475b758acfdf4ad3690624275f23dd3292cb71072b6b7c38457192838a",
+    "Microsoft.Extensions.DependencyInjection.Abstractions.dll": "0fdcb94576c0fec133c24e9c9c66c630a42ff3b6ef384115c9cacb5137b49465",
+    "Microsoft.Extensions.DependencyInjection.dll": "865fc0bfb4e82f536a570ea5711dfdae4b1b9c3651c0235c616b40a813ac3991",
+    "Microsoft.Extensions.DependencyModel.dll": "c370577a84d8d984442aa9a269ac3d718c1d5b056efa24b3575b76ff9d69da64",
+    "Microsoft.Extensions.FileProviders.Abstractions.dll": "69428b16a4a007f87065ce3574b54aa1148a4608528697d03d5321a11ce9cf93",
+    "Microsoft.Extensions.FileProviders.Physical.dll": "0af872ee3e7af283f30502a16a43213640ebe6d401c44d0b698d70ba47742e5d",
+    "Microsoft.Extensions.FileSystemGlobbing.dll": "c6ba4c0e8df96e0c33fe6fe4c14bcbf5200ec72120492c0ee7b462ba120b1e02",
+    "Microsoft.Extensions.Logging.Abstractions.dll": "f5436dc033055bce95b674ed24593dc5c7358429d71465dc705bf74a46e0632d",
+    "Microsoft.Extensions.Logging.dll": "565b0abf9cd781d2b432b6075ebf57954097c2ec0d23b01423f0b53c4157733e",
+    "Microsoft.Extensions.Options.ConfigurationExtensions.dll": "c337558abe520e7419f2e0c24ba03c3502a87bf354c476e093c71160286e519a",
+    "Microsoft.Extensions.Options.dll": "61f2ba665d119a5254a81243eca872eeee07116d834677b45528aa03a62ab345",
+    "Microsoft.Extensions.Primitives.dll": "7f63e0a1fb6a124291bae88093a4b5307ca03aea99047cc1d07381def47ddd35",
+    "Microsoft.TestPlatform.CommunicationUtilities.dll": "6257a0ba45b06f843111b88157ea8eb30df22ed287228ef1a029e2e08556d26b",
+    "Microsoft.TestPlatform.CoreUtilities.dll": "dbc825a07db2e7b8348ac7028f8564a292570076e2e08bc428fb9e1db02d5930",
+    "Microsoft.TestPlatform.CrossPlatEngine.dll": "64b420d7fc5a8168015b4116713d58adfca7422a93b9d6ce57443bb61893f20d",
+    "Microsoft.TestPlatform.PlatformAbstractions.dll": "98e48db0bbd23c2cfb59077706f11111e83daee039950da107b282d8f10219c8",
+    "Microsoft.TestPlatform.Utilities.dll": "39d66147cdedaec7ac89e2c76c6eaecda6094b562d6d3f5321b450ccf42dfbd2",
+    "Microsoft.VisualBasic.Core.dll": "0c55754d8fdac38049e300e0501d48d981ebaaa6e8a00822a3a7abd60fa96a2e",
+    "Microsoft.VisualBasic.dll": "f074fb99ea84884ebe4f8fcb000a8f66d3d3ea8e387a6b433e2efec65b1ff0d2",
+    "Microsoft.VisualStudio.TestPlatform.Common.dll": "5dbcbc702981e47cd01cfe2775c14bdfa32b5bf590c507e6f9b1a01de94dc666",
+    "Microsoft.VisualStudio.TestPlatform.Extensions.Trx.TestLogger.dll": "f7733a2137650183d2ada77fd76a9f599fbce122db432c2d87a096a47df259b3",
+    "Microsoft.VisualStudio.TestPlatform.ObjectModel.dll": "e96cac5fb0d241c9c0fc0d12ed1a7b6f15eb44467286f506b4654b95a99870fd",
+    "Microsoft.VisualStudio.Threading.dll": "46fcb93624716cb190459bfdecbb8c30e7afd358b9d5b5315e32654269c50ac3",
+    "Microsoft.VisualStudio.Validation.dll": "5297cdb7c4bed7a211e32372e5db0cec38db389cdd5d47b661b917b0bcb21c19",
+    "Microsoft.Win32.Primitives.dll": "78207a6778a571b555093f260d25a2e3633a1429d71ceb8bd5c361c50c4a4dda",
+    "Microsoft.Win32.Registry.dll": "66bde1bf87488d1638018b28871a844f80ec4a86df7a4b303cfad1f5f96937c5",
+    "Microsoft.Win32.SystemEvents.dll": "ca495bf6c86b7f092d624928101985a941532d149dcd8acfea170f8a53be8850",
+    "NJsonSchema.Annotations.dll": "fcc8c95b60f794c700452f55063bbd78cfb26edaa71c37ffa8482fb9f7d0cd12",
+    "NJsonSchema.dll": "7c29c4fd31127bfe6c699912c6053b829384c5df698e308a959d809f1f50a610",
+    "Namotion.Reflection.dll": "8c32c598d5daf06fb735710c57f5ba966be839c894bef75a8c9c0c6d70b356e3",
+    "Nerdbank.Streams.dll": "74163d8e9d04dd668d2622b19e26e0fdba882ef1944f83212cd2594957f7bb0c",
+    "Newtonsoft.Json.dll": "22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07",
+    "OmniSharp.Extensions.JsonRpc.dll": "06ca2c161447c1ad3916287e8a06549247c4613c403a2c4af59165f96f33613f",
+    "OmniSharp.Extensions.LanguageProtocol.dll": "88e20086d72cc178c79fa11fc057b2a8cfa23e7f4c4c1d3305e4d46660f5eab5",
+    "OmniSharp.Extensions.LanguageServer.Shared.dll": "64adbabd8f041400a3420622559c780696f08360c5fa50bf4faf780eee2d702a",
+    "OmniSharp.Extensions.LanguageServer.dll": "d39d4ff29ab606d13d4d2a41d6cb7c89a7737ef1a0ab16aa140e3e7747df1430",
+    "Serilog.Extensions.Logging.dll": "f85465d3415981718d8bbeadae859e24f8507214498445dcdd7a8c9f80aeedd2",
+    "Serilog.Settings.Configuration.dll": "ad7e784b118878fbb9f4edc51f0798b05dadbf5f940dfd8bbdca756b00e08838",
+    "Serilog.Sinks.Debug.dll": "db14786e73bc0ee8455dca51b61a6ccd8871c06886334a30c9a83d3b5716635e",
+    "Serilog.Sinks.File.dll": "192a97f6a2e408c36d9ec8a0eee6bba33a516ddedf3662c031d88e744629f991",
+    "Serilog.dll": "f9aa9b3499845f132cb67d739ee5eea05372d19b11d98c04aacbf805f5d3e0d4",
+    "System.AppContext.dll": "c6d94d58552375a8c25bd7508b54ea01d6bda3ead160e739403706a6c3a3e6d7",
+    "System.Buffers.dll": "d00b7a0ddb2b22cde49b0ede730a32db929cbc75a716401a8a69365d8f761827",
+    "System.Collections.Concurrent.dll": "b42b7c176ff47d21830ea5701c3b20279ad8e129190ee77f38f1ff46c81291ab",
+    "System.Collections.Immutable.dll": "74ab7469b504af5807fcf07bd892232fe2c5f15493517b606c65c2fee99c8ab6",
+    "System.Collections.NonGeneric.dll": "51126aa74a2876b7d2528491ddbeedcabd7bc94cfc3058ff9ed34be3f84e8f3f",
+    "System.Collections.Specialized.dll": "15bd5d881180309496bb4ecdec229b35ea14bf246ff8899841d025694f7ae411",
+    "System.Collections.dll": "e4eee6f0cffbf6de17329a9b6cf36116205ed4d60f2477531bd057fc54dbf994",
+    "System.CommandLine.dll": "2158cfc2c484ebdec95fd9959c7eecaebe44657e1e1dee5abb78fc971276829f",
+    "System.ComponentModel.Annotations.dll": "e3d4f43f2e7bc0b58101e0e5770122e320f03bd068e825a871d0a2b86a707f9a",
+    "System.ComponentModel.DataAnnotations.dll": "b15b45b98e695c96bd67d82660e1b12f5d1a49cce0bff06fa9d58785c7ddff15",
+    "System.ComponentModel.EventBasedAsync.dll": "d0ab2d5ae82e39e863efb561c1f56008448b70dba81bd835f7cef19fa602e66b",
+    "System.ComponentModel.Primitives.dll": "bd9a51cdd276e01f82b4c2fb58efcb5b3052a6a507947307400cefc3c6a9897a",
+    "System.ComponentModel.TypeConverter.dll": "c6ca93830222f539c089a7ab66c165a08eaf79127567d62002be5bb04aa83f92",
+    "System.ComponentModel.dll": "98542a1b00ca4076363a1e82615a397262ca0807a4958ffe81888abc4d35d586",
+    "System.Configuration.ConfigurationManager.dll": "4b265c9faf49bbcd7de9b39677a8db013560ab60760515afcb969d34c4f01941",
+    "System.Configuration.dll": "cea97d524c56a053181dca2a4ed28ca7f07ea30e933fb727ebb7e8414a25d67b",
+    "System.Console.dll": "9557367867b4e12dfcd20a9c1f20ab629b2dd2130c2ab9b1f1c34f74102c430e",
+    "System.Core.dll": "67b2a446d986d8c957573f959efc9174121d07509ca219054765f92084274bbc",
+    "System.Data.Common.dll": "97d8431c8adcdfd2e32caee43e69a3e92da99c7d41e23e44c02af6a9d54991b6",
+    "System.Data.DataSetExtensions.dll": "e19cf6b695223a562f16ddc724b84fb4cbf3307937101132c232c5b7975502e0",
+    "System.Data.dll": "bf130f08e57e0d81061f06c5a1690f8328105a5dd74efc7858c02d602d8bc86e",
+    "System.Diagnostics.Contracts.dll": "a00a3c7f90e048b151369d5a5a83e757da50d4ea279e27fa3b9e5e2efdf6cc40",
+    "System.Diagnostics.Debug.dll": "b1028f05d9f82467a1c55225f918c330a8672d23fdbed992dd1570edd1a0e6b9",
+    "System.Diagnostics.DiagnosticSource.dll": "4ca016bda2b44e031894ddf45829f3d46d8693885d606aec01fe3abbc4d4f3a1",
+    "System.Diagnostics.FileVersionInfo.dll": "8c180cf500d70d8d79b95ffbf56d3fbdf28da7deea92bf73eb9346c8376b2e8d",
+    "System.Diagnostics.Process.dll": "66bb6a626e4521e545b9a2b4504362ba9df24fcc29cb9126f29be3a7bded0b66",
+    "System.Diagnostics.StackTrace.dll": "105a32a123f74a6d6fe8e4ca6bb77bde6fbe41c6bafda41667a6deeb2dcadb60",
+    "System.Diagnostics.TextWriterTraceListener.dll": "89c59cd389ee02698dfe8732a22bd681bd463320aeac6f9e77f944c989943aef",
+    "System.Diagnostics.Tools.dll": "f1fa93bf6070918e80350b4ee8783bb7aef06bf53e1c668565e638024610b835",
+    "System.Diagnostics.TraceSource.dll": "ad24c878b680456732a0be80afa63458692543651d4851669b47a54e971c8269",
+    "System.Diagnostics.Tracing.dll": "4ea8ec21bf81353c93a08a19f7b4751ebde71ce1c7a768efae0fb518a8ce9f58",
+    "System.Drawing.Common.dll": "89ea595ccb1fd1384480c1e30bd487c92af5d06d3b06f295323eff601acd9019",
+    "System.Drawing.Primitives.dll": "80042c5be08962f18a85fb26c8ea09c10b1d07185f563964a11ee7f9e14a9ad9",
+    "System.Drawing.dll": "c822d0189e81d4dc664b2478b6760f8471623a5ffd4d2b16b7622081aff6df0e",
+    "System.Dynamic.Runtime.dll": "9e45f3fa1ad1e4662edb3b1b1ec00749fbe25892df72c34a5b440fe64072741c",
+    "System.Formats.Asn1.dll": "5264e685b3dfe168bcd9aab95d375606747a64bd8d9a4d41cd24eb31eef9a64f",
+    "System.Formats.Tar.dll": "9ed5e1cdb34fa9bd358f2be0ea57ba424d3d0c687f0b0790fc4a6099c78ddcca",
+    "System.Globalization.Calendars.dll": "47a4b9f0cc9c2ea394dfa5b1a18f17828c74199e9fbe8ea1603f7eb0daf6f1be",
+    "System.Globalization.Extensions.dll": "55ec079ac5f7a433e3b1acfc53b154c90733d0b627e2cfdd92124cbdb4906ba2",
+    "System.Globalization.dll": "3b37fc2031c6747152de38ab5f8ef6c500f953da13eb963318b342483801e9b5",
+    "System.IO.Compression.Brotli.dll": "9862b6658535af442079ec03cbb6a712c7b782bbe81d37fd8e4cead228fef2d1",
+    "System.IO.Compression.FileSystem.dll": "ef6997aa164a93746eec3a1e3470ca69cf642c2946fddcd3dc5ffbc57e2cec5f",
+    "System.IO.Compression.ZipFile.dll": "110aa56067ae0118672d80282f8c75aa85119395a27265371527e99ba14f97af",
+    "System.IO.Compression.dll": "d056b3de8b5a580c87d7ed3316ffc3ffce98e99d1c0da999f145f199936e8478",
+    "System.IO.FileSystem.AccessControl.dll": "fd48da9516d183026bae2c80c8f56aba336fead7e3ef0b1bdcd20145b7350deb",
+    "System.IO.FileSystem.DriveInfo.dll": "b7bc70e8750c840c0eee8fde12009252c58d185debb577725697266a3fccc6fd",
+    "System.IO.FileSystem.Primitives.dll": "cd7594d6bccc0ce599591f00230d57f41496c0b90809fc63782ac532044a3c26",
+    "System.IO.FileSystem.Watcher.dll": "8217a9a515d4c34c9ee8fc416fa89d7468553b667315883fb5d80e9333f270a7",
+    "System.IO.FileSystem.dll": "9d83a6e061ae36ce608dacc39621b77396d38a7d13717ec3f3245e0414b2c7a2",
+    "System.IO.IsolatedStorage.dll": "1a6ed3f861d2741ce06df94a0aa1a87f02ab92baa147d6692556624eb8e8597e",
+    "System.IO.MemoryMappedFiles.dll": "586b9e8e581dc5b3c424151928ae92c8270eff620e0ddb567cf2c30aa627cb29",
+    "System.IO.Pipelines.dll": "0e4d912ec2bab1e4054d6d4347ca9417b647ddeacfc7fcd476e758a0de72a59e",
+    "System.IO.Pipes.AccessControl.dll": "ef4e8a2c488ab4cc0ec4095f93bc33b8959f49697972b378a17fd0612acf2f2e",
+    "System.IO.Pipes.dll": "a907412a51deb3971b6daf7ac858221d7806afa338954a929d57f3e8bbf72911",
+    "System.IO.UnmanagedMemoryStream.dll": "ab1c5fce56cfb457230a1abd4cdfd7b290754142b7c00c410d7892b85a7a9b74",
+    "System.IO.dll": "37792c287825d73bf49e00d29b6b54a04e762a761cf672590be46dc62f5a7994",
+    "System.Linq.Async.dll": "149757a4113ae6102c425f1469a7cc14deb28635e94cbc9e0404f5e4dc518001",
+    "System.Linq.Expressions.dll": "1ddfe19288caacd3c7ac2f511abed6c24d181a24d1fa8c212c294bf8a61ecca1",
+    "System.Linq.Parallel.dll": "98b640afd8aed158f458cf60317180ab77d8057710e8e786427721d92f7c2eac",
+    "System.Linq.Queryable.dll": "f3ebc4884721d61b6e8650c9e59bf28cb843a063d255fd8addde550b01c1ecc4",
+    "System.Linq.dll": "91786c80cff076a72302c40065d50e6e12b04387a6300b5320bad9ae09e00127",
+    "System.Memory.dll": "3934c92b4432bf10ba6e1dbd11b8598264af51df62e12c38140721ad5a3982bb",
+    "System.Net.Http.Json.dll": "a80f864aaba83f66d76a7ca571b1a411c9adc1ff2e8f84a6fe3499252e2b4c85",
+    "System.Net.Http.dll": "168417a7df24983ff4e076a578b6cdb11f208a180d6fdbcced34649d51260216",
+    "System.Net.HttpListener.dll": "70f9a2a27470c7b75bf62e0ad8816834e7472f6b366bb9cb9f348e233019db7a",
+    "System.Net.Mail.dll": "845497a5854fdcc54bf32f4b5fc48c84dfe91ed95ebaeaf57f65c61dfa131181",
+    "System.Net.NameResolution.dll": "007f0a190028f3d46de3b1053b7391330c2d815482bc53b390d019be186781d0",
+    "System.Net.NetworkInformation.dll": "0e3b29f18ba00b220dc211fc22d8933bc62bb895eeaf9e278675d1e28df644f7",
+    "System.Net.Ping.dll": "8b31ab4460f2756bcd6d063d341afd1c9d474a45f3a3cfe706a42fd63b999220",
+    "System.Net.Primitives.dll": "19ba1ceffde91947339d6fd080677e142a721cae2cbcfd9711ddf7fca0271a77",
+    "System.Net.Quic.dll": "096606adb363f2340093c321ca7229f1ff80087bdcada9cfc0676ecffeb3382b",
+    "System.Net.Requests.dll": "db9bcd9351cfbf87607d5ec4999a80b207745b43856aa5a7e7c061dc1174fa31",
+    "System.Net.Security.dll": "17614a2127da2b5ead0b45fb74bdbaa3feb1b84abcecaa48b0068c81b7581d1a",
+    "System.Net.ServicePoint.dll": "c23bdca592ef04c4242e40d58dab988a084154942b4f3a2eb1f5979d166b50d4",
+    "System.Net.Sockets.dll": "0df6dccba1086c402d758613ad20119b7de4bc62b80766c110552aaa85ef2dba",
+    "System.Net.WebClient.dll": "571f7079229fbaee8a7edfd031fb34169ddd1a051c2c8eea9b9ed154d9c4e8fa",
+    "System.Net.WebHeaderCollection.dll": "bd05643889d46d9ed75fe583fe48805272c86f814362baf3fb4caf5e388ef1b3",
+    "System.Net.WebProxy.dll": "b736a16299fe8f181db86091af6a755da28d7c5b944dff0dc8fb55f7db06fe02",
+    "System.Net.WebSockets.Client.dll": "f3773f37afd30dd3fdddcde50ae8ea0ba38a66269323908c16febe399932c71b",
+    "System.Net.WebSockets.dll": "c37cb5f1f35b0292f48a0f235e3a34b223f80841fe2afabd78acae9010506c9f",
+    "System.Net.dll": "2ddbc25e72469de63a1036804ec0a03893ab7bff09ad92d7120d8749cd5e93ec",
+    "System.Numerics.Vectors.dll": "d5fb45bd4616d1f1760d664ac3e20da0e1d3f7aeb587914236c5c546bca44560",
+    "System.Numerics.dll": "a87fd0646e03560d0b16846f3e87df6e560a4859b244455551bdb172a5ec0463",
+    "System.ObjectModel.dll": "cf62b04476393a3cd2a75fc0bccfb95bb5dcda74cddb83d494f943759110d2c9",
+    "System.Private.CoreLib.dll": "6567c64ee0ffcbaa6fd03bd7eaee4430dadff666f16be08191b52bac9f226ce0",
+    "System.Private.DataContractSerialization.dll": "6b56c4c849e5822e7adefc4e201b89ac0e0cf28d0c880829b7b903ab35aea3cf",
+    "System.Private.Uri.dll": "49b281743206c7e19580e62e0f44cff27be82fd213f75481c7f1443978929477",
+    "System.Private.Xml.Linq.dll": "3bbb970a24f27a67c3a8a7442e5e24e917e03a62bfb2282c0d2e2dabac05b20a",
+    "System.Private.Xml.dll": "fde85477fa305bbc7aa56a9649ae4111dc6ad3c63c262bb87d0360db623c2f43",
+    "System.Reactive.dll": "19f0112cd1f5172ee2688e96ddd44ada39a4bb1cb2315a154b63e9064f6e3dc0",
+    "System.Reactive.xml": "12b0e1495744541d9ec456ef34dc75e9078212f83396998baeaa1bd8b51c5d7f",
+    "System.Reflection.DispatchProxy.dll": "502c91ba5d95c4099f2564a9f7dd744f49df4e85a014f4a950b7a65062bee10d",
+    "System.Reflection.Emit.ILGeneration.dll": "b5050a5054faf1e5c0638001d4fcf45c071216a32a7ef4251bb63d3fc4ae6989",
+    "System.Reflection.Emit.Lightweight.dll": "e4860448c6e6164a9df7fae21c1b1b1e29ac8d5e2440133ef6350d39af198d8c",
+    "System.Reflection.Emit.dll": "aa741bb25674c9dd23129bf538e185cbecfce05dc1e5642ce84fb9d55a8513f8",
+    "System.Reflection.Extensions.dll": "b0f0edc25cca613b2581ad549f61da42cce636ff7d74d1e1dbeb7cdf59a32181",
+    "System.Reflection.Metadata.dll": "c914f1233b397127a6714aa072891f01acee89426e92d833fe9a2b2cbceb1c98",
+    "System.Reflection.Primitives.dll": "88847e4f51190a39f09730c8664ed1629ec7399123384d9b99dde3846e65ad60",
+    "System.Reflection.TypeExtensions.dll": "d687c4d2f1c912c9dddb48a5be7849a3f685ef67c11c6e7dd831f16ad47fd54d",
+    "System.Reflection.dll": "ba79dbb9866e1263794481d29774d3d608481bd1352ddb265a925db30d94d51e",
+    "System.Resources.Reader.dll": "43208f99ea5e7b0ce0193a91f7ded1b85216d625c40f9be7fbebfbc2c33df599",
+    "System.Resources.ResourceManager.dll": "99333e208ba2f239a5daa4a79865bbae5c0efe4b230e0759d0e7252b4b60d1ab",
+    "System.Resources.Writer.dll": "5f4c7283dfb020c3bd659e64a44f037e8c2b5b577c5ebfa72eb3f2a8efb2d1cb",
+    "System.Runtime.Caching.dll": "77c77ce3b1fc7d098765af31f19195522e2c675f63248b699f64441d299f3ead",
+    "System.Runtime.CompilerServices.Unsafe.dll": "84bcbb937c2b42b84a92ff1a5a45e405e1cbfb38ba5daa2a43127a99cd3ab669",
+    "System.Runtime.CompilerServices.VisualC.dll": "eaeea1db0a4f64cd38f2c2273e228f2cc8e947d3b70c1c49458f3981b04e9953",
+    "System.Runtime.Extensions.dll": "43c1f331b02044a89fa9b68d4f23319416a2370802fac5af05699d275fae39f6",
+    "System.Runtime.Handles.dll": "1dca3ed89cf2ed7642a1725be1bb6b30ff237faccc63b12e5ffe3362aa5554fa",
+    "System.Runtime.InteropServices.JavaScript.dll": "2efba79530dc9b92937ff1451da4139e27fcee03e050010c203c516ce795f5db",
+    "System.Runtime.InteropServices.RuntimeInformation.dll": "399c2e5070374b895d76b9babbfa209dfab29d1b8d179311fabfd8e781da453d",
+    "System.Runtime.InteropServices.dll": "aafdf4657471dcda9a7156395b1d4f6eb163d61487ddd7f845e9092718cfb43d",
+    "System.Runtime.Intrinsics.dll": "bc9db41ebe42aff6a0e45be9dcfc67985074587ed1432ad82fd3482e494d83ca",
+    "System.Runtime.Loader.dll": "90f2d0f205f4e558d8b78d26b68cfaf8c731e5b1cf53ca74e4e1b379af314462",
+    "System.Runtime.Numerics.dll": "a00ee84c1b2a5dc7bb704616d9887de752b50175326967cfe24b25e8ea078aaa",
+    "System.Runtime.Serialization.Formatters.dll": "98d01c8f926296216b5de514ade600673425b957190d06b1a497e35adf324377",
+    "System.Runtime.Serialization.Json.dll": "1557dd54146ec38f682d3dd996d4c85e9b5b15db0a72c5dbf0643a1ea09b679a",
+    "System.Runtime.Serialization.Primitives.dll": "6d2d4a6591437b2da3019e700ffdf50d938b987f7fc2968532ed3ac6d806c77a",
+    "System.Runtime.Serialization.Xml.dll": "1f81b1b23ce190e473b9255682f330d30df9085b8b999bc7caf12b38b8334b2d",
+    "System.Runtime.Serialization.dll": "fced95dce1ed141a681ff5c1c6bcd641d02ce703a312f85d681b5f28c4500145",
+    "System.Runtime.dll": "1016e582b55cafad4e1bea7e43a98683183b8f6248f38647e2f1f3fecf392a0d",
+    "System.Security.AccessControl.dll": "d716e2f32499d84ded960d83e2b8318ccc76b680c79f1815324ff685b19834de",
+    "System.Security.Claims.dll": "ce52d8067efa68b59ad6e6425f84f58d613728eeae4b07d40a5ec20b7028ca85",
+    "System.Security.Cryptography.Algorithms.dll": "47991bf4fac54f91074808d09ef825bb2bd1b6fc3cb0b2e94af78dd24aa03e5c",
+    "System.Security.Cryptography.Cng.dll": "63a4a9c765a6aae09cf2c16784aecd0236ce72f58806a66ce5bda7e7c51d4eef",
+    "System.Security.Cryptography.Csp.dll": "5d637abb93137be295debb99e671f3f1c3bc7221a3b03392ae5c88771fc34a36",
+    "System.Security.Cryptography.Encoding.dll": "83ad6addab2b79969805888dcf74df07a541764c94245e193fef5cba75b000ad",
+    "System.Security.Cryptography.OpenSsl.dll": "7c08278c32efe84e48362133d65ad638e3124264e97889261aa2981f96a58b87",
+    "System.Security.Cryptography.Primitives.dll": "470fad9efbb8a3f02ec3a27c2d42e43d96db265c09473b45e483d8a6cfb9f969",
+    "System.Security.Cryptography.ProtectedData.dll": "d186453eebba21e19a90e4fea16c11c3df59ed9610201c5a3c6d636b9864d840",
+    "System.Security.Cryptography.X509Certificates.dll": "40a7cd9570bbbdd2d283bb5f830fe38041f37d16744e968208a3d2f2f3169b37",
+    "System.Security.Cryptography.dll": "07c0c6d2416e8fa393c7904a1cd111cc4134e2e3499b13b73ed897b435df2347",
+    "System.Security.Permissions.dll": "62068c0f6bffb0eb4ec1c6a45a16784caee7565f6c5404d8342089f4ff4b3712",
+    "System.Security.Principal.Windows.dll": "515861cce960ea07e6756549afad7906b76978f9c03e08e899a6e7580acd1fbb",
+    "System.Security.Principal.dll": "06f4592a76651e51a13730fe155e1e0c003b2d4e91d5bc3cea4ea5c3d0a3f455",
+    "System.Security.SecureString.dll": "0789ba500d02e06e13f6818b13b0e48118651b343e4c6996c5fdccab27121724",
+    "System.Security.dll": "53d7aabec78271813294e0b957300b35db0ec76f3baaf512cc8b6c9bfba54eb9",
+    "System.ServiceModel.Web.dll": "fbf9a26b450598ad4e6c26b95727ff3ddb9868dbb44c3bc2a2f8f32ca34b3a67",
+    "System.ServiceProcess.dll": "7fac98eadab2e78f29b9ca047921d0b87fd24c33ade1804ee87808fdb53c5457",
+    "System.Text.Encoding.CodePages.dll": "ceec8ca974fb792be5665347c418276ab4147a4dc2064cd7dbcb420424a8b6b1",
+    "System.Text.Encoding.Extensions.dll": "8bd24a046e77592c5c7ed75df0c8ff4278f31eb3ea280b05c97cdf7b2f4da1ae",
+    "System.Text.Encoding.dll": "4885756032d4d7208fe844d519e947a257f1c8533bc033b0cf05a2aed3a5b3a1",
+    "System.Text.Encodings.Web.dll": "834b606c391e1821196b110600580f0504b696958e9405906e1517bec9ebb233",
+    "System.Text.Json.dll": "3183fcae5c3d40f5ae9d2a12b468f340e7f4ca324daeb969140fd011b9cd8a76",
+    "System.Text.RegularExpressions.dll": "cd19d656a1fdade086e9ac6a94f80a9c320c59edb9ad28278bcf0c0ebb9cf82f",
+    "System.Threading.Channels.dll": "c0560aa50f18183b627d4525de9100e32b62c4c41e9ad128bc06f78a84112b76",
+    "System.Threading.Overlapped.dll": "53b21b2fec15aed3678a4a2c4f2e59571381578dca4b51729333bae81dd77cc3",
+    "System.Threading.Tasks.Dataflow.dll": "03c908c3ee0350e0b618ab0f192ecd3f8a8fe429474c3f64c7a645c52a3a8246",
+    "System.Threading.Tasks.Extensions.dll": "70700e41e5ae54527b592d67fa7fa4da3373b845ce05673e4fc9e756989c45b9",
+    "System.Threading.Tasks.Parallel.dll": "dde0926924013b937b847346512a02592e3560e3d5939c40a19458db3fd5dece",
+    "System.Threading.Tasks.dll": "9dae14e44708d23ad2d58b6665f8568391575dee7947a41c3e95dc93abe830ba",
+    "System.Threading.Thread.dll": "619690779449c2e0cccee11617b675c03631fab874d6068891ebb7b981c373ac",
+    "System.Threading.ThreadPool.dll": "c6e50a46ee4eee386468bf7d4ecacfc3f9d5d06df769e73d3963aa1ae2cc1426",
+    "System.Threading.Timer.dll": "e96e6cb12523b47b7cb3064816de843bf7a7dcbcec8bf2b38740e842bf709277",
+    "System.Threading.dll": "68f26d1957241115cc7c25c3d9764ebb8634e65a618481e97499f244816b719b",
+    "System.Transactions.Local.dll": "c67ae21241b033a60a1577f81306ff9c93952d1fbdbe1fec51ee694ea9bafbdc",
+    "System.Transactions.dll": "58aadada2846d7aeb1a448a6903d103acdf5b929a4b704a83ba3d876ccaa9d8c",
+    "System.ValueTuple.dll": "1ecd74840f9c4ced22957d7f268e2daeded545745e731ccbbc2eace6d8ce37dd",
+    "System.Web.HttpUtility.dll": "a46cd43a0eb18151f57c215f7fdd23b19a47572a781d38a5506174fce6dc639d",
+    "System.Web.dll": "8619347b2f36043680a624e0dcfd0ea8210a9ba7583a21c97fbd8bddb01ad6f0",
+    "System.Windows.Extensions.dll": "810e8767d02d70af173bc33cc1048ff31a7df015fd46cf423a309cc89c50dc69",
+    "System.Windows.dll": "825f34ff702cdc4ab79b095a004b420204980f8ac9287f2a848c8a859068d5b0",
+    "System.Xml.Linq.dll": "cb1db751fef54858ed91800687e4c2c6ac61e931a8d8f5b319b13bd5f15f7cca",
+    "System.Xml.ReaderWriter.dll": "a0509d79084047b7a946850a1dfdb13aace978e59eb3130062c0c4f5d2938593",
+    "System.Xml.Serialization.dll": "9c4fa6099b1bfee74c1d8177170a574dab57edf94e1da73271f34f6fcc0b6665",
+    "System.Xml.XDocument.dll": "1fbb73086fccd88281e783e0b1b355bbc63571844b6c5ea7f6e5ebadf242f1d1",
+    "System.Xml.XPath.XDocument.dll": "c6e386de2e90da836644ada3b83c6204b53da16cb1e627f12817d67a6a778b62",
+    "System.Xml.XPath.dll": "70b54ef9d6b83fc7b3e0c90ef026b1df3bec06e8df1c72587863bbe25359bd39",
+    "System.Xml.XmlDocument.dll": "d120e0fc31455fc9a21f03296e030da79a53e0125bf686ed8ab55cbb6c36d580",
+    "System.Xml.XmlSerializer.dll": "20d60da96df7d8b9b35ef14e39ae7d8f087d30a40074b4c2c4c04daec5ea8ea1",
+    "System.Xml.dll": "fd9b55848fd8186c6375f55424b410a009a072da92498bfebda39dbbeb81b86a",
+    "System.dll": "49996801bdf92a57d775766a92b471210381a50019a06927886dfc9d9cd3e679",
+    "Tomlyn.dll": "f2e4d363710685400b67cd2ed07eea4081f93fb6877d46081e518d5b1b09f5a8",
+    "WindowsBase.dll": "e8000373e19df18115bc2a9bc13281d558c6bde276318739d3e4dbad852a8235",
+    "allow_on_mac.sh": "d4d1a45881ace79977d2afcc1b95a1259303b7fd1651e200af3778529c88e036",
+    "createdump": "b9d4c4f385397ea3b414d6ba2481025f06c7581bf996986107b6af39d957ba6d",
+    "dafny": "e540b4826363afb87c326446239a682d45086905425fa6299c103eca9693846d",
+    "libSystem.Globalization.Native.so": "b5082272ac3dd5341c33d8c1a3284a7add46e443a2f66a3d0b1a7b433bd66c04",
+    "libSystem.IO.Compression.Native.so": "978c5dcf503859cc56410aa7109adb87426ca813867b146f4b900ef6eaf913f6",
+    "libSystem.Native.so": "4b4d885db7ad162f289c47b0b810b711191039fed7277434d2257b2fbf49244c",
+    "libSystem.Net.Security.Native.so": "51e82aa382801ab9bccb7848d52045f0ce372e4fc55c700d2535755a5fcc219f",
+    "libSystem.Security.Cryptography.Native.OpenSsl.so": "34e91d8fbaa33aab6bd12123c18e4fbd95cccb6c22b6f8ed12dae9516c9c0de0",
+    "libclrgc.so": "8dad6ce636a941f5b649f63f3955fef85ffcf9a57e0f314cdc79610dbf85959c",
+    "libclrjit.so": "5c5837f0d8305c76eee9fe70fdc37948fed55183548ff71b84845ffc4c0171b4",
+    "libcoreclr.so": "4b151f1fbc0283f3c8d965a016fa49f27b3dedadf4300988b43388dbe9fcfab8",
+    "libcoreclrtraceptprovider.so": "078140e055cc7ab3f2cc0a6c09dfc44f725829948b7ccf9674ff75d56d860f6d",
+    "libhostfxr.so": "aa4e74730b559dd6f8e17fd307cc30473be5c207cc3eac22fd592342f13ae7cc",
+    "libhostpolicy.so": "ee7f09008cc001b5a422aeaac911b67b3ab1b076c5f18743ba763f80d789fb2b",
+    "libmscordaccore.so": "1f76678d72e2ee83ccac12688aedf665641bbcfa88349f015d866aed02c3063c",
+    "libmscordbi.so": "0e379e490af563d990c43b749f9de81250f22412dd5a21724a22de6f748f34ae",
+    "mscorlib.dll": "15a487c3d734b50ae765d1f45ad47f3147dc60cb50d427ffd6a5a109b1832466",
+    "netstandard.dll": "8083519cd5fe60af25a3f95d239f1a08698d5b06f59a64ac997cbb2ae298be74",
+    "quicktest.out": "acb88baa3ebdaee34cf8a5fdc3a6c26ac371abfc5f8dc923bb9cafe729d0682f",
+    "quicktest.sh": "26fd8df12ea53c5df44d32ab55c4dbc5d01455e6af427ab12c1a698a9caa1fae",
+    "testhost.dll": "30a8e3ece9e029fd6de2a96d1f84193d643873da75401c231607802119e7f57d",
+    "z3/bin/z3-4.12.1": "22214e518eed9eec867d18b485e7b2570d09cbf1d94a47c8eec6ec4de0287eff",
+    "z3/bin/z3-4.14.1": "5a4f295b2e64abd2e2463a321d33f8054585083230203a55fa57982a1843d559"
+  },
+  "tool_versions": {
+    "dafny": "4.11.0",
+    "backend": "bundled Z3 4.12.1",
+    "productshape": "0.26.1"
+  },
+  "stages": [
+    {
+      "stage": "baseline",
+      "revision": "cc2d96e9b1ff70df6bde7cda12323b9ccf92b85b",
+      "formal": {
+        "z3": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": false,
+          "cache_source": null,
+          "fingerprint": "98a464ec2d44469db9a82feb37bbf7db411f79e30a3da7bdfe892ed6f5f52161",
+          "solver_sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01",
+          "full_recheck_seconds": 0.070511
+        },
+        "cvc5": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": false,
+          "cache_source": null,
+          "fingerprint": "245cacd810b71d80c38c3bf599ce095042f4caf3678f084f589fe74dbb4ad44d",
+          "solver_sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102",
+          "full_recheck_seconds": 0.062299
+        },
+        "run_revision": "ea4f76d796b15269c8b9b571d1c8dcdbee31a93c"
+      },
+      "evidence": {
+        "documents": [
+          {
+            "file": "current-evidence.json",
+            "modelRevision": "ea4f76d796b15269c8b9b571d1c8dcdbee31a93c",
+            "evidenceResults": [
+              {
+                "testId": "booking/conditional-invariant",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              },
+              {
+                "testId": "authorization/encoded-policy",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              }
+            ],
+            "citations": [
+              {
+                "id": "SB-A",
+                "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+                "source": "current-evidence.json",
+                "line": 1,
+                "form": "verification-evidence",
+                "evidenceField": "results[1].citations[1].id"
+              },
+              {
+                "id": "SB-AUTH",
+                "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+                "source": "current-evidence.json",
+                "line": 2,
+                "form": "verification-evidence",
+                "evidenceField": "results[2].citations[1].id"
+              }
+            ],
+            "diagnostics": [],
+            "runRevision": "ea4f76d796b15269c8b9b571d1c8dcdbee31a93c"
+          }
+        ],
+        "diagnostics": []
+      },
+      "citations": {
+        "schema": "product-definition-as-code/citations/v1alpha1",
+        "targets": [
+          "consumers"
+        ],
+        "citations": [
+          {
+            "id": "UC-A",
+            "digest": "sha256:f37f3113c3ebf09bb744f3f7a8e1f31d7a61e26be3a2cefb1c18242312e0a286",
+            "source": "consumers/proof-contract.md",
+            "line": 3,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "SB-A",
+            "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+            "source": "consumers/proof-contract.md",
+            "line": 4,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "SB-AUTH",
+            "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+            "source": "consumers/proof-contract.md",
+            "line": 5,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "BR-A",
+            "digest": "sha256:ab9ba5ddfcbba6b1505c19691a971d9df47f8ad31b40947bdb60ea3ec33b2380",
+            "source": "consumers/rule-contract.md",
+            "line": 3,
+            "form": "inline",
+            "status": "current"
+          }
+        ],
+        "diagnostics": [
+          {
+            "severity": "warning",
+            "code": "PRODUCT105",
+            "message": "Business rule 'BR-UNRELATED' has no consumers",
+            "file": "docs/product/model/business-rules/br-unrelated.md",
+            "artifact": "BR-UNRELATED"
+          }
+        ],
+        "summary": {
+          "total": 4,
+          "current": 4,
+          "stale": 0,
+          "tampered": 0,
+          "unresolved": 0,
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "stage": "rule",
+      "change": "CHG-LEAD",
+      "revision": "2016a62cf3dfc90c0fa514a8ea5c3d61c7211142",
+      "changed": [
+        "BR-A"
+      ],
+      "one_hop_causes": [
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-lead/change.md",
+          "change": "CHG-LEAD",
+          "artifact": "UC-A",
+          "target": "BR-A",
+          "field": "governed-by",
+          "message": "existing governed-by impact from BR-A is not accounted for"
+        },
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-lead/change.md",
+          "change": "CHG-LEAD",
+          "artifact": "SB-A",
+          "target": "BR-A",
+          "field": "illustrates",
+          "message": "existing illustrates impact from BR-A is not accounted for"
+        },
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-lead/change.md",
+          "change": "CHG-LEAD",
+          "artifact": "LC-A",
+          "target": "BR-A",
+          "field": "transitions[].governed-by",
+          "message": "existing transitions[].governed-by impact from BR-A is not accounted for"
+        }
+      ],
+      "direct_uc_changed": false,
+      "model_changed": true,
+      "formal": {
+        "z3": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": false,
+          "cache_source": null,
+          "fingerprint": "235654677a8032432773403abd33793490d1deb138e1ad29015aae10955b9911",
+          "solver_sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01",
+          "full_recheck_seconds": 0.068831
+        },
+        "cvc5": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": false,
+          "cache_source": null,
+          "fingerprint": "3563655c6d6cdec8ae28cbc47dabef915abfeb3f94446404406816d0cabb3275",
+          "solver_sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102",
+          "full_recheck_seconds": 0.062256
+        },
+        "run_revision": "d67ece2b872951271cf7d5496a62da2912e8da32"
+      },
+      "post_apply_full_recheck": {
+        "z3": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": true,
+          "cache_source": "rule-overlay",
+          "fingerprint": "235654677a8032432773403abd33793490d1deb138e1ad29015aae10955b9911",
+          "solver_sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01",
+          "full_recheck_seconds": 0.074532
+        },
+        "cvc5": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": true,
+          "cache_source": "rule-overlay",
+          "fingerprint": "3563655c6d6cdec8ae28cbc47dabef915abfeb3f94446404406816d0cabb3275",
+          "solver_sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102",
+          "full_recheck_seconds": 0.05839
+        },
+        "run_revision": "207247d3a5664096ce9252abfd479aa2a37ae9d1"
+      },
+      "changed_declared_formal_dependencies": {
+        "booking": [
+          "BR-A"
+        ],
+        "authorization": [],
+        "examples": [
+          "BR-A"
+        ]
+      },
+      "forecast": [
+        {
+          "id": "BR-A",
+          "source": "consumers/rule-contract.md",
+          "line": 3,
+          "form": "inline",
+          "prospectiveStatus": "stale"
+        }
+      ],
+      "evidence_before_new_run": {
+        "documents": [
+          {
+            "file": "current-evidence.json",
+            "modelRevision": "d67ece2b872951271cf7d5496a62da2912e8da32",
+            "evidenceResults": [
+              {
+                "testId": "booking/conditional-invariant",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              },
+              {
+                "testId": "authorization/encoded-policy",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              }
+            ],
+            "citations": [
+              {
+                "id": "SB-A",
+                "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+                "source": "current-evidence.json",
+                "line": 1,
+                "form": "verification-evidence",
+                "evidenceField": "results[1].citations[1].id"
+              },
+              {
+                "id": "SB-AUTH",
+                "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+                "source": "current-evidence.json",
+                "line": 2,
+                "form": "verification-evidence",
+                "evidenceField": "results[2].citations[1].id"
+              }
+            ],
+            "diagnostics": [],
+            "runRevision": "ea4f76d796b15269c8b9b571d1c8dcdbee31a93c"
+          }
+        ],
+        "diagnostics": []
+      },
+      "citations_before_new_run": {
+        "schema": "product-definition-as-code/citations/v1alpha1",
+        "targets": [
+          "consumers"
+        ],
+        "citations": [
+          {
+            "id": "UC-A",
+            "digest": "sha256:f37f3113c3ebf09bb744f3f7a8e1f31d7a61e26be3a2cefb1c18242312e0a286",
+            "source": "consumers/proof-contract.md",
+            "line": 3,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "SB-A",
+            "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+            "source": "consumers/proof-contract.md",
+            "line": 4,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "SB-AUTH",
+            "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+            "source": "consumers/proof-contract.md",
+            "line": 5,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "BR-A",
+            "digest": "sha256:ab9ba5ddfcbba6b1505c19691a971d9df47f8ad31b40947bdb60ea3ec33b2380",
+            "source": "consumers/rule-contract.md",
+            "line": 3,
+            "form": "inline",
+            "status": "stale"
+          }
+        ],
+        "diagnostics": [
+          {
+            "severity": "warning",
+            "code": "PRODUCT061",
+            "message": "Citation of 'BR-A' is stale: canonical content changed since the citation was recorded",
+            "file": "consumers/rule-contract.md",
+            "target": "BR-A",
+            "line": 3
+          },
+          {
+            "severity": "warning",
+            "code": "PRODUCT105",
+            "message": "Business rule 'BR-UNRELATED' has no consumers",
+            "file": "docs/product/model/business-rules/br-unrelated.md",
+            "artifact": "BR-UNRELATED"
+          }
+        ],
+        "summary": {
+          "total": 4,
+          "current": 3,
+          "stale": 1,
+          "tampered": 0,
+          "unresolved": 0,
+          "errors": 0,
+          "warnings": 2
+        }
+      },
+      "new_evidence": {
+        "documents": [
+          {
+            "file": "current-evidence.json",
+            "modelRevision": "207247d3a5664096ce9252abfd479aa2a37ae9d1",
+            "evidenceResults": [
+              {
+                "testId": "booking/conditional-invariant",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              },
+              {
+                "testId": "authorization/encoded-policy",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              }
+            ],
+            "citations": [
+              {
+                "id": "SB-A",
+                "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+                "source": "current-evidence.json",
+                "line": 1,
+                "form": "verification-evidence",
+                "evidenceField": "results[1].citations[1].id"
+              },
+              {
+                "id": "SB-AUTH",
+                "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+                "source": "current-evidence.json",
+                "line": 2,
+                "form": "verification-evidence",
+                "evidenceField": "results[2].citations[1].id"
+              }
+            ],
+            "diagnostics": [],
+            "runRevision": "207247d3a5664096ce9252abfd479aa2a37ae9d1"
+          }
+        ],
+        "diagnostics": []
+      },
+      "synthetic_review_reason": "Synthetic review: existing inclusive day-30 SB remains valid; UC/LC defer to the changed rule. New wrapper explicitly uses lead 30; old proof remains historical."
+    },
+    {
+      "stage": "domain",
+      "change": "CHG-FOOTPRINT",
+      "revision": "2ae09819ef4219ac72ebe31fbe9c9ee492da32d1",
+      "changed": [
+        "SB-A",
+        "LC-A",
+        "TERM-A",
+        "UC-A"
+      ],
+      "one_hop_causes": [
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-footprint/change.md",
+          "change": "CHG-FOOTPRINT",
+          "artifact": "SB-AUTH",
+          "target": "UC-A",
+          "field": "illustrates",
+          "message": "existing illustrates impact from UC-A is not accounted for"
+        },
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-footprint/change.md",
+          "change": "CHG-FOOTPRINT",
+          "artifact": "BR-A",
+          "target": "TERM-A",
+          "field": "uses-terms",
+          "message": "existing uses-terms impact from TERM-A is not accounted for"
+        }
+      ],
+      "direct_uc_changed": true,
+      "model_changed": true,
+      "formal": {
+        "z3": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": false,
+          "cache_source": null,
+          "fingerprint": "0593d0f8a9f630cd9df9b104e6e3c7884b41db7943219f1ab05040f078c67bde",
+          "solver_sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01",
+          "full_recheck_seconds": 0.076172
+        },
+        "cvc5": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": false,
+          "cache_source": null,
+          "fingerprint": "676fddfb025d3c553f243c5aab5f9a5a4cf40b7acdeeb446fa9d88b0a85cc607",
+          "solver_sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102",
+          "full_recheck_seconds": 0.064259
+        },
+        "run_revision": "7d3ce68a2b96e20ad2ce12c8ede8485abe57604c"
+      },
+      "post_apply_full_recheck": {
+        "z3": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": true,
+          "cache_source": "domain-overlay",
+          "fingerprint": "0593d0f8a9f630cd9df9b104e6e3c7884b41db7943219f1ab05040f078c67bde",
+          "solver_sha256": "fcd0ca765d1c0b4eac776f442ec0f10294b9a6416be91fad4e52fa19012c8d01",
+          "full_recheck_seconds": 0.086723
+        },
+        "cvc5": {
+          "statuses": [
+            "sat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "unsat",
+            "sat",
+            "sat"
+          ],
+          "cache_hit": true,
+          "cache_source": "domain-overlay",
+          "fingerprint": "676fddfb025d3c553f243c5aab5f9a5a4cf40b7acdeeb446fa9d88b0a85cc607",
+          "solver_sha256": "6aecddf466552b83bb5883756c7955e0c9d5ddcc6d7f45b48c2f6e06a741b102",
+          "full_recheck_seconds": 0.061086
+        },
+        "run_revision": "870f8e4657d494ed28bb8f972c3123cf7f1cf314"
+      },
+      "changed_declared_formal_dependencies": {
+        "booking": [
+          "TERM-A",
+          "LC-A",
+          "UC-A"
+        ],
+        "authorization": [
+          "UC-A"
+        ],
+        "examples": [
+          "SB-A",
+          "TERM-A",
+          "LC-A"
+        ]
+      },
+      "forecast": [
+        {
+          "id": "UC-A",
+          "source": "consumers/proof-contract.md",
+          "line": 3,
+          "form": "inline",
+          "prospectiveStatus": "stale"
+        },
+        {
+          "id": "SB-A",
+          "source": "consumers/proof-contract.md",
+          "line": 4,
+          "form": "inline",
+          "prospectiveStatus": "stale"
+        },
+        {
+          "id": "SB-A",
+          "source": "current-evidence.json",
+          "entry": 1,
+          "form": "verification-evidence",
+          "prospectiveStatus": "stale"
+        }
+      ],
+      "evidence_before_new_run": {
+        "documents": [
+          {
+            "file": "current-evidence.json",
+            "modelRevision": "7d3ce68a2b96e20ad2ce12c8ede8485abe57604c",
+            "evidenceResults": [
+              {
+                "testId": "booking/conditional-invariant",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "stale"
+                ]
+              },
+              {
+                "testId": "authorization/encoded-policy",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              }
+            ],
+            "citations": [
+              {
+                "id": "SB-A",
+                "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+                "source": "current-evidence.json",
+                "line": 1,
+                "form": "verification-evidence",
+                "evidenceField": "results[1].citations[1].id"
+              },
+              {
+                "id": "SB-AUTH",
+                "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+                "source": "current-evidence.json",
+                "line": 2,
+                "form": "verification-evidence",
+                "evidenceField": "results[2].citations[1].id"
+              }
+            ],
+            "diagnostics": [
+              {
+                "severity": "warning",
+                "code": "PRODUCT061",
+                "message": "Citation of 'SB-A' is stale: canonical content changed since the citation was recorded",
+                "file": "current-evidence.json",
+                "target": "SB-A",
+                "entry": 1
+              }
+            ],
+            "runRevision": "207247d3a5664096ce9252abfd479aa2a37ae9d1"
+          }
+        ],
+        "diagnostics": [
+          {
+            "severity": "warning",
+            "code": "PRODUCT061",
+            "message": "Citation of 'SB-A' is stale: canonical content changed since the citation was recorded",
+            "file": "current-evidence.json",
+            "target": "SB-A",
+            "entry": 1
+          }
+        ]
+      },
+      "citations_before_new_run": {
+        "schema": "product-definition-as-code/citations/v1alpha1",
+        "targets": [
+          "consumers"
+        ],
+        "citations": [
+          {
+            "id": "UC-A",
+            "digest": "sha256:f37f3113c3ebf09bb744f3f7a8e1f31d7a61e26be3a2cefb1c18242312e0a286",
+            "source": "consumers/proof-contract.md",
+            "line": 3,
+            "form": "inline",
+            "status": "stale"
+          },
+          {
+            "id": "SB-A",
+            "digest": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+            "source": "consumers/proof-contract.md",
+            "line": 4,
+            "form": "inline",
+            "status": "stale"
+          },
+          {
+            "id": "SB-AUTH",
+            "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+            "source": "consumers/proof-contract.md",
+            "line": 5,
+            "form": "inline",
+            "status": "current"
+          },
+          {
+            "id": "BR-A",
+            "digest": "sha256:ab9ba5ddfcbba6b1505c19691a971d9df47f8ad31b40947bdb60ea3ec33b2380",
+            "source": "consumers/rule-contract.md",
+            "line": 3,
+            "form": "inline",
+            "status": "stale"
+          }
+        ],
+        "diagnostics": [
+          {
+            "severity": "warning",
+            "code": "PRODUCT061",
+            "message": "Citation of 'UC-A' is stale: canonical content changed since the citation was recorded",
+            "file": "consumers/proof-contract.md",
+            "target": "UC-A",
+            "line": 3
+          },
+          {
+            "severity": "warning",
+            "code": "PRODUCT061",
+            "message": "Citation of 'SB-A' is stale: canonical content changed since the citation was recorded",
+            "file": "consumers/proof-contract.md",
+            "target": "SB-A",
+            "line": 4
+          },
+          {
+            "severity": "warning",
+            "code": "PRODUCT061",
+            "message": "Citation of 'BR-A' is stale: canonical content changed since the citation was recorded",
+            "file": "consumers/rule-contract.md",
+            "target": "BR-A",
+            "line": 3
+          },
+          {
+            "severity": "warning",
+            "code": "PRODUCT105",
+            "message": "Business rule 'BR-UNRELATED' has no consumers",
+            "file": "docs/product/model/business-rules/br-unrelated.md",
+            "artifact": "BR-UNRELATED"
+          }
+        ],
+        "summary": {
+          "total": 4,
+          "current": 1,
+          "stale": 3,
+          "tampered": 0,
+          "unresolved": 0,
+          "errors": 0,
+          "warnings": 4
+        }
+      },
+      "new_evidence": {
+        "documents": [
+          {
+            "file": "current-evidence.json",
+            "modelRevision": "870f8e4657d494ed28bb8f972c3123cf7f1cf314",
+            "evidenceResults": [
+              {
+                "testId": "booking/conditional-invariant",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              },
+              {
+                "testId": "authorization/encoded-policy",
+                "level": "domain",
+                "outcome": "passed",
+                "citationStatuses": [
+                  "current"
+                ]
+              }
+            ],
+            "citations": [
+              {
+                "id": "SB-A",
+                "digest": "sha256:565a402893c2274789756e08cc0e5e6fa6b341d68ce5423aeb1599badd6d6306",
+                "source": "current-evidence.json",
+                "line": 1,
+                "form": "verification-evidence",
+                "evidenceField": "results[1].citations[1].id"
+              },
+              {
+                "id": "SB-AUTH",
+                "digest": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+                "source": "current-evidence.json",
+                "line": 2,
+                "form": "verification-evidence",
+                "evidenceField": "results[2].citations[1].id"
+              }
+            ],
+            "diagnostics": [],
+            "runRevision": "870f8e4657d494ed28bb8f972c3123cf7f1cf314"
+          }
+        ],
+        "diagnostics": []
+      },
+      "synthetic_review_reason": "Synthetic review: TERM, concrete SB and explicit one-slot UC/LC meanings change together. New wrapper uses footprint 2; old executable remains historical, never silently renewed."
+    }
+  ],
+  "bridge": [
+    {
+      "label": "baseline-bridge",
+      "product_revision": "cc2d96e9b1ff70df6bde7cda12323b9ccf92b85b",
+      "source_pins": {
+        "ACT-A": "sha256:c702eac25c9507c232eaf2f5cf6f28b9397258d0a2e01c1e73644086e80d973a",
+        "SB-A": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+        "SB-AUTH": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+        "BR-A": "sha256:ab9ba5ddfcbba6b1505c19691a971d9df47f8ad31b40947bdb60ea3ec33b2380",
+        "BR-AUTH": "sha256:84437de2cf63cf0349e2be58cd614668ce1fcf2834020084a8bc25cefa29b1e3",
+        "BR-UNRELATED": "sha256:e72a5b474524a6d4e6094eb0909f5c9cc27131ffd314307977c738a3f7298495",
+        "BC-A": "sha256:ceb42c17de12ad554e9cd8cf72b81b091df1fea97594ca082ed37b116f3af2c9",
+        "LC-A": "sha256:d76758566bc52374828cebaf2d1b7c504fa7857a8b6450e37ed1ec69cb32ae3d",
+        "TERM-A": "sha256:1db980559de469cd4b31aba03fb9b16160a09a272e29eef7a0a4f6467882e09a",
+        "TERM-IDENTITY": "sha256:41bc172e5bae394b90537313d8e8e09a23c3f6ad9ec9716bdd4f934684d26cce",
+        "UC-A": "sha256:f37f3113c3ebf09bb744f3f7a8e1f31d7a61e26be3a2cefb1c18242312e0a286"
+      },
+      "semantic_interpretation": {
+        "footprint": 1,
+        "lead_days": 60,
+        "trusted_issuers": [
+          0
+        ],
+        "expire_requested": false,
+        "example": {
+          "capacity": 1,
+          "next_used": 1
+        }
+      },
+      "contract_sha256": "f9220f8f4c486e5ea330d119b1246bdb63ff87a2a9d2d988eb7705a441977bb2",
+      "generated_sha256": {
+        "booking-py/System_/__init__.py": "96b6e33c036bc3aeab6d1810c7aef085184d09c407bdec032ea89d7a98843edf",
+        "booking-py/__main__.py": "69f22af7109912f00ba910977c034ae2130e0ba6e41478e070bc128cbd61e6b3",
+        "booking-py/_dafny/__init__.py": "18d39decdedad0e188456e15d17f1dcd5113c4abc258ad6cb718e39534555e7a",
+        "booking-py/booking-py.dtr": "8353c434868cce40cc78d926dac138aa30e68e77a29b8aaefb7ba2efd37e52ac",
+        "booking-py/module_.py": "edd1109409c7261fdb0bcf2e383a2091dc77ed13a5be8a9d45695c2c344aafda",
+        "booking.dfy": "f9220f8f4c486e5ea330d119b1246bdb63ff87a2a9d2d988eb7705a441977bb2"
+      },
+      "runtime_cases": 922,
+      "runtime_mismatches": 0,
+      "path_calls": {
+        "Current": 922,
+        "Step": 922
+      },
+      "verification_receipt": "baseline-bridge-verify",
+      "runtime_receipt": "baseline-bridge-runtime",
+      "formal_dependencies": {
+        "capacity-and-transition": [
+          "BR-A",
+          "TERM-A",
+          "LC-A",
+          "UC-A"
+        ],
+        "structured-example": [
+          "SB-A"
+        ],
+        "authority": [
+          "fixture-authority.json"
+        ]
+      },
+      "scope": "booking path only; authorization identity/provider and adoption costs not verified",
+      "record_revision": "d67ece2b872951271cf7d5496a62da2912e8da32"
+    },
+    {
+      "label": "rule-bridge",
+      "product_revision": "2016a62cf3dfc90c0fa514a8ea5c3d61c7211142",
+      "source_pins": {
+        "ACT-A": "sha256:c702eac25c9507c232eaf2f5cf6f28b9397258d0a2e01c1e73644086e80d973a",
+        "SB-A": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+        "SB-AUTH": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+        "BR-A": "sha256:630fb791148bd301b219ba81b409eb72eb51d66dcb2232d07ca623b16bb9bdde",
+        "BR-AUTH": "sha256:84437de2cf63cf0349e2be58cd614668ce1fcf2834020084a8bc25cefa29b1e3",
+        "BR-UNRELATED": "sha256:e72a5b474524a6d4e6094eb0909f5c9cc27131ffd314307977c738a3f7298495",
+        "BC-A": "sha256:ceb42c17de12ad554e9cd8cf72b81b091df1fea97594ca082ed37b116f3af2c9",
+        "LC-A": "sha256:d76758566bc52374828cebaf2d1b7c504fa7857a8b6450e37ed1ec69cb32ae3d",
+        "TERM-A": "sha256:1db980559de469cd4b31aba03fb9b16160a09a272e29eef7a0a4f6467882e09a",
+        "TERM-IDENTITY": "sha256:41bc172e5bae394b90537313d8e8e09a23c3f6ad9ec9716bdd4f934684d26cce",
+        "UC-A": "sha256:f37f3113c3ebf09bb744f3f7a8e1f31d7a61e26be3a2cefb1c18242312e0a286"
+      },
+      "semantic_interpretation": {
+        "footprint": 1,
+        "lead_days": 30,
+        "trusted_issuers": [
+          0
+        ],
+        "expire_requested": false,
+        "example": {
+          "capacity": 1,
+          "next_used": 1
+        }
+      },
+      "contract_sha256": "e36c1e54c50ff081f6bc23f66790e080d3bc6c4f1fe9403122a46826499d415e",
+      "generated_sha256": {
+        "booking-py/System_/__init__.py": "96b6e33c036bc3aeab6d1810c7aef085184d09c407bdec032ea89d7a98843edf",
+        "booking-py/__main__.py": "69f22af7109912f00ba910977c034ae2130e0ba6e41478e070bc128cbd61e6b3",
+        "booking-py/_dafny/__init__.py": "18d39decdedad0e188456e15d17f1dcd5113c4abc258ad6cb718e39534555e7a",
+        "booking-py/booking-py.dtr": "8353c434868cce40cc78d926dac138aa30e68e77a29b8aaefb7ba2efd37e52ac",
+        "booking-py/module_.py": "a76d39b37cb4d280eca29e87d2103709aaa760c369f3b20437f21d53d6b53b43",
+        "booking.dfy": "e36c1e54c50ff081f6bc23f66790e080d3bc6c4f1fe9403122a46826499d415e"
+      },
+      "runtime_cases": 922,
+      "runtime_mismatches": 0,
+      "path_calls": {
+        "Current": 922,
+        "Step": 922
+      },
+      "verification_receipt": "rule-bridge-verify",
+      "runtime_receipt": "rule-bridge-runtime",
+      "formal_dependencies": {
+        "capacity-and-transition": [
+          "BR-A",
+          "TERM-A",
+          "LC-A",
+          "UC-A"
+        ],
+        "structured-example": [
+          "SB-A"
+        ],
+        "authority": [
+          "fixture-authority.json"
+        ]
+      },
+      "scope": "booking path only; authorization identity/provider and adoption costs not verified",
+      "record_revision": "7d3ce68a2b96e20ad2ce12c8ede8485abe57604c"
+    },
+    {
+      "label": "domain-bridge",
+      "product_revision": "2ae09819ef4219ac72ebe31fbe9c9ee492da32d1",
+      "source_pins": {
+        "ACT-A": "sha256:c702eac25c9507c232eaf2f5cf6f28b9397258d0a2e01c1e73644086e80d973a",
+        "SB-A": "sha256:565a402893c2274789756e08cc0e5e6fa6b341d68ce5423aeb1599badd6d6306",
+        "SB-AUTH": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+        "BR-A": "sha256:630fb791148bd301b219ba81b409eb72eb51d66dcb2232d07ca623b16bb9bdde",
+        "BR-AUTH": "sha256:84437de2cf63cf0349e2be58cd614668ce1fcf2834020084a8bc25cefa29b1e3",
+        "BR-UNRELATED": "sha256:e72a5b474524a6d4e6094eb0909f5c9cc27131ffd314307977c738a3f7298495",
+        "BC-A": "sha256:ceb42c17de12ad554e9cd8cf72b81b091df1fea97594ca082ed37b116f3af2c9",
+        "LC-A": "sha256:3b5b7256fb79dfb66d95e9eb5e8f27e3a32b7248ebfef2096853dfc6a05c28d8",
+        "TERM-A": "sha256:71daadc318856b4c18978e8bcf619eea0fe2f91e82186c4073f98f694dce7f64",
+        "TERM-IDENTITY": "sha256:41bc172e5bae394b90537313d8e8e09a23c3f6ad9ec9716bdd4f934684d26cce",
+        "UC-A": "sha256:faebd0c0f51bf4d96e0f20a6100616336ed6cac7c581a91fddeb3267a19e27c0"
+      },
+      "semantic_interpretation": {
+        "footprint": 2,
+        "lead_days": 30,
+        "trusted_issuers": [
+          0
+        ],
+        "expire_requested": false,
+        "example": {
+          "capacity": 2,
+          "next_used": 2
+        }
+      },
+      "contract_sha256": "4e4455199f61a0c61627ed474aefde219a8591758cedbf12ed1a713f016d0dc9",
+      "generated_sha256": {
+        "booking-py/System_/__init__.py": "96b6e33c036bc3aeab6d1810c7aef085184d09c407bdec032ea89d7a98843edf",
+        "booking-py/__main__.py": "69f22af7109912f00ba910977c034ae2130e0ba6e41478e070bc128cbd61e6b3",
+        "booking-py/_dafny/__init__.py": "18d39decdedad0e188456e15d17f1dcd5113c4abc258ad6cb718e39534555e7a",
+        "booking-py/booking-py.dtr": "8353c434868cce40cc78d926dac138aa30e68e77a29b8aaefb7ba2efd37e52ac",
+        "booking-py/module_.py": "9f5a2e0e31a6a1a209ca27d567fbba245153025aa7661c0db8674e9f74e54697",
+        "booking.dfy": "4e4455199f61a0c61627ed474aefde219a8591758cedbf12ed1a713f016d0dc9"
+      },
+      "runtime_cases": 886,
+      "runtime_mismatches": 0,
+      "path_calls": {
+        "Current": 886,
+        "Step": 886
+      },
+      "verification_receipt": "domain-bridge-verify",
+      "runtime_receipt": "domain-bridge-runtime",
+      "formal_dependencies": {
+        "capacity-and-transition": [
+          "BR-A",
+          "TERM-A",
+          "LC-A",
+          "UC-A"
+        ],
+        "structured-example": [
+          "SB-A"
+        ],
+        "authority": [
+          "fixture-authority.json"
+        ]
+      },
+      "scope": "booking path only; authorization identity/provider and adoption costs not verified",
+      "record_revision": "0e3875dd802a28ff539e3dd7ce6f23189b0fe533"
+    }
+  ],
+  "approvals": [
+    {
+      "change": "CHG-INITIAL",
+      "authority_sha256": "250eb374f15c3a1982f153af8d6c3bdccea8f31f311c883cbed39b6425a8b4f8",
+      "proposed": {
+        "UC-A": "sha256:f37f3113c3ebf09bb744f3f7a8e1f31d7a61e26be3a2cefb1c18242312e0a286",
+        "TERM-IDENTITY": "sha256:41bc172e5bae394b90537313d8e8e09a23c3f6ad9ec9716bdd4f934684d26cce",
+        "TERM-A": "sha256:1db980559de469cd4b31aba03fb9b16160a09a272e29eef7a0a4f6467882e09a",
+        "SB-AUTH": "sha256:aed8f9868cf29098eb43b9f1e4890baad995d71bd258ebcfbc91a6238c71e4b9",
+        "SB-A": "sha256:64f271087a10f33e5465cdca78473d4a05644b2705e5fc7ece1fb3516fdb8d3d",
+        "LC-A": "sha256:d76758566bc52374828cebaf2d1b7c504fa7857a8b6450e37ed1ec69cb32ae3d",
+        "BR-UNRELATED": "sha256:e72a5b474524a6d4e6094eb0909f5c9cc27131ffd314307977c738a3f7298495",
+        "BR-AUTH": "sha256:84437de2cf63cf0349e2be58cd614668ce1fcf2834020084a8bc25cefa29b1e3",
+        "BR-A": "sha256:ab9ba5ddfcbba6b1505c19691a971d9df47f8ad31b40947bdb60ea3ec33b2380",
+        "BC-A": "sha256:ceb42c17de12ad554e9cd8cf72b81b091df1fea97594ca082ed37b116f3af2c9",
+        "ACT-A": "sha256:c702eac25c9507c232eaf2f5cf6f28b9397258d0a2e01c1e73644086e80d973a"
+      },
+      "explicit_review_reason": "Synthetic initialization: no existing neighbors; fixtures only.",
+      "accounted_causes": [],
+      "claim": "synthetic fixture approval only; externally imposed test judgments, not inferred semantic equivalence"
+    },
+    {
+      "change": "CHG-LEAD",
+      "authority_sha256": "250eb374f15c3a1982f153af8d6c3bdccea8f31f311c883cbed39b6425a8b4f8",
+      "proposed": {
+        "BR-A": "sha256:630fb791148bd301b219ba81b409eb72eb51d66dcb2232d07ca623b16bb9bdde"
+      },
+      "explicit_review_reason": "Synthetic review: existing inclusive day-30 SB remains valid; UC/LC defer to the changed rule. New wrapper explicitly uses lead 30; old proof remains historical.",
+      "accounted_causes": [
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-lead/change.md",
+          "change": "CHG-LEAD",
+          "artifact": "UC-A",
+          "target": "BR-A",
+          "field": "governed-by",
+          "message": "existing governed-by impact from BR-A is not accounted for"
+        },
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-lead/change.md",
+          "change": "CHG-LEAD",
+          "artifact": "SB-A",
+          "target": "BR-A",
+          "field": "illustrates",
+          "message": "existing illustrates impact from BR-A is not accounted for"
+        },
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-lead/change.md",
+          "change": "CHG-LEAD",
+          "artifact": "LC-A",
+          "target": "BR-A",
+          "field": "transitions[].governed-by",
+          "message": "existing transitions[].governed-by impact from BR-A is not accounted for"
+        }
+      ],
+      "claim": "synthetic fixture approval only; externally imposed test judgments, not inferred semantic equivalence"
+    },
+    {
+      "change": "CHG-FOOTPRINT",
+      "authority_sha256": "250eb374f15c3a1982f153af8d6c3bdccea8f31f311c883cbed39b6425a8b4f8",
+      "proposed": {
+        "LC-A": "sha256:3b5b7256fb79dfb66d95e9eb5e8f27e3a32b7248ebfef2096853dfc6a05c28d8",
+        "UC-A": "sha256:faebd0c0f51bf4d96e0f20a6100616336ed6cac7c581a91fddeb3267a19e27c0",
+        "SB-A": "sha256:565a402893c2274789756e08cc0e5e6fa6b341d68ce5423aeb1599badd6d6306",
+        "TERM-A": "sha256:71daadc318856b4c18978e8bcf619eea0fe2f91e82186c4073f98f694dce7f64"
+      },
+      "explicit_review_reason": "Synthetic review: TERM, concrete SB and explicit one-slot UC/LC meanings change together. New wrapper uses footprint 2; old executable remains historical, never silently renewed.",
+      "accounted_causes": [
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-footprint/change.md",
+          "change": "CHG-FOOTPRINT",
+          "artifact": "SB-AUTH",
+          "target": "UC-A",
+          "field": "illustrates",
+          "message": "existing illustrates impact from UC-A is not accounted for"
+        },
+        {
+          "code": "PRODUCT029",
+          "severity": "warning",
+          "file": "docs/product/changes/active/chg-footprint/change.md",
+          "change": "CHG-FOOTPRINT",
+          "artifact": "BR-A",
+          "target": "TERM-A",
+          "field": "uses-terms",
+          "message": "existing uses-terms impact from TERM-A is not accounted for"
+        }
+      ],
+      "claim": "synthetic fixture approval only; externally imposed test judgments, not inferred semantic equivalence"
+    }
+  ],
+  "negative_controls": {
+    "effect_mutant_verification_returncode": 4,
+    "weak_frame_runtime_mismatches": 922,
+    "old_rule_runtime_mismatches": 18,
+    "old_domain_runtime_mismatches": 103
+  },
+  "control_runtime_cases": 886,
+  "automatic_retries": 0,
+  "llm_calls_by_runner": 0,
+  "trust": [
+    "supplied interpretation/association/fixture judgments",
+    "Dafny resolver/verifier/Boogie and bundled Z3",
+    "Dafny Python compiler/runtime and CPython",
+    "host, driver, Git, ProductShape and package dependencies"
+  ],
+  "limits": [
+    "single atomic booking; no auth/provider/concurrency/IO/deployment proof",
+    "runtime tests finite; proof conditional on valid preconditions",
+    "generic method proof remains valid for old parameters; current binding must be reviewed",
+    "no human expert validation or independent agent maintenance benefit measured"
+  ]
+}
