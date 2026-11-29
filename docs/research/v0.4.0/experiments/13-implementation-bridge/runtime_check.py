@@ -10,6 +10,10 @@ def expected(cap,used,state,days,owner,op,footprint,lead):
     return [True,used+footprint if op==0 else used-footprint,1 if op==0 else 2 if op==1 else 3,owner]
 
 
+def valid(cap,used,state,footprint):
+    return cap>0 and footprint>0 and 0<=used<=cap and 0<=state<=3 and (state!=1 or used>=footprint)
+
+
 def check(generated,semantics,output):
     sys.path.insert(0,str(generated));code=importlib.import_module('module_')
     source=Path(code.__file__).resolve();assert source.parent==generated.resolve()
@@ -27,19 +31,22 @@ def check(generated,semantics,output):
     sys.setprofile(profile)
     try:
         for args in cases:
+            assert valid(args[0],args[1],args[2],f)
             actual=list(code.default__.Current(*args));want=expected(*args,f,lead)
             rows.append({'input':args,'expected':want,'actual':actual,'match':actual==want})
         # Actual sequential path excludes a second release and preserves ownership.
-        sequence=[];used=0;state=0
+        sequence=[];used=0;state=0;owner=7
         cap=max(2,f)
         for op in [0,1,2,0]:
-            actual=list(code.default__.Current(cap,used,state,0,7,op))
-            want=expected(cap,used,state,0,7,op,f,lead)
-            sequence.append({'input':[cap,used,state,0,7,op],'actual':actual,'expected':want,'match':actual==want})
-            _,used,state,_=actual
+            assert valid(cap,used,state,f)
+            actual=list(code.default__.Current(cap,used,state,0,owner,op))
+            want=expected(cap,used,state,0,owner,op,f,lead)
+            sequence.append({'input':[cap,used,state,0,owner,op],'actual':actual,'expected':want,'match':actual==want})
+            _,used,state,owner=actual
+            if not valid(cap,used,state,f):break  # Retain the failure; never chain outside current preconditions.
     finally:sys.setprofile(None)
-    assert calls=={'Current':len(cases)+4,'Step':len(cases)+4},calls
-    result={'kind':'finite public runtime tests, not universal implementation proof','generated_module':str(source),'policy':semantics,'path_calls':calls,'case_count':len(cases)+4,'mismatches':sum(not r['match'] for r in rows+sequence),'cases':rows,'sequence':sequence}
+    assert calls=={'Current':len(cases)+len(sequence),'Step':len(cases)+len(sequence)},calls
+    result={'kind':'finite public runtime tests, not universal implementation proof','generated_module':str(source),'policy':semantics,'path_calls':calls,'case_count':len(cases)+len(sequence),'mismatches':sum(not r['match'] for r in rows+sequence),'cases':rows,'sequence':sequence}
     output.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:result[k] for k in ['case_count','mismatches','path_calls']}))
     return 1 if result['mismatches'] else 0
 
