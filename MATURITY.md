@@ -38,3 +38,7 @@ These are release gates, not aspirations to be waived:
 Until every gate is met, the accurate description of this work is: an open RFC methodology with a working reference implementation.
 
 v0.3.0 selects serialization `v1alpha2`, including the explicit Rule/Use Case governance migration. Releasing this pair does not satisfy the independent-implementation or other v1.0 maturity gates. See the [release evidence](docs/releases/v0.3.0.md) and [migration guide](docs/migrations/v0.3.0.md).
+
+## Completed formal-verification research
+
+The owner [accepted the final research recommendation](docs/research/v0.4.0/gates/final-recommendation.md). Current evidence justifies no normative extension, formal profile or v0.4.0 release; v0.3.0 remains unchanged. The [integration guide](docs/guides/formal-verification.md) links the executable reference and evidence. Comparative superiority, complete intent fidelity, net governance savings and production readiness remain unestablished. Review by fresh agent sessions is not independent human expert validation. Scale work was deferred and the adopter study omitted, not passed; all prior results and limitations remain preserved.

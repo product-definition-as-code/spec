@@ -1,3 +1,5 @@
+> **Accepted conclusion:** [owner acceptance](https://github.com/product-definition-as-code/spec/issues/140#issuecomment-7252131862); research formally concluded. Normative v0.3.0 remains unchanged; no formal profile or v0.4.0 release is justified. All historical evidence and dispositions below remain intact.
+
 > **Final initiative disposition:** [independent synthesis](reports/16-final-synthesis.md) and [recommendation](gates/final-recommendation.md) supersede initial planning statuses below. #136 executed; #137 deferred and #138 omitted (neither supplies positive evidence); #139 narrowed review completed. Historical research reports/trials and failed thresholds remain unchanged. No normative extension justified by current evidence; future value is not disproven.
 
 # Claim/evidence ledger — phase-1 preparation
