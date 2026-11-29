@@ -1,0 +1,17 @@
+{
+  "status": "consistent bounded bridge evidence; not proof authentication or prose-fidelity adjudication",
+  "tool_jobs": 68,
+  "external_smt_queries": 110,
+  "verified_positive_wrappers": 3,
+  "actual_product_applies": 3,
+  "negative_jobs": {
+    "initial-draft-blocked": 1,
+    "rule-unaccounted-blocked": 1,
+    "domain-unaccounted-blocked": 1,
+    "effect-mutant-verify": 4,
+    "weak-frame-runtime": 1,
+    "old-after-rule-runtime": 1,
+    "old-after-domain-runtime": 1
+  },
+  "llm_calls": 0
+}

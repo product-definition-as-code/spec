@@ -1,3 +1,12 @@
+# G2 — NARROW AND COMPLETE authorized
+
+[Owner decision](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7249844575): accept existing findings/limitations; no normative extension justified, without ruling out future value. No cohort repeat. Execute #136, defer #137, omit #138, narrow #139 to assurance/reproducibility and complete independent #140 synthesis.
+
+[Bounded implementation bridge](../reports/13-implementation-bridge.md) · [narrowed assurance/dispositions](phase-3-decision.md) · [final synthesis](../reports/16-final-synthesis.md) · [final recommendation](final-recommendation.md). Both earlier trials, failed benefit threshold, governance friction and negative/inconclusive results remain unchanged. This authorization is for completion of the existing initiative, not a new research phase, production feature, RFC or v0.4.0 release.
+
+<details>
+<summary>Preserved prior G2 results and decisions</summary>
+
 # G2 — REVISE AND NARROW delivered; next owner decision pending
 
 Owner [REVISE AND NARROW](https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7246092759) authorized the small exploratory prototypes below. [Executable findings](../reports/12d-narrowed-mechanisms.md) · [source/reproduction](../experiments/12-mechanisms/README.md) · [raw evidence](../experiments/12-mechanisms/results/).
@@ -52,6 +61,8 @@ No further trial, phase 3, new held-outs/thresholds, RFC, package or release fol
 5. Return to G2 with valid comparative evidence or the preserved blocker/unknowns. No automatic G2 approval, phase 3, RFC, release or methodological extension.
 
 No product-intent change is recommended. The actual owner choice is **approve this bounded revise-and-repeat scope, narrow it, pause or stop**. This record does not supply that approval. A screen pass alone would still not establish general correctness, mutant-detection benefit, human effort savings or a need to evolve PDaC.
+
+</details>
 
 </details>
 

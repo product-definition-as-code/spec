@@ -18,6 +18,10 @@ This example completes #136 under the owner's G2 NARROW AND COMPLETE decision. I
 Prerequisites: Linux with user-systemd cgroups, Python plus repository `scripts/requirements.txt`, Node 22+, Git and the pinned tools already used by the research. The existing [installer](../install-tools.py) supplies Dafny 4.11.0 and its bundled Z3 4.12.1, Z3 5.3.3 and cvc5 1.4.2; the existing [npm lock](../11-evolution/tools/) pins ProductShape 0.26.1. Use existing resources; no hosted agent or API is called by these commands.
 
 ```sh
+python3 docs/research/v0.4.0/experiments/install-tools.py /tmp/pdac-v040-tools
+mkdir -p /tmp/pdac-v040-productshape
+cp docs/research/v0.4.0/experiments/11-evolution/tools/package*.json /tmp/pdac-v040-productshape/
+npm ci --prefix /tmp/pdac-v040-productshape --ignore-scripts --no-audit --no-fund
 python3 docs/research/v0.4.0/experiments/13-implementation-bridge/bridge.py \
   --productshape /tmp/pdac-v040-productshape --tools /tmp/pdac-v040-tools \
   /tmp/pdac-bridge-new
@@ -28,3 +32,28 @@ Output must be new. Every child CLI/verifier/compiler/runtime check uses the exi
 The manifest's exact `*-verify` commands build checked Python code, and the `*-runtime` commands execute it. `implementation/*/booking.dfy`, `booking-py/`, policy files and full runtime observations remain inspectable. Expected negative jobs are effect-mutant verification failure, weak-frame adequacy failure and old-wrapper/current-policy failures; they are not verification successes.
 
 [Evidence and audit](results/) and [assurance report](../../reports/13-implementation-bridge.md) contain actual outcomes, trust boundaries, development failures and independent review. Once the interpretation and changes are supplied/approved, creation, structural validation, proof checking, compilation, runtime execution, evidence checks and reproduction run **without an LLM**. Interpreting product intent, validating adequacy/dependency completeness and authorizing real semantic changes remain human responsibilities; AI can assist but is not mathematical authority.
+
+## Inspect and use the checked executable
+
+After a successful run, this invokes the final two-slot/30-day wrapper itself. The caller checks the required invariant and operation range; use the reviewed policy values rather than accepting arbitrary caller-supplied policy.
+
+```python
+import sys
+sys.path.insert(0, "/tmp/pdac-bridge-new/implementation/domain-bridge/booking-py")
+from module_ import default__
+capacity, used, state, footprint, op = 2, 0, 0, 2, 0
+assert default__.Inv(capacity, used, state, footprint)
+assert 0 <= op <= 2
+print(default__.Current(capacity, used, state, 30, 7, op))  # (True, 2, 1, 7)
+```
+
+Audit/rejection tests against extracted evidence:
+
+```sh
+python3 docs/research/v0.4.0/experiments/13-implementation-bridge/audit.py /path/to/extracted/reviewer-clean
+PDAC_BRIDGE_EVIDENCE=/path/to/extracted/reviewer-clean \
+  python3 -m unittest discover \
+  -s docs/research/v0.4.0/experiments/13-implementation-bridge -p 'test_*.py' -v
+```
+
+For a real adoption, review the semantic association and assumptions before generating `Current`; use real human Product Change approval rather than copying this research fixture's synthetic states. Retain the previous contract/binary/evidence, rebind reviewed parameters after changes, verify/build again and emit a new result. This is optional external integration guidance, not a mandatory PDaC delivery gate.
