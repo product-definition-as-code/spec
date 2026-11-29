@@ -78,6 +78,8 @@ class Bridge(Fixture):
 
 def main(package,tools,output):
     authority='https://github.com/product-definition-as-code/spec/issues/135#issuecomment-7249844575'
+    paths=[HERE/'bridge.py',HERE/'booking.dfy',HERE/'runtime_check.py',HERE.parent/'12-mechanisms/governance.py',HERE.parent/'11-evolution/experiment.py',HERE.parent/'11-evolution/formal.py',HERE.parent/'run.py']
+    sources={str(p.relative_to(HERE.parent)):sha(p) for p in paths}
     e=Bridge(output,package,tools,authority);e.initialize();baseline=e.bridge('baseline-bridge')
     # Defect retained as a negative verification result; do not compile unsafe code.
     text=(HERE/'booking.dfy').read_text()
@@ -101,7 +103,8 @@ def main(package,tools,output):
     control_result=e.runtime('conventional-control',control,e.semantics)
     assert control_result['cases']==json.loads((output/'implementation/domain-bridge-runtime.json').read_text())['cases']
     e.git('bundle','create',str(output/'history.bundle'),'--all')
-    sources={str(p.relative_to(HERE.parent)):sha(p) for p in [HERE/'bridge.py',HERE/'booking.dfy',HERE/'runtime_check.py',HERE.parent/'12-mechanisms/governance.py',HERE.parent/'11-evolution/experiment.py',HERE.parent/'11-evolution/formal.py',HERE.parent/'run.py']}
+    assert sources=={str(p.relative_to(HERE.parent)):sha(p) for p in paths}, 'Input source changed during execution; retain outputs as mixed, not qualified'
+    assert e.tool_pins=={str(p.relative_to(e.dafny.parent)):sha(p) for p in sorted(e.dafny.parent.rglob('*')) if p.is_file()}, 'Tool distribution changed during execution'
     result={'kind':'public bounded implementation reference; not cohort evaluation','source_main':'6784f50ed376ac5cd08113fff082a2ed552017d4','source_sha256':sources,'authority':AUTHORITY,'tool_distribution_sha256':e.tool_pins,'tool_versions':{'dafny':'4.11.0','backend':'bundled Z3 4.12.1','productshape':'0.26.1'},'stages':e.rows,'bridge':e.bridge_rows,'approvals':e.approvals,'negative_controls':{'effect_mutant_verification_returncode':4,'weak_frame_runtime_mismatches':weak_result['mismatches'],'old_rule_runtime_mismatches':old['mismatches'],'old_domain_runtime_mismatches':old_domain['mismatches']},'control_runtime_cases':control_result['case_count'],'automatic_retries':0,'llm_calls_by_runner':0,'trust':['supplied interpretation/association/fixture judgments','Dafny resolver/verifier/Boogie and bundled Z3','Dafny Python compiler/runtime and CPython','host, driver, Git, ProductShape and package dependencies'],'limits':['single atomic booking; no auth/provider/concurrency/IO/deployment proof','runtime tests finite; proof conditional on valid preconditions','generic method proof remains valid for old parameters; current binding must be reviewed','no human expert validation or independent agent maintenance benefit measured']}
     (output/'run-manifest.json').write_text(json.dumps(result,indent=2)+'\n')
 
