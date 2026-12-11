@@ -1,0 +1,151 @@
+{
+  "researchOnly": true,
+  "sourceRevision": "73206cd3f530ead361e73221e17f50f5126f1cce",
+  "sourceSerialization": "v1alpha1",
+  "graphSha256": "3d2478d3d72606c6589ed2a734ac148fb6b427033f484434c1f16d918d88a794",
+  "question": "Which authored actors, rules and context are connected to refund request and approval?",
+  "nodes": [
+    {
+      "id": "BR-REFUND-001",
+      "type": "business-rule",
+      "title": "Refund window",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-refund-001.md",
+      "digest": "sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9"
+    },
+    {
+      "id": "UC-APPROVE-REFUND",
+      "type": "use-case",
+      "title": "Approve a refund",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-approve-refund.md",
+      "digest": "sha256:2b50529f6162f88240e265582c374abc1fbe6c2c78560ed4de2fa72650fb6d1f"
+    },
+    {
+      "id": "UC-REQUEST-REFUND",
+      "type": "use-case",
+      "title": "Request a refund",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-request-refund.md",
+      "digest": "sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6"
+    }
+  ],
+  "authoredEdges": [
+    {
+      "from": "BR-REFUND-001",
+      "kind": "applies-to",
+      "to": "UC-APPROVE-REFUND"
+    },
+    {
+      "from": "BR-REFUND-001",
+      "kind": "applies-to",
+      "to": "UC-REQUEST-REFUND"
+    },
+    {
+      "from": "BR-REFUND-001",
+      "kind": "uses-terms",
+      "to": "TERM-DELIVERY"
+    },
+    {
+      "from": "BR-REFUND-001",
+      "kind": "uses-terms",
+      "to": "TERM-REFUND"
+    },
+    {
+      "from": "CON-ORDER-OWNERSHIP",
+      "kind": "applies-to",
+      "to": "UC-REQUEST-REFUND"
+    },
+    {
+      "from": "FR-REFUND-REQUEST",
+      "kind": "derived-from",
+      "to": "BR-REFUND-001"
+    },
+    {
+      "from": "FR-REFUND-REQUEST",
+      "kind": "derived-from",
+      "to": "UC-REQUEST-REFUND"
+    },
+    {
+      "from": "JRN-REFUND",
+      "kind": "steps[].use-case",
+      "to": "UC-APPROVE-REFUND"
+    },
+    {
+      "from": "JRN-REFUND",
+      "kind": "steps[].use-case",
+      "to": "UC-REQUEST-REFUND"
+    },
+    {
+      "from": "QR-REFUND-AUDIT",
+      "kind": "applies-to",
+      "to": "UC-APPROVE-REFUND"
+    },
+    {
+      "from": "QR-REFUND-AUDIT",
+      "kind": "applies-to",
+      "to": "UC-REQUEST-REFUND"
+    },
+    {
+      "from": "SB-REFUND-001",
+      "kind": "illustrates",
+      "to": "BR-REFUND-001"
+    },
+    {
+      "from": "SB-REFUND-002",
+      "kind": "illustrates",
+      "to": "BR-REFUND-001"
+    },
+    {
+      "from": "UC-APPROVE-REFUND",
+      "kind": "bounded-context",
+      "to": "BC-PAYMENTS"
+    },
+    {
+      "from": "UC-APPROVE-REFUND",
+      "kind": "governed-by",
+      "to": "BR-REFUND-001"
+    },
+    {
+      "from": "UC-APPROVE-REFUND",
+      "kind": "primary-actor",
+      "to": "ACT-SUPPORT-AGENT"
+    },
+    {
+      "from": "UC-APPROVE-REFUND",
+      "kind": "supporting-actors",
+      "to": "ACT-PAYMENT-SERVICE"
+    },
+    {
+      "from": "UC-APPROVE-REFUND",
+      "kind": "uses-terms",
+      "to": "TERM-REFUND"
+    },
+    {
+      "from": "UC-REQUEST-REFUND",
+      "kind": "bounded-context",
+      "to": "BC-PAYMENTS"
+    },
+    {
+      "from": "UC-REQUEST-REFUND",
+      "kind": "governed-by",
+      "to": "BR-REFUND-001"
+    },
+    {
+      "from": "UC-REQUEST-REFUND",
+      "kind": "primary-actor",
+      "to": "ACT-CUSTOMER"
+    },
+    {
+      "from": "UC-REQUEST-REFUND",
+      "kind": "uses-terms",
+      "to": "TERM-DELIVERY"
+    },
+    {
+      "from": "UC-REQUEST-REFUND",
+      "kind": "uses-terms",
+      "to": "TERM-REFUND"
+    }
+  ],
+  "limit": "Graph facts are not authorization, runtime execution, semantic completeness or settled money."
+}

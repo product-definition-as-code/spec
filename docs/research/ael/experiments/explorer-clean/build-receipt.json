@@ -1,0 +1,17 @@
+{
+  "baselineSource": "../explorer/models/shop/.product/generated/explorer.html",
+  "baselineSha256": "4c08c8d44315c5c5945e04234eb848c5be95ac09603515f711ea5b011891fd4e",
+  "variantSha256": "b6e73be60ec534e2915c04da59586af727c859a7bfee987ad6b624bbd222ebb9",
+  "cssSha256": "99a96130a3c859e3a745f60a9f3d5fe68969fdb4bb4b133964cfe20eda61e00c",
+  "baselineBytes": 230887,
+  "variantBytes": 233214,
+  "onlyAppendedCss": true,
+  "baselineScriptHashes": [
+    "486abf700c63fba6ccab6a170d55054d79ace943ab8e95b8750c25b94487e3b6",
+    "2f81e7150b3223ed3fbccae9d9813d5a853ebbdba9a23fcd3684e015e4b1d663"
+  ],
+  "variantScriptHashes": [
+    "486abf700c63fba6ccab6a170d55054d79ace943ab8e95b8750c25b94487e3b6",
+    "2f81e7150b3223ed3fbccae9d9813d5a853ebbdba9a23fcd3684e015e4b1d663"
+  ]
+}

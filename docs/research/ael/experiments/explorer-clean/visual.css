@@ -1,0 +1,35 @@
+/* Research-only visual direction over the released Explorer.
+   No layout/font metrics of computed graph nodes are changed. */
+header.site { border-bottom-color: var(--line); }
+header.site h1 { font-weight: 600; }
+.revshort { border-color: transparent; padding-left: 0; }
+.findbtn { background: var(--bg); border-color: var(--line); }
+.seg, .seg button + button { border-color: var(--line); }
+.lensbtn, .tbtn { border-color: var(--line); }
+.tbtn:hover:not(:disabled), .lensbtn:hover, .findbtn:hover { border-color: var(--accent); }
+.master { border-right-color: var(--line); }
+.masterhead { background: var(--bg); }
+.khead { font-weight: 500; }
+#artifact-list a[aria-current='true'] { background: var(--bg); }
+.detail { padding: 1.15rem 2rem 3rem; }
+.rbar { border-bottom: 0; margin-bottom: 1.1rem; }
+.detail h3.artifact { font-size: 1.7rem; font-weight: 600; margin: 0.4rem 0 1.1rem; letter-spacing: -0.02em; }
+.detail dl.meta { background: transparent; border-width: 1px 0; border-radius: 0; padding: 0.7rem 0; gap: 0.35rem 1rem; }
+.detail a.ref { border-color: transparent; background: transparent; }
+.detail a.ref:hover { border-color: var(--accent); }
+.detail .body h4 { font-weight: 600; margin-top: 1.45rem; }
+.detail .body h4:first-child { margin-top: 0.2rem; }
+.rels { border-top-color: var(--line); }
+details.relgroup, .relsolo { border-width: 0 0 1px; border-radius: 0; }
+.relsolo > p.glabel, details.relgroup > summary { padding-left: 0; padding-right: 0; }
+details.relgroup[open] > summary { border-bottom-color: transparent; }
+.mapbox { background: var(--bg); }
+.maphint { background: var(--bg); }
+.tile { border-style: solid; border-color: var(--line); }
+.mchip, .fbox { border-top-color: var(--line-strong); border-right-color: var(--line-strong); border-bottom-color: var(--line-strong); }
+.mchip.lit, .fbox.lit, .dot.lit, .fbox.centre { box-shadow: 0 0 0 1px var(--kc); border-color: var(--kc); }
+.mapview[data-attending] svg.edges path.lit, #map-overview svg.edges path.lit { filter: none; }
+.mcard { box-shadow: 0 6px 20px rgb(0 0 0 / 14%); }
+.detail .lenscard { box-shadow: none; }
+@media (max-width: 56.25rem) { .detail { padding: 0.8rem 1rem 3rem; } }
+@media (max-width: 40rem) { .detail { padding-top: 0; } .detail h3.artifact { font-size: 1.5rem; } }

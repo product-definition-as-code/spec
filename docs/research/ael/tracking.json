@@ -197,6 +197,16 @@
       "parent": "https://github.com/juangcarmona/productshape/issues/330",
       "child": "https://github.com/juangcarmona/productshape/issues/338",
       "id": 6944367657
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/330",
+      "child": "https://github.com/juangcarmona/productshape/issues/339",
+      "id": 6944367657
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/161",
+      "child": "https://github.com/product-definition-as-code/spec/issues/170",
+      "id": 6944366622
     }
   ],
   "dependencies": [
@@ -281,6 +291,22 @@
       "url": "https://github.com/product-definition-as-code/spec/pull/168",
       "mergeCommit": "83cf0f68c9875475531dda10014ccb80ee466050",
       "scope": "Initial non-normative evidence bundle"
+    }
+  ],
+  "directionWork": [
+    {
+      "repo": "juangcarmona/productshape",
+      "number": 339,
+      "id": 6945831286,
+      "url": "https://github.com/juangcarmona/productshape/issues/339",
+      "purpose": "Visual refinement of existing functionality"
+    },
+    {
+      "repo": "product-definition-as-code/spec",
+      "number": 170,
+      "id": 6945831746,
+      "url": "https://github.com/product-definition-as-code/spec/issues/170",
+      "purpose": "Relational expressiveness and minimal product metamodel"
     }
   ]
 }

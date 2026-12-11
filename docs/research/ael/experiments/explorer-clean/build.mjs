@@ -1,0 +1,13 @@
+import {readFile,writeFile} from 'node:fs/promises';import {createHash} from 'node:crypto';import {fileURLToPath} from 'node:url';import path from 'node:path';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const baselinePath=path.resolve(here,'../explorer/models/shop/.product/generated/explorer.html');
+const baseline=await readFile(baselinePath,'utf8');const css=await readFile(path.join(here,'visual.css'),'utf8');
+const addition='<style id="experimental-visual-cleanup">\n'+css+'</style>\n';
+if(!baseline.includes('</head>'))throw new Error('Expected generated HTML head');
+const variant=baseline.replace('</head>',addition+'</head>');
+if(variant.replace(addition,'')!==baseline)throw new Error('Variant changed more than appended CSS');
+const sha=s=>createHash('sha256').update(s).digest('hex');
+const scripts=html=>[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)].map(m=>sha(m[1]));
+await writeFile(path.join(here,'baseline.html'),baseline);await writeFile(path.join(here,'variant.html'),variant);
+await writeFile(path.join(here,'build-receipt.json'),JSON.stringify({baselineSource:'../explorer/models/shop/.product/generated/explorer.html',baselineSha256:sha(baseline),variantSha256:sha(variant),cssSha256:sha(css),baselineBytes:Buffer.byteLength(baseline),variantBytes:Buffer.byteLength(variant),onlyAppendedCss:true,baselineScriptHashes:scripts(baseline),variantScriptHashes:scripts(variant)},null,2)+'\n');
+console.log(JSON.stringify({baselineBytes:Buffer.byteLength(baseline),variantBytes:Buffer.byteLength(variant),onlyAppendedCss:true}));

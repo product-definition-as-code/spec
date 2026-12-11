@@ -4,6 +4,12 @@ Non-normative research started 2026-12-11. [Initiative #159](https://github.com/
 
 Initial evidence delivered in [merged PR #168](https://github.com/product-definition-as-code/spec/pull/168), with all repository CI checks passing. Initial A1/A2/B1/B2/C1/C2/D1/D2 slices are complete; the broader research questions remain tracked in the epics.
 
+## Owner clarification: current direction
+
+Read [the updated recommendation](reports/10-direction.md): prioritize a cleaner **ProductShape** Explorer, apply the current writing skills to concrete clarity problems, and investigate relational/formal semantics without selecting a new PDaC version. The current Explorer works well; visual polish is independent of new lifecycle functionality.
+
+Compare the same compiled model in the [visual gallery](experiments/explorer-clean/index.html) and [working variant](experiments/explorer-clean/variant.html). [Report11](reports/11-visual-cleanup.md) records unchanged data/JS and actual browser checks. [Report12](reports/12-relational-language.md) tests three real refund questions; [independent review13](reports/13-direction-review.md) challenges the interpretation. The collaboration draft is unsent. Research work: [ProductShape339](https://github.com/juangcarmona/productshape/issues/339), [spec170](https://github.com/product-definition-as-code/spec/issues/170), wording proposal338.
+
 ## Read first
 
 1. [Current baseline and historical recovery](reports/00-baseline-and-recovery.md): exact repositories, versions, branches, sessions, published work and unfinished proposals.
