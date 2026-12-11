@@ -1,0 +1,14 @@
+{
+  "label": "git-config",
+  "command": [
+    "git",
+    "config",
+    "user.email",
+    "research@example.invalid"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}

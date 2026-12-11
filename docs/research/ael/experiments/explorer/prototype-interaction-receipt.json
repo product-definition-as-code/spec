@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11T12:34:34.449Z",
+  "errors": [],
+  "requests": [
+    "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/prototype.html",
+    "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/prototype.html"
+  ],
+  "checks": [
+    {
+      "task": "shop dossier",
+      "title": "Check out",
+      "bodySections": [
+        "The customer turns a cart into an order.",
+        "The actor starts it from the shop.",
+        "The actor is signed in.",
+        "1. The actor asks for it.\n2. The shop does it and shows the result.",
+        "None.",
+        "If the shop cannot complete it, nothing changes and the actor is told why.",
+        "The outcome is visible to the actor."
+      ],
+      "width": 1440
+    },
+    {
+      "task": "review preview",
+      "body": "Local preview only: suppose this artifact were removed. The list identifies authored references that would need review. No Product Change is created and no model content is edited.\n\nDirect incoming references (3)\n\nStructural dependency candidates. Human review must establish semantic consequences.\n\nSource artifact\tAuthored relationship → target\nBR-PAYMENT Paid before confirmed\tapplies-to → UC-CHECKOUT\nFR-CHECKOUT Confirm paid orders\tderived-from → UC-CHECKOUT\nJRN-PURCHASE Buy products\tsteps[].use-case → UC-CHECKOUT\nOutgoing authored facts (5)\n\nUC-CHECKOUT — bounded-context → BC-ORDERING Ordering\n\nUC-CHECKOUT — governed-by → BR-PAYMENT Paid before confirmed\n\nUC-CHECKOUT — primary-actor → ACT-CUSTOMER Customer\n\nUC-CHECKOUT — uses-terms → TERM-CART Cart\n\nUC-CHECKOUT — uses-terms → TERM-ORDER Order\n\nVerification evidence\n\nNot loaded. This experiment supplies no external evidence document; current, stale and absent are not inferred from reachability.\n\nInspect exact source and digest"
+    },
+    {
+      "task": "lifecycle",
+      "states": [
+        "OPENOpenInitial · Not terminal",
+        "DONEDoneNot initial · Terminal"
+      ],
+      "transitions": "FINISH\nFinish\tOPEN → DONE\tThe actor finishes\tACT-A ACT-A\nBR-A BR-A\tUC-A UC-A"
+    },
+    {
+      "task": "390 reduced-motion",
+      "outerWidth": 390,
+      "viewport": 390,
+      "tableWidth": 650,
+      "tableViewport": 358,
+      "reducedMotion": true
+    },
+    {
+      "task": "keyboard skip link",
+      "focused": "Skip to content"
+    },
+    {
+      "task": "skip activation",
+      "focusedId": "content"
+    },
+    {
+      "task": "search",
+      "results": 9
+    },
+    {
+      "task": "navigate filtered list",
+      "heading": "Approve a refund",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/prototype.html#model=shop&id=UC-APPROVE-REFUND&view=dossier"
+    },
+    {
+      "task": "source disclosure",
+      "visible": true,
+      "canonicalHref": "models/shop/docs/product/model/use-cases/uc-approve-refund.md"
+    }
+  ],
+  "performance": {
+    "navigation": [
+      {
+        "loadMs": 46,
+        "domContentLoadedMs": 45.09999990463257
+      }
+    ],
+    "nodes": 117
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "label": "git-add",
+  "command": [
+    "git",
+    "add",
+    ".ael/kcl.mod",
+    "src/ignored.ts"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}

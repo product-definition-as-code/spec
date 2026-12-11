@@ -1,0 +1,13 @@
+{
+  "label": "baseline-commit",
+  "command": [
+    "git",
+    "rev-parse",
+    "HEAD"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "326bfdd0452c67c949fe81d2692fae8d88feae19\n",
+  "stderr": "",
+  "mutations": {}
+}

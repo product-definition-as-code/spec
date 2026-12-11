@@ -1,0 +1,259 @@
+{
+  "schema": "product-definition-as-code/index/v1alpha1",
+  "artifacts": {
+    "actor": [
+      {
+        "id": "ACT-CUSTOMER",
+        "title": "Customer",
+        "status": "active",
+        "path": "docs/product/model/actors/act-customer.md"
+      },
+      {
+        "id": "ACT-PAYMENT-SERVICE",
+        "title": "Payment Service",
+        "status": "active",
+        "path": "docs/product/model/actors/act-payment-service.md"
+      },
+      {
+        "id": "ACT-SUPPORT-AGENT",
+        "title": "Support Agent",
+        "status": "active",
+        "path": "docs/product/model/actors/act-support-agent.md"
+      }
+    ],
+    "bounded-context": [
+      {
+        "id": "BC-ORDERING",
+        "title": "Ordering",
+        "status": "active",
+        "path": "docs/product/model/domain/bounded-contexts/bc-ordering.md"
+      },
+      {
+        "id": "BC-PAYMENTS",
+        "title": "Payments",
+        "status": "active",
+        "path": "docs/product/model/domain/bounded-contexts/bc-payments.md"
+      }
+    ],
+    "business-rule": [
+      {
+        "id": "BR-CANCEL",
+        "title": "Cancel before dispatch",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-cancel.md"
+      },
+      {
+        "id": "BR-PAYMENT",
+        "title": "Paid before confirmed",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-payment.md"
+      },
+      {
+        "id": "BR-REFUND-001",
+        "title": "Refund window",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-refund-001.md"
+      }
+    ],
+    "constraint": [
+      {
+        "id": "CON-CARD-DATA",
+        "title": "No stored card data",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-card-data.md"
+      },
+      {
+        "id": "CON-ORDER-OWNERSHIP",
+        "title": "Only the owner acts on an order",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-order-ownership.md"
+      }
+    ],
+    "functional-requirement": [
+      {
+        "id": "FR-CANCEL",
+        "title": "Cancel undispatched orders",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-cancel.md"
+      },
+      {
+        "id": "FR-CART",
+        "title": "Keep the cart",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-cart.md"
+      },
+      {
+        "id": "FR-CHECKOUT",
+        "title": "Confirm paid orders",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-checkout.md"
+      },
+      {
+        "id": "FR-ORDER-TRACKING",
+        "title": "Show the order state",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-order-tracking.md"
+      },
+      {
+        "id": "FR-REFUND-REQUEST",
+        "title": "Accept refund requests in the window",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-refund-request.md"
+      },
+      {
+        "id": "FR-SEARCH",
+        "title": "Search by name and category",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-search.md"
+      }
+    ],
+    "journey": [
+      {
+        "id": "JRN-FOLLOW-ORDER",
+        "title": "Follow an order",
+        "status": "active",
+        "path": "docs/product/model/journeys/jrn-follow-order.md"
+      },
+      {
+        "id": "JRN-PURCHASE",
+        "title": "Buy products",
+        "status": "active",
+        "path": "docs/product/model/journeys/jrn-purchase.md"
+      },
+      {
+        "id": "JRN-REFUND",
+        "title": "Get money back",
+        "status": "active",
+        "path": "docs/product/model/journeys/jrn-refund.md"
+      }
+    ],
+    "quality-requirement": [
+      {
+        "id": "QR-REFUND-AUDIT",
+        "title": "Auditable refunds",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-refund-audit.md"
+      },
+      {
+        "id": "QR-SEARCH-LATENCY",
+        "title": "Fast search",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-search-latency.md"
+      }
+    ],
+    "structured-behaviour": [
+      {
+        "id": "SB-CANCEL",
+        "title": "Cancel after dispatch",
+        "status": "active",
+        "path": "docs/product/model/behaviours/sb-cancel.md"
+      },
+      {
+        "id": "SB-REFUND-001",
+        "title": "Refund on the last day",
+        "status": "active",
+        "path": "docs/product/model/behaviours/sb-refund-001.md"
+      },
+      {
+        "id": "SB-REFUND-002",
+        "title": "Refund one day late",
+        "status": "active",
+        "path": "docs/product/model/behaviours/sb-refund-002.md"
+      }
+    ],
+    "domain-term": [
+      {
+        "id": "TERM-CART",
+        "title": "Cart",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-cart.md"
+      },
+      {
+        "id": "TERM-DELIVERY",
+        "title": "Delivery",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-delivery.md"
+      },
+      {
+        "id": "TERM-ORDER",
+        "title": "Order",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-order.md"
+      },
+      {
+        "id": "TERM-PAYMENT",
+        "title": "Payment",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-payment.md"
+      },
+      {
+        "id": "TERM-REFUND",
+        "title": "Refund",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-refund.md"
+      }
+    ],
+    "use-case": [
+      {
+        "id": "UC-ADD-TO-CART",
+        "title": "Add to cart",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-add-to-cart.md"
+      },
+      {
+        "id": "UC-APPROVE-REFUND",
+        "title": "Approve a refund",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-approve-refund.md"
+      },
+      {
+        "id": "UC-BROWSE-CATALOG",
+        "title": "Browse the catalogue",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-browse-catalog.md"
+      },
+      {
+        "id": "UC-CANCEL-ORDER",
+        "title": "Cancel an order",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-cancel-order.md"
+      },
+      {
+        "id": "UC-CHECKOUT",
+        "title": "Check out",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-checkout.md"
+      },
+      {
+        "id": "UC-PAY",
+        "title": "Pay for an order",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-pay.md"
+      },
+      {
+        "id": "UC-REQUEST-REFUND",
+        "title": "Request a refund",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-request-refund.md"
+      },
+      {
+        "id": "UC-SEARCH-PRODUCTS",
+        "title": "Search products",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-search-products.md"
+      },
+      {
+        "id": "UC-TRACK-ORDER",
+        "title": "Track an order",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-track-order.md"
+      },
+      {
+        "id": "UC-VIEW-ORDER-HISTORY",
+        "title": "View order history",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-view-order-history.md"
+      }
+    ]
+  }
+}

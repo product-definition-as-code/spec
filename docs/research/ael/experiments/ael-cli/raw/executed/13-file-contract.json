@@ -1,0 +1,17 @@
+{
+  "label": "file-contract",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-j9jbqufe",
+    "contract",
+    "src/core.js",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\"corpus_status\":\"complete\",\"items\":[{\"status\":\"ok\",\"file\":\"src/core.js\",\"contract\":{\"kind\":\"source\",\"exists\":true,\"owners\":[{\"entity\":\"component.core\",\"glob\":\"src/core.js\",\"primary\":true}],\"boundaries_enforced\":true,\"forbids\":[{\"target\":\"component.adapter\",\"declared_by\":\"component.core\",\"reason\":null,\"per\":[\"decision.core_independent\"]}],\"forbidden_effects\":[{\"entity\":\"operation.core::answer\",\"title\":\"Compute answer\",\"effects\":[\"blocking\",\"io\"]}],\"anchors\":[{\"symbol\":\"src::core::answer\",\"lines\":[1,3],\"entities\":[\"operation.core::answer\"],\"signature\":\"function answer()\",\"lock_state\":\"match\",\"operation\":{\"title\":\"Compute answer\",\"statement\":\"Returns exactly two for each invocation without external side effects.\",\"pre\":[],\"post\":[\"The returned numeric value is exactly two.\"],\"errors\":{}}}],\"invariants\":[{\"entity\":\"invariant.answer_is_two\",\"title\":\"Answer is two\",\"category\":\"consistency\",\"statement\":\"Every successful calculation returns exactly the numeric value two.\",\"scope\":\"symbol\",\"via\":\"operation.core::answer\"}],\"verifiers\":[{\"entity\":\"invariant.answer_is_two\",\"kind\":\"file\",\"target\":\"tests/answer.test.mjs\",\"file\":\"tests/answer.test.mjs\",\"line\":null}],\"decisions\":[{\"entity\":\"decision.core_independent\",\"via\":\"component.core\"}]}}]}\n",
+  "stderr": "",
+  "mutations": {}
+}

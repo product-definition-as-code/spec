@@ -1,0 +1,50 @@
+# AEL and the PDaC ecosystem
+
+Non-normative research started 2026-12-11. [Initiative #159](https://github.com/product-definition-as-code/spec/issues/159) is the mobile-friendly control point; native epics, child issues and dependencies link specification and ProductShape work. Research and disposable experiments are authorized. Released normative contracts and production features remain unchanged.
+
+## Read first
+
+1. [Current baseline and historical recovery](reports/00-baseline-and-recovery.md): exact repositories, versions, branches, sessions, published work and unfinished proposals.
+2. [AEL on its own terms](reports/01-ael-understanding.md): official provenance, semantics, toolchain, actual checks, examples, limits and negative results.
+3. [Methodology comparison](reports/02-methodology.md): conceptual non-equivalences, historical decisions and questions worth reopening.
+4. [Tooling and architecture](reports/03-tooling.md): existing mechanisms and a source-bound semantic projection using the released core.
+5. [Explorer investigation](reports/04-explorer.md): Constellation recovery, AEL Workbench, current Explorer and working real-model prototypes.
+6. [Independent implementation review](reports/05-independent-review.md), [methodology review](reports/review-ael-methodology.md) and [opportunity portfolio](opportunities.md): challenged claims, evidence strength, tradeoffs and next decisions.
+
+Source pins and access limitations are in [sources.json](sources.json). Issue identities and native links are in [tracking.json](tracking.json); GitHub remains the current work-status authority. No new management framework is introduced.
+
+## Initial findings
+
+**AEL's additional mechanical value is implementation grounding.** Its typed KCL entities, source bindings, contracts and deterministic checks connect intent/architecture/behavior/reasoning with declared source structure. It does not execute bound tests or prove prose. The isolated experiment preserves passing and failing cases, including limitations involving body edits, workspace aliases and changes that weaken checked scope. The report distinguishes shipped behavior from proposed upstream fixes.
+
+**The strongest immediate PDaC opportunities are tooling and visual comprehension.** ProductShape already has cited context, typed relationships, safe change application, citation freshness and external evidence. Its core retains structured lifecycle semantics, but generic graph/inspect/context projections omit fields needed for a lifecycle-specific view. A disposable projection demonstrates that existing validated data can support one without a normative extension.
+
+**AEL is not a replacement vocabulary for PDaC.** An architectural State is not a product lifecycle state; a component is not a product bounded context; both approaches can express intent before implementation. Their product acceptance, engineering binding and citation contracts differ. Automatic conversion could silently change authority. Contextual integration and source-linked views are more plausible experiments than ontology replacement.
+
+**Earlier work changes the starting point.** Explorer already gained three maps, Business Lens and mobile fixes on November 12. Constellation #312's older restrictions must be read with those successor changes. The November 29 PDD initiative was explicitly closed without a normative extension after failed benefit thresholds and qualified positive mechanisms. This investigation preserves that result while testing different questions.
+
+## Executable evidence and visual prototypes
+
+- [AEL CLI experiments](experiments/ael-cli/run.py): isolated fixtures, negative controls and raw command results; installation and replay details in report 01.
+- [ProductShape tooling probe](experiments/tooling/probe.py) and [results](experiments/tooling/results.json): byte-stable cited context/semantic projection, unknown-ID rejection and stale-graph refusal.
+- [Explorer prototype](experiments/explorer/prototype.html): open locally for use-case understanding, lifecycle facts and a hypothetical structural change review. Actual compiled inputs: shop (39 artifacts/105 edges), self-model (97/243), v1alpha2 conformance lifecycle fixture (7/9). It is an experiment, not a released Explorer alternative.
+- [Explorer compilation receipts](experiments/explorer/compile-receipts.json) and [interaction receipt](experiments/explorer/prototype-interaction-receipt.json): exact inputs/hashes, desktop/mobile/keyboard observations and recorded limits.
+
+![Research prototype displaying authored lifecycle states and transitions](experiments/explorer/prototype-lifecycle-desktop.png)
+
+The prototype uses original code and ProductShape's inspected design basis. AEL's appearance and implementation were not copied. Browser operation, deterministic output and source fidelity are demonstrated properties; comprehension improvement and maintenance savings remain hypotheses. No full-size user study or production qualification is claimed.
+
+## Work organization and current boundary
+
+| Track | Epic | Work |
+| --- | --- | --- |
+| Understand AEL | [spec #160](https://github.com/product-definition-as-code/spec/issues/160) | [Sources/model #162](https://github.com/product-definition-as-code/spec/issues/162), [execution #163](https://github.com/product-definition-as-code/spec/issues/163) |
+| Methodology | [spec #161](https://github.com/product-definition-as-code/spec/issues/161) | [Baseline #164](https://github.com/product-definition-as-code/spec/issues/164), [comparison #165](https://github.com/product-definition-as-code/spec/issues/165) |
+| ProductShape tooling | [ProductShape #329](https://github.com/juangcarmona/productshape/issues/329) | [Architecture #331](https://github.com/juangcarmona/productshape/issues/331), [probes #332](https://github.com/juangcarmona/productshape/issues/332) |
+| Explorer | [ProductShape #330](https://github.com/juangcarmona/productshape/issues/330) | [Recovery/inspection #333](https://github.com/juangcarmona/productshape/issues/333), [real-model prototypes #334](https://github.com/juangcarmona/productshape/issues/334) |
+
+[Synthesis/review #166](https://github.com/product-definition-as-code/spec/issues/166) consolidates the independent evidence. Explorer and baseline investigations proceeded alongside methodology work; neither was held behind a new research gate. Outstanding larger-model, human-task and production decisions remain explicit in the reports and portfolio rather than being marked as completed experiments.
+
+Current recommendation: consider separately scoped ProductShape/Explorer improvements first. No evidence currently requires a new normative version. The portfolio also retains longer-term authority, adoption and conceptual questions; rejecting an immediate implementation does not dispose of those questions.
+
+Additional research now executing: [content/base-bound acceptance simulation #167](https://github.com/product-definition-as-code/spec/issues/167) and [explicit PDaC–AEL companion mapping #335](https://github.com/juangcarmona/productshape/issues/335). These experiments do not authorize a new acceptance path or production integration.

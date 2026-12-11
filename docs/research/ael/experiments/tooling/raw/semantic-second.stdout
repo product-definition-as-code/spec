@@ -1,0 +1,86 @@
+{
+  "schema": "research/ael/semantic-projection/v1",
+  "canonical": false,
+  "serializationVersion": "v1alpha2",
+  "diagnostics": [],
+  "scope": "Exact authored payload and reference indexes; no semantic-impact or test verdict",
+  "records": [
+    {
+      "id": "LC-A",
+      "path": "docs/product/model/lc-a.md",
+      "digest": "sha256:79d9e79712b5a0cc0475b507a381c396d23dac9a0e21da1813e53745d624209e",
+      "authored": {
+        "frontmatter": {
+          "id": "LC-A",
+          "type": "domain-lifecycle",
+          "title": "LC-A",
+          "status": "draft",
+          "subject": "TERM-A",
+          "states": [
+            {
+              "id": "OPEN",
+              "title": "Open",
+              "initial": true
+            },
+            {
+              "id": "DONE",
+              "title": "Done",
+              "terminal": true
+            }
+          ],
+          "transitions": [
+            {
+              "id": "FINISH",
+              "title": "Finish",
+              "from": [
+                "OPEN"
+              ],
+              "to": "DONE",
+              "trigger": "The actor finishes",
+              "initiated-by": [
+                "ACT-A"
+              ],
+              "governed-by": [
+                "BR-A"
+              ],
+              "realized-by": [
+                "UC-A"
+              ]
+            }
+          ]
+        },
+        "body": "\n## Purpose\n\nProduct meaning for this fixture.\n\n## Invariants\n\nProduct meaning for this fixture.\n\n## State Semantics\n\nProduct meaning for this fixture.\n\n## Transition Semantics\n\nProduct meaning for this fixture.\n\n## Boundaries\n\nProduct meaning for this fixture.\n"
+      },
+      "outgoingAuthoredReferences": [
+        {
+          "from": "LC-A",
+          "kind": "subject",
+          "to": "TERM-A"
+        },
+        {
+          "from": "LC-A",
+          "kind": "transitions[].governed-by",
+          "to": "BR-A"
+        },
+        {
+          "from": "LC-A",
+          "kind": "transitions[].initiated-by",
+          "to": "ACT-A"
+        },
+        {
+          "from": "LC-A",
+          "kind": "transitions[].realized-by",
+          "to": "UC-A"
+        }
+      ],
+      "incomingDerivedIndex": [
+        {
+          "from": "SB-A",
+          "kind": "covers-transition.lifecycle",
+          "to": "LC-A"
+        }
+      ],
+      "citation": "pdac:cite id=\"LC-A\" digest=\"sha256:79d9e79712b5a0cc0475b507a381c396d23dac9a0e21da1813e53745d624209e\""
+    }
+  ]
+}

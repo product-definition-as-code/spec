@@ -1,0 +1,20 @@
+{
+  "label": "added-ignore-diff",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-zfhul739",
+    "diff",
+    "--base",
+    "3a525c519745f399d01774816cbbd359e51ff323",
+    "HEAD",
+    "--fail-on-breaking",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\n  \"base\": \"3a525c519745f399d01774816cbbd359e51ff323\",\n  \"head\": {\n    \"kind\": \"revision\",\n    \"rev\": \"HEAD\"\n  },\n  \"changes\": [],\n  \"impacted_invariants\": [],\n  \"impacted_decisions\": [],\n  \"drift_findings\": []\n}\n",
+  "stderr": "",
+  "mutations": {}
+}

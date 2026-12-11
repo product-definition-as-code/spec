@@ -1,0 +1,3 @@
+warning PRODUCT112 docs/product/model/lc-a.md [LC-A]: State is unreachable from the initial state (states[LOST] -> LOST)
+warning PRODUCT113 docs/product/model/lc-a.md [LC-A]: Transition has no active Structured Behaviour coverage (transitions[FINISH] -> FINISH)
+0 error(s), 2 warning(s) across 7 artifact(s)

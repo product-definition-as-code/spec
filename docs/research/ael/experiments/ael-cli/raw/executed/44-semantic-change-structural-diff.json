@@ -1,0 +1,19 @@
+{
+  "label": "semantic-change-structural-diff",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-j9jbqufe",
+    "diff",
+    "--base",
+    "7c6cb07184a98e591e06ec855cdb6739635f5b9c",
+    "HEAD",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\n  \"base\": \"7c6cb07184a98e591e06ec855cdb6739635f5b9c\",\n  \"head\": {\n    \"kind\": \"revision\",\n    \"rev\": \"HEAD\"\n  },\n  \"changes\": [],\n  \"impacted_invariants\": [],\n  \"impacted_decisions\": [],\n  \"drift_findings\": [\n    {\n      \"severity\": \"warning\",\n      \"rule\": \"drift/invariant-changed\",\n      \"message\": \"code anchored to invariant.answer_is_two changed in src/core.js (src::core::answer) (verified by: file:tests/answer.test.mjs)\",\n      \"entity\": {\n        \"kind\": \"invariant\",\n        \"id\": \"answer_is_two\"\n      },\n      \"loc\": {\n        \"file\": \"src/core.js\",\n        \"line\": 1\n      }\n    }\n  ]\n}\n",
+  "stderr": "",
+  "mutations": {}
+}

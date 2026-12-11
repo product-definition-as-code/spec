@@ -1,0 +1,21 @@
+{
+  "sourceDrift": {
+    "exit": 1,
+    "stderr": "file:///tmp/ael-independent-review/final-prototype-1796992392297/build-prototype.mjs:17\n if(JSON.stringify(core.buildGraphJson(baseline.graph))!==JSON.stringify(graph))throw new Error('Graph snapshot does not match the currently validated canonical model: '+name);\n                                                                                      ^\n\nError: Graph snapshot does not match the currently validated canonical model: lifecycle\n    at file:///tmp/ael-independent-review/final-prototype-1796992392297/build-prototype.mjs:17:87\n\nNode.js v22.22.1\n"
+  },
+  "newArtifactWithStaleGraph": {
+    "validationExit": 0,
+    "builderExit": 1,
+    "validationOutput": "0 error(s), 0 warning(s) across 8 artifact(s)\n",
+    "stderr": "file:///tmp/ael-independent-review/final-prototype-1796992392297/build-prototype.mjs:17\n if(JSON.stringify(core.buildGraphJson(baseline.graph))!==JSON.stringify(graph))throw new Error('Graph snapshot does not match the currently validated canonical model: '+name);\n                                                                                      ^\n\nError: Graph snapshot does not match the currently validated canonical model: lifecycle\n    at file:///tmp/ael-independent-review/final-prototype-1796992392297/build-prototype.mjs:17:87\n\nNode.js v22.22.1\n"
+  },
+  "encodedPath": {
+    "validationExit": 0,
+    "builderExit": 0,
+    "source": {
+      "href": "models/shop/docs/product/model/use-cases/quote%22%20data-review-injected%3D%22yes/uc-checkout.md",
+      "injected": null,
+      "outerHTML": "<a href=\"models/shop/docs/product/model/use-cases/quote%22%20data-review-injected%3D%22yes/uc-checkout.md\">Canonical Markdown</a>"
+    }
+  }
+}

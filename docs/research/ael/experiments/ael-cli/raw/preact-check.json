@@ -1,0 +1,15 @@
+{
+  "strict": true,
+  "status": "evaluated",
+  "entities": 128,
+  "active_changes": [],
+  "diagnostics": [],
+  "coverage": {
+    "modeled_public_symbols": 125,
+    "total_public_symbols": 125
+  },
+  "coverage_label": "public TypeScript symbols covered by component ownership or explicit anchors",
+  "resolved_verifiers": 80,
+  "total_verifiers": 80,
+  "depth": []
+}

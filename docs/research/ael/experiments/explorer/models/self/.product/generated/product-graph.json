@@ -1,0 +1,2018 @@
+{
+  "schema": "product-definition-as-code/graph/v1alpha1",
+  "nodes": [
+    {
+      "id": "ACT-AI-ASSISTANT",
+      "type": "actor",
+      "title": "AI Assistant",
+      "status": "active",
+      "path": "docs/product/model/actors/act-ai-assistant.md",
+      "digest": "sha256:4a415e39588a8fbec8fc077090e538a5e75406b0f65a3e91cff5b86670dc7e16"
+    },
+    {
+      "id": "ACT-ENGINEERING-READER",
+      "type": "actor",
+      "title": "ProductShape Engineering Reader",
+      "status": "active",
+      "path": "docs/product/model/actors/act-engineering-reader.md",
+      "digest": "sha256:aaa84e04048e30f7d3b0795b64bdf37a08077f42b610c0c27b78cca7afda65b0"
+    },
+    {
+      "id": "ACT-PRODUCT-ENGINEER",
+      "type": "actor",
+      "title": "Product Engineer",
+      "status": "active",
+      "path": "docs/product/model/actors/act-product-engineer.md",
+      "digest": "sha256:ffee15aa55c8a00c82ab528734f88539287b75749b09efc376ec0ebf2c8e51ba"
+    },
+    {
+      "id": "ACT-PRODUCT-STAKEHOLDER",
+      "type": "actor",
+      "title": "Product Stakeholder",
+      "status": "active",
+      "path": "docs/product/model/actors/act-product-stakeholder.md",
+      "digest": "sha256:e8f0d6f8aa49d7e9788a701cbbd3afa346b4276c929239f6a0d537735f90b4fd"
+    },
+    {
+      "id": "ACT-PUBLIC-READER",
+      "type": "actor",
+      "title": "ProductShape Public Reader",
+      "status": "active",
+      "path": "docs/product/model/actors/act-public-reader.md",
+      "digest": "sha256:48c4a11a55f2244a81962eb46d42b80dfcd0f68bf346f09242a835cb1d40b21f"
+    },
+    {
+      "id": "ACT-REPOSITORY-MAINTAINER",
+      "type": "actor",
+      "title": "Repository Maintainer",
+      "status": "active",
+      "path": "docs/product/model/actors/act-repository-maintainer.md",
+      "digest": "sha256:afe410f566175e17ec664cc1636197b11ecf2e054aec1eb96f4dddf28d70831d"
+    },
+    {
+      "id": "BC-DELIVERY-INTEGRATION",
+      "type": "bounded-context",
+      "title": "Delivery Integration",
+      "status": "active",
+      "path": "docs/product/model/domain/bounded-contexts/bc-delivery-integration.md",
+      "digest": "sha256:500a7bf622602f98368e467bdd1775f05ce718cb0ffaf2430ee07905f4f2e5fa"
+    },
+    {
+      "id": "BC-PRODUCT-DEFINITION",
+      "type": "bounded-context",
+      "title": "Product Definition",
+      "status": "active",
+      "path": "docs/product/model/domain/bounded-contexts/bc-product-definition.md",
+      "digest": "sha256:7d4227d503f0d401770be5aa1d78be6b07c8627cb945d3dc576416f8d71211e2"
+    },
+    {
+      "id": "BC-PUBLICATION",
+      "type": "bounded-context",
+      "title": "ProductShape Publication",
+      "status": "active",
+      "path": "docs/product/model/domain/bounded-contexts/bc-publication.md",
+      "digest": "sha256:5939b2c94f4e1400cfc58a2bad895b78ff8565629316537f3a204a8be622daa6"
+    },
+    {
+      "id": "BR-AI",
+      "type": "business-rule",
+      "title": "Deterministic validation is never delegated to an AI model",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-ai.md",
+      "digest": "sha256:29ec262e08613707d1a4176e4a3b14cf1cb4cd767da45ad68d9fb61810f9948c"
+    },
+    {
+      "id": "BR-CANONICAL",
+      "type": "business-rule",
+      "title": "Authored product artifacts are canonical",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-canonical.md",
+      "digest": "sha256:421247e93cb714cad638c5b902a5e33491432afe842739db1de3950d2ba5617f"
+    },
+    {
+      "id": "BR-CHANGE",
+      "type": "business-rule",
+      "title": "Product-model changes follow the Product Change lifecycle",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-change.md",
+      "digest": "sha256:db602cf0f15ccc7de39a30d2e05c0139a02fe4182122d32c3dea61d51962f537"
+    },
+    {
+      "id": "BR-ID-FORM",
+      "type": "business-rule",
+      "title": "Artifact IDs name the artifact and carry no sequence number",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-id-form.md",
+      "digest": "sha256:ef3739407fb4c27a33dd536944d7f4280720bb29752b36147fb16323c9ea7199"
+    },
+    {
+      "id": "BR-IDENTITY",
+      "type": "business-rule",
+      "title": "Product artifact identity is defined by immutable IDs",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-identity.md",
+      "digest": "sha256:c0aa42c4d145dc5046499152ca388f41ade6b21a10cccc5a85146aa2d706a07b"
+    },
+    {
+      "id": "BR-MUTATION",
+      "type": "business-rule",
+      "title": "Repository mutation is contained, planned, drift-safe and fails closed",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-mutation.md",
+      "digest": "sha256:378a4d80800723614933fe8a06711b86f8c307d783c9624e711c83541d5449d4"
+    },
+    {
+      "id": "BR-RELATIONSHIPS",
+      "type": "business-rule",
+      "title": "Reverse relationships are derived, never manually maintained",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-relationships.md",
+      "digest": "sha256:948608d2a917204d7aab5042dcfe4a4731b805163d54d546a6d1ee38c6954102"
+    },
+    {
+      "id": "BR-SDD",
+      "type": "business-rule",
+      "title": "SDD frameworks cite product knowledge but do not own product semantics",
+      "status": "active",
+      "path": "docs/product/model/business-rules/br-sdd.md",
+      "digest": "sha256:52ba27504d0ed29995581033537fd8d29b645fbb522ebbac5b358f1d023d805e"
+    },
+    {
+      "id": "CON-BRAND",
+      "type": "constraint",
+      "title": "The reference implementation is branded ProductShape; the methodology remains Product Definition as Code",
+      "status": "active",
+      "path": "docs/product/model/requirements/constraints/con-brand.md",
+      "digest": "sha256:0479c42858b67632f3e7956466e74b3c20123f3922a42355b33595158d781c5f"
+    },
+    {
+      "id": "CON-MARKDOWN",
+      "type": "constraint",
+      "title": "Canonical product knowledge lives in authored files under version control",
+      "status": "active",
+      "path": "docs/product/model/requirements/constraints/con-markdown.md",
+      "digest": "sha256:8f07fa7e54a8123f1333a005b30af1c922b4f2be9a8b980d6e674e91edf1fcd6"
+    },
+    {
+      "id": "CON-NO-GRAPH-DATABASE",
+      "type": "constraint",
+      "title": "The product graph must not require a graph database",
+      "status": "active",
+      "path": "docs/product/model/requirements/constraints/con-no-graph-database.md",
+      "digest": "sha256:6e4902c77ffc55170c65caba3a3d9130848b65968c8358a932d9097fc57ac263"
+    },
+    {
+      "id": "CON-NO-WEB-UI",
+      "type": "constraint",
+      "title": "The product provides no interactive web application; static Product Explorer projections are permitted",
+      "status": "active",
+      "path": "docs/product/model/requirements/constraints/con-no-web-ui.md",
+      "digest": "sha256:904f71b5e64c97a1e0fe5d813a288a7abd417180a6a231c5b0c323f534c274fc"
+    },
+    {
+      "id": "CON-PUBLIC-GENERIC",
+      "type": "constraint",
+      "title": "The public framework stays generic and free of private context",
+      "status": "active",
+      "path": "docs/product/model/requirements/constraints/con-public-generic.md",
+      "digest": "sha256:04056aaa5acf27088448f595de006f102303667410f3911c958c3d8a7da1653c"
+    },
+    {
+      "id": "CON-SDD-AGNOSTIC",
+      "type": "constraint",
+      "title": "Product Definition remains independent of any SDD framework",
+      "status": "active",
+      "path": "docs/product/model/requirements/constraints/con-sdd-agnostic.md",
+      "digest": "sha256:522db0bd78987a748f3a1433dd51e1fd05d2266fd91c999df936f187745cdec6"
+    },
+    {
+      "id": "FR-CHANGE-APPLY",
+      "type": "functional-requirement",
+      "title": "Apply an approved Product Change without accepting it",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-change-apply.md",
+      "digest": "sha256:326a9ca10b6615a3331a3bde871a11835d4656e0d4f8e061366c68fba6827777"
+    },
+    {
+      "id": "FR-CHANGE-VALIDATE",
+      "type": "functional-requirement",
+      "title": "Validate a Product Change as an overlay on the baseline",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-change-validate.md",
+      "digest": "sha256:9eabae739bceabd2fe0b280001284b6a1d36eb76c95994427bec32a932eda4ca"
+    },
+    {
+      "id": "FR-CITATIONS-VERIFY",
+      "type": "functional-requirement",
+      "title": "Compute one citation status per citation",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-citations-verify.md",
+      "digest": "sha256:486ae9129549ab404e6f5f6f1d92add695caa93890585a5fb1af5de91e163cb0"
+    },
+    {
+      "id": "FR-CITE",
+      "type": "functional-requirement",
+      "title": "Emit citation records in three forms",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-cite.md",
+      "digest": "sha256:af2834ec567aa9a54d342752f6a3f44e0cf0ea33a0c712a3837bf263104af927"
+    },
+    {
+      "id": "FR-CONTEXT",
+      "type": "functional-requirement",
+      "title": "Render a deterministic cited context projection for delivery intake",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-context.md",
+      "digest": "sha256:efd27e5c3c87350a7287314156152e78431bea9d7f435f4454efbeb1cc6477af"
+    },
+    {
+      "id": "FR-DISTRIBUTION",
+      "type": "functional-requirement",
+      "title": "Generate AI provider integrations from canonical assets",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-distribution.md",
+      "digest": "sha256:525c1a36a40b6445cc92ae03f6f4106d393ffec6e579b590d81feed6352465b8"
+    },
+    {
+      "id": "FR-DOCTOR",
+      "type": "functional-requirement",
+      "title": "Report repository health without changing anything",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-doctor.md",
+      "digest": "sha256:80f74ab95b1350e9ac3a9400efae67d7d7de3e1add1716442de0381af75a7fca"
+    },
+    {
+      "id": "FR-ENGINEERING-PORTAL",
+      "type": "functional-requirement",
+      "title": "Present ProductShape engineering outputs distinctly",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-engineering-portal.md",
+      "digest": "sha256:614a020f40817d6dd28c11b85507ac700bdfcf7cfd358cdca3600978fcc48b07"
+    },
+    {
+      "id": "FR-EXPLORE",
+      "type": "functional-requirement",
+      "title": "Provide a product-graph-aware idea-exploration skill",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explore.md",
+      "digest": "sha256:ce2a6b20001cafed75e4f3d2beec0de62e3e890b295d52132c6bc300b6378d5b"
+    },
+    {
+      "id": "FR-EXPLORER-ADDRESSING",
+      "type": "functional-requirement",
+      "title": "Hold one selected artifact and address every view",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-addressing.md",
+      "digest": "sha256:6c69ba1ff00cb50eb186e1a21af389092dac8c5b1b07f39ab87632f19216ed88"
+    },
+    {
+      "id": "FR-EXPLORER-BUSINESS-LENS",
+      "type": "functional-requirement",
+      "title": "Read a use case in business language through the business lens",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-business-lens.md",
+      "digest": "sha256:fd995069816fd23017cf0276697247d92ae885b52a6d3d25d2c7830140d1d706"
+    },
+    {
+      "id": "FR-EXPLORER-CATALOG",
+      "type": "functional-requirement",
+      "title": "Discover artifacts at scale through the Catalog",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-catalog.md",
+      "digest": "sha256:bda227c9fc05b63587a6371aaddfcdcbec24f0afed88359fdec0bc4eee02df90"
+    },
+    {
+      "id": "FR-EXPLORER-ORIENTATION",
+      "type": "functional-requirement",
+      "title": "Orient the reader on an Overview that maps every artifact by kind",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-orientation.md",
+      "digest": "sha256:87366fa76924c95cc1a449004ab8b1e03ba500117d148887237a9ffa0322f25c"
+    },
+    {
+      "id": "FR-EXPLORER-PAGE",
+      "type": "functional-requirement",
+      "title": "Generate a self-contained Product Explorer page",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-page.md",
+      "digest": "sha256:5df4704a5c3b0338a00c1a9781a55ddf68a396764f83ccf49ce7fd45e3e07ff2"
+    },
+    {
+      "id": "FR-EXPLORER-PROJECTIONS",
+      "type": "functional-requirement",
+      "title": "Show the product as a map in three views, every one an accelerator over the Reader",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-projections.md",
+      "digest": "sha256:3d907ff7af20caec11d8a18f38e0d03c113697de32fe78b89f74f336bb6e0582"
+    },
+    {
+      "id": "FR-EXPLORER-READER",
+      "type": "functional-requirement",
+      "title": "Read one artifact at a time in the Product Explorer",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-reader.md",
+      "digest": "sha256:32c1e6cfffebf8fefb15994e1b61b25f877f1ad5dbf19f569b25c1e31c8c1e41"
+    },
+    {
+      "id": "FR-EXPLORER-SEARCH",
+      "type": "functional-requirement",
+      "title": "Find artifacts through ranked offline search",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-search.md",
+      "digest": "sha256:fc94ae1f65de7695b7e78ac45647d7e355996c73154ccf31d6a9926d2cb03f9e"
+    },
+    {
+      "id": "FR-EXPLORER-TOPOLOGY",
+      "type": "functional-requirement",
+      "title": "Traverse relationships through the Focus view",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-explorer-topology.md",
+      "digest": "sha256:015932a604e9ca3a3e74a09a4e48b97c9244a1fe7c128847e8d3abc081498996"
+    },
+    {
+      "id": "FR-FIX",
+      "type": "functional-requirement",
+      "title": "Repair filename misalignment mechanically and without partial results",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-fix.md",
+      "digest": "sha256:09c4c842165dd0a3d321dbcd32db83d1e60dbeb2ff0d3133fa725e4d9e87ec47"
+    },
+    {
+      "id": "FR-GRAPH",
+      "type": "functional-requirement",
+      "title": "Compile the product graph with derived reverse relationships",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-graph.md",
+      "digest": "sha256:10923dd52d4516418f26c2edef6f367e3b06b945adbcc9b4423cbbe403320a9d"
+    },
+    {
+      "id": "FR-ID-MIGRATION",
+      "type": "functional-requirement",
+      "title": "Migrate numeric ID suffixes only with consent, atomically and without collisions",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-id-migration.md",
+      "digest": "sha256:5f924fe6ead9447c9c201891cc924d75a7aa1803dcaaaa0b006598c5f0912ca1"
+    },
+    {
+      "id": "FR-IMPACT",
+      "type": "functional-requirement",
+      "title": "Analyze structural impact deterministically",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-impact.md",
+      "digest": "sha256:d8963994d38c88aa8d701b52d8208cb2bea5e4fef8aafbf50d1108da6bb8e00a"
+    },
+    {
+      "id": "FR-INIT-PRESERVE",
+      "type": "functional-requirement",
+      "title": "Initialize a repository without destroying user content",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-init-preserve.md",
+      "digest": "sha256:9058913373da41adb4e2a1bf954f48097286c739cc7a04be067586ece01f4814"
+    },
+    {
+      "id": "FR-INIT-SDD",
+      "type": "functional-requirement",
+      "title": "Initialization detects SDD frameworks and can adopt a supported one",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-init-sdd.md",
+      "digest": "sha256:b7d961c479e640a7c0d03b8abfb640a0f9d6251af14673b98513b848785e0716"
+    },
+    {
+      "id": "FR-INSPECT",
+      "type": "functional-requirement",
+      "title": "Inspect any artifact by ID",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-inspect.md",
+      "digest": "sha256:0f431eea26efe1bb48290926c26a8d744672e965fdec68d37ea245e5634a8da8"
+    },
+    {
+      "id": "FR-OPENSPEC",
+      "type": "functional-requirement",
+      "title": "Integrate with OpenSpec through citations that bind, configuration that informs and a hosted product workflow that governs",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-openspec.md",
+      "digest": "sha256:db50643236b54c14cfedd9db4b52c5309e8646c55caa1fc1a3acf6e1cbac2f2a"
+    },
+    {
+      "id": "FR-PARSE",
+      "type": "functional-requirement",
+      "title": "Parse product artifacts deterministically",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-parse.md",
+      "digest": "sha256:9e000f65f0b5073a26da7b30dc8fc6d8112c262634c8329a5eea75ce694d6a09"
+    },
+    {
+      "id": "FR-PUBLIC-SITE",
+      "type": "functional-requirement",
+      "title": "Explain ProductShape and its process on the public site",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-public-site.md",
+      "digest": "sha256:d12a1c76c3e9da7e9805014c6b60432a8d6fbcc33e544f2e5703bd28578cab54"
+    },
+    {
+      "id": "FR-RECOVER",
+      "type": "functional-requirement",
+      "title": "Deterministic recovery session management",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-recover.md",
+      "digest": "sha256:bddd9bbfca4f13c6a7f403623e85d3d74b1e3ea97c365cd7f2398ddb1e223953"
+    },
+    {
+      "id": "FR-RELEASE",
+      "type": "functional-requirement",
+      "title": "Keep the released CLI and public guidance executable as one contract",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-release.md",
+      "digest": "sha256:d42c6a7c2d71e0a1c945e2ff69260203205494828bbff0a0ff89a91317f12d7c"
+    },
+    {
+      "id": "FR-SCHEMA",
+      "type": "functional-requirement",
+      "title": "Expose the frontmatter contract of every artifact kind",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-schema.md",
+      "digest": "sha256:33d5285c4d9bc0c286407055c3ecfc35e4f639da4cf09ddde667d33fffff595c"
+    },
+    {
+      "id": "FR-SPECKIT",
+      "type": "functional-requirement",
+      "title": "Integrate with Spec Kit through citations that bind, managed guidance that informs and a hosted product workflow that governs",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-speckit.md",
+      "digest": "sha256:688b7fe8344cee8c4f9d1664dc38208d982b864968bcc7b9a70bd294f11ac9a2"
+    },
+    {
+      "id": "FR-VALIDATE-DIAGNOSTICS",
+      "type": "functional-requirement",
+      "title": "Report structural violations as stable diagnostics",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-validate-diagnostics.md",
+      "digest": "sha256:d04c61218dbd36fb658a4b4509c84f124c5df60b00a1092c303b5c78e5ccba60"
+    },
+    {
+      "id": "FR-VALIDATE-REFERENCES",
+      "type": "functional-requirement",
+      "title": "Detect unresolved product references",
+      "status": "active",
+      "path": "docs/product/model/requirements/functional/fr-validate-references.md",
+      "digest": "sha256:55144f7295619052b4f4c64649b42fc31eabbb4c8fa5d552cde74fe1ccfc6357"
+    },
+    {
+      "id": "JRN-ADOPT",
+      "type": "journey",
+      "title": "Adopt Product Definition as Code in a repository",
+      "status": "active",
+      "path": "docs/product/model/journeys/jrn-adopt.md",
+      "digest": "sha256:b2ea7bd90524007d2789be72aff321a02b7898680cab8adab0a929599d8829d7"
+    },
+    {
+      "id": "JRN-EXPLORER",
+      "type": "journey",
+      "title": "Understand the product without the repository",
+      "status": "active",
+      "path": "docs/product/model/journeys/jrn-explorer.md",
+      "digest": "sha256:4df3506bfd86a19f357ab94aeec8c4a9b7d807e08a63b14e85b03899dc6af31e"
+    },
+    {
+      "id": "QR-ACCESSIBILITY",
+      "type": "quality-requirement",
+      "title": "Make the generated Product Explorer fully operable without a pointer or colour vision",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-accessibility.md",
+      "digest": "sha256:70d2e408d81bf54c938dff3da9f45fd0b7629ed926aeb82a3f2166490a462188"
+    },
+    {
+      "id": "QR-DETERMINISM",
+      "type": "quality-requirement",
+      "title": "Produce identical results for identical product content",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-determinism.md",
+      "digest": "sha256:96900884875f14787927c8bc1d20f1c1e083171167609ec1b754dfb097610409"
+    },
+    {
+      "id": "QR-EXPLAINABILITY",
+      "type": "quality-requirement",
+      "title": "Remain explainable in under five minutes",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-explainability.md",
+      "digest": "sha256:b6de6f9737c65d9a21205c9efa75377d0287878df737663d3829d42a0f242d43"
+    },
+    {
+      "id": "QR-EXTENSIBILITY",
+      "type": "quality-requirement",
+      "title": "Admit new SDD integrations through the stable Citation Contract",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-extensibility.md",
+      "digest": "sha256:646788d6c5cde98bf3f3029547f761df22f59264e221788f26c274f1a2af8dc0"
+    },
+    {
+      "id": "QR-PORTABILITY",
+      "type": "quality-requirement",
+      "title": "Run consistently on supported development platforms",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-portability.md",
+      "digest": "sha256:41f4be2a04708688b7415c852a06295f5bb14eb8a25d5b33c277ecc0ef7d3985"
+    },
+    {
+      "id": "QR-PRESENTATION",
+      "type": "quality-requirement",
+      "title": "Present the Product Explorer as a calm, compact, text-first engineering instrument",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-presentation.md",
+      "digest": "sha256:c1ad61f92d09b08c0f85c257f3735c4f6176268672a7cca6e8e56c3fef1ae3e9"
+    },
+    {
+      "id": "QR-SCALABILITY",
+      "type": "quality-requirement",
+      "title": "Stay usable as the product model grows",
+      "status": "active",
+      "path": "docs/product/model/requirements/quality/qr-scalability.md",
+      "digest": "sha256:07f0fbf78f9c690b698eaaac4066e9d7ab01d0016e7b35e6b02825e1aa4dde3d"
+    },
+    {
+      "id": "SB-ID-REUSE-REJECTED",
+      "type": "structured-behaviour",
+      "title": "A retired ID is never reused for a different artifact",
+      "status": "active",
+      "path": "docs/product/model/behaviours/sb-id-reuse-rejected.md",
+      "digest": "sha256:1e796bc0f439bf7e757c0b63396995189fde2aeedd3d0815678aca498d678142"
+    },
+    {
+      "id": "SB-REGENERATION-RESTORES",
+      "type": "structured-behaviour",
+      "title": "Rebuilding derived outputs restores them identically",
+      "status": "active",
+      "path": "docs/product/model/behaviours/sb-regeneration-restores.md",
+      "digest": "sha256:88c89d16d0665604b00b6bc01a2334cc3edcebc19d54975b7d223664ffe4727b"
+    },
+    {
+      "id": "SB-TAMPERED-BEATS-STALE",
+      "type": "structured-behaviour",
+      "title": "A tampered embedding is reported even when its target also moved",
+      "status": "active",
+      "path": "docs/product/model/behaviours/sb-tampered-beats-stale.md",
+      "digest": "sha256:14cf2667c5e53c7258a96366d90cf0441937dd3e0929881b8f9e9154967ceda2"
+    },
+    {
+      "id": "TERM-ARCHITECTURE-SNAPSHOT",
+      "type": "domain-term",
+      "title": "Architecture Snapshot",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-architecture-snapshot.md",
+      "digest": "sha256:60d69ee14656d7bc9e2d562942ec2b70d53d8b083a05ea24a6f1815397930f6c"
+    },
+    {
+      "id": "TERM-CITATION",
+      "type": "domain-term",
+      "title": "Citation",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-citation.md",
+      "digest": "sha256:3451ef0f31f948a5f3fe1a228e699cf5677aa7e6906ac48faaf48f97c1b00dcf"
+    },
+    {
+      "id": "TERM-CURRENT-PRODUCT-MODEL",
+      "type": "domain-term",
+      "title": "Current Product Model",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-current-product-model.md",
+      "digest": "sha256:0699a1113e526f3a566b52b3f409e68933cfc23a5ac64387bc4b4a72c6211175"
+    },
+    {
+      "id": "TERM-FOCUSED-TOPOLOGY",
+      "type": "domain-term",
+      "title": "Focus view",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-focused-topology.md",
+      "digest": "sha256:d897b290de2106f0d388c73aec2f12155e9e126dd53198f835eab6f155d69d1f"
+    },
+    {
+      "id": "TERM-GRAPH-PROJECTION",
+      "type": "domain-term",
+      "title": "Graph Projection",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-graph-projection.md",
+      "digest": "sha256:7ad6253e64e8bde37d1c62360d09bbb793e97e6c8fe03e196129e68dca3aa6ee"
+    },
+    {
+      "id": "TERM-METHODOLOGY",
+      "type": "domain-term",
+      "title": "Methodology",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-methodology.md",
+      "digest": "sha256:9b07509aa4d8df05755689697d21d69e96a269b5e941b9a04c63fe419ac5c55a"
+    },
+    {
+      "id": "TERM-PRODUCT-ARTIFACT",
+      "type": "domain-term",
+      "title": "Product Artifact",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-product-artifact.md",
+      "digest": "sha256:d72e073818c96d6fe8278a94556e6769f38456429643b672cbbcb94dc76435be"
+    },
+    {
+      "id": "TERM-PRODUCT-EXPLORER",
+      "type": "domain-term",
+      "title": "Product Explorer",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-product-explorer.md",
+      "digest": "sha256:6f491c490cb69addf7f14f8d3fe730cfe464d2bea8555b31934d5ed02b0a5399"
+    },
+    {
+      "id": "TERM-PRODUCT-GRAPH",
+      "type": "domain-term",
+      "title": "Product Graph",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-product-graph.md",
+      "digest": "sha256:489df5c5d8cd4049b957613642d9905db89acf92309e753186e5acad8f2da95e"
+    },
+    {
+      "id": "TERM-REFERENCE-IMPLEMENTATION",
+      "type": "domain-term",
+      "title": "Reference Implementation",
+      "status": "active",
+      "path": "docs/product/model/domain/terms/term-reference-implementation.md",
+      "digest": "sha256:8ed9a9b4cf41ffa5bbe04f05c16a4176615bf7c0fbc7f4259216fecbd7fd7f7d"
+    },
+    {
+      "id": "UC-CHANGE",
+      "type": "use-case",
+      "title": "Evolve the Product Definition through a Product Change",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-change.md",
+      "digest": "sha256:72cfa456ae831e09d4f4f561d63022e89d8957da16503b4079db97765fb5dda0"
+    },
+    {
+      "id": "UC-CITATIONS-VERIFY",
+      "type": "use-case",
+      "title": "Verify citations against the product model",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-citations-verify.md",
+      "digest": "sha256:0aa026a9bb0dfa48f98ccb234ba46c2c7d58b2536ec419abb1eeebacf6d86802"
+    },
+    {
+      "id": "UC-CITE",
+      "type": "use-case",
+      "title": "Emit a citation to a product artifact",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-cite.md",
+      "digest": "sha256:4161646f36dffb3892549fbc4893da6d3365c459f2d51d92308441a94f8c0978"
+    },
+    {
+      "id": "UC-CONTEXT",
+      "type": "use-case",
+      "title": "Ground delivery intake in a cited context projection",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-context.md",
+      "digest": "sha256:38e4835a005d4bbc83e279269fed599521841e531a7a6d380be98498bec0fdd0"
+    },
+    {
+      "id": "UC-DEFINE",
+      "type": "use-case",
+      "title": "Define the product model",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-define.md",
+      "digest": "sha256:84322fb1d9912f351461ac196b7342e413b506ad7bb1cf46cfa2cb62507ab116"
+    },
+    {
+      "id": "UC-ENGINEERING-PORTAL",
+      "type": "use-case",
+      "title": "Explore ProductShape engineering outputs",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-engineering-portal.md",
+      "digest": "sha256:650c273ca0ba3c5f53897accbd9cc80989736cdef05285c23830c78fdc89a680"
+    },
+    {
+      "id": "UC-EXPLORE",
+      "type": "use-case",
+      "title": "Explore a product idea before committing to a change",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-explore.md",
+      "digest": "sha256:1c501ca74dd522416c1f731fc138aeb8a6dae2fe79fb2f012ff185a974c9a431"
+    },
+    {
+      "id": "UC-EXPLORER-BROWSE",
+      "type": "use-case",
+      "title": "Explore the product through the Product Explorer",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-explorer-browse.md",
+      "digest": "sha256:2c0967e29188a757a73003f55e02efbffb34b29668dfc5c8c94a18417a2ec2ca"
+    },
+    {
+      "id": "UC-EXPLORER-GENERATE",
+      "type": "use-case",
+      "title": "Generate a Product Explorer page",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-explorer-generate.md",
+      "digest": "sha256:692203743201c59d57bde454316acf602647ab21a17fe3abe1c9458972da2d2c"
+    },
+    {
+      "id": "UC-FIX",
+      "type": "use-case",
+      "title": "Repair filename misalignment across the model",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-fix.md",
+      "digest": "sha256:981b9ff802ed3a05342121ac522b29164060f273ea7524e357f0d3a351e27597"
+    },
+    {
+      "id": "UC-ID-MIGRATE",
+      "type": "use-case",
+      "title": "Migrate numeric ID suffixes away from an existing model",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-id-migrate.md",
+      "digest": "sha256:675d83563d6005a99bdb5bafa4715438bf185a0a1074bf7e321eb43a5d525138"
+    },
+    {
+      "id": "UC-IMPACT",
+      "type": "use-case",
+      "title": "Analyze structural impact of a product artifact",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-impact.md",
+      "digest": "sha256:d544afd2aa8ffb32d243cfce1f4c213d97f453f9c18a1bb04f4af76250e9bfb9"
+    },
+    {
+      "id": "UC-INIT",
+      "type": "use-case",
+      "title": "Initialize Product Definition in a repository",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-init.md",
+      "digest": "sha256:4fd5fb47648dd648763ebaa7fdc0e78484a711b620451cb62b1352e8f72abed0"
+    },
+    {
+      "id": "UC-INSPECT",
+      "type": "use-case",
+      "title": "Inspect a product artifact",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-inspect.md",
+      "digest": "sha256:04c6c89c9e90f1e0aa4f690a73555357f3e3a37d20f02440cbfcee14acf5685d"
+    },
+    {
+      "id": "UC-PUBLIC-SITE",
+      "type": "use-case",
+      "title": "Understand ProductShape through its public site",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-public-site.md",
+      "digest": "sha256:74ae6a04b64f26287619a443cc51c97851ddec088a58f8e47786784e12a2dd14"
+    },
+    {
+      "id": "UC-RECOVER",
+      "type": "use-case",
+      "title": "Recover an initial Product Definition from an existing system",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-recover.md",
+      "digest": "sha256:5e6f0052b690f0c8e1afa3b3ec0d4eedc54f27b3f9b47a2a6a790933b9f5e77b"
+    },
+    {
+      "id": "UC-SCHEMA",
+      "type": "use-case",
+      "title": "Discover the allowed frontmatter for an artifact kind",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-schema.md",
+      "digest": "sha256:89df52adc01a9d98e7712492de5b9e6300cf233d482bd33be8aff3b8f41cfce6"
+    },
+    {
+      "id": "UC-VALIDATE",
+      "type": "use-case",
+      "title": "Validate the product model",
+      "status": "active",
+      "path": "docs/product/model/use-cases/uc-validate.md",
+      "digest": "sha256:d9736ee43f10bc474ff476c2000b0a53938fd5eab1e4fc2d42ef798189899607"
+    }
+  ],
+  "edges": [
+    {
+      "from": "BR-AI",
+      "kind": "applies-to",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "BR-AI",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-CANONICAL",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-CHANGE",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-ID-FORM",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-IDENTITY",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-MUTATION",
+      "kind": "applies-to",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "BR-MUTATION",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-RELATIONSHIPS",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "BR-SDD",
+      "kind": "applies-to",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "CON-MARKDOWN",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "CON-NO-GRAPH-DATABASE",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "CON-SDD-AGNOSTIC",
+      "kind": "applies-to",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "FR-CHANGE-APPLY",
+      "kind": "derived-from",
+      "to": "BR-CHANGE"
+    },
+    {
+      "from": "FR-CHANGE-APPLY",
+      "kind": "derived-from",
+      "to": "UC-CHANGE"
+    },
+    {
+      "from": "FR-CHANGE-VALIDATE",
+      "kind": "derived-from",
+      "to": "BR-CHANGE"
+    },
+    {
+      "from": "FR-CHANGE-VALIDATE",
+      "kind": "derived-from",
+      "to": "UC-CHANGE"
+    },
+    {
+      "from": "FR-CITATIONS-VERIFY",
+      "kind": "derived-from",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "FR-CITATIONS-VERIFY",
+      "kind": "derived-from",
+      "to": "UC-CITATIONS-VERIFY"
+    },
+    {
+      "from": "FR-CITATIONS-VERIFY",
+      "kind": "verification[].scenario-ref",
+      "to": "SB-TAMPERED-BEATS-STALE"
+    },
+    {
+      "from": "FR-CITE",
+      "kind": "derived-from",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "FR-CITE",
+      "kind": "derived-from",
+      "to": "UC-CITE"
+    },
+    {
+      "from": "FR-CONTEXT",
+      "kind": "derived-from",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "FR-CONTEXT",
+      "kind": "derived-from",
+      "to": "UC-CONTEXT"
+    },
+    {
+      "from": "FR-DISTRIBUTION",
+      "kind": "derived-from",
+      "to": "BR-AI"
+    },
+    {
+      "from": "FR-DISTRIBUTION",
+      "kind": "derived-from",
+      "to": "BR-MUTATION"
+    },
+    {
+      "from": "FR-DISTRIBUTION",
+      "kind": "derived-from",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "FR-DOCTOR",
+      "kind": "derived-from",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "FR-DOCTOR",
+      "kind": "derived-from",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "FR-ENGINEERING-PORTAL",
+      "kind": "derived-from",
+      "to": "UC-ENGINEERING-PORTAL"
+    },
+    {
+      "from": "FR-EXPLORE",
+      "kind": "derived-from",
+      "to": "BR-AI"
+    },
+    {
+      "from": "FR-EXPLORE",
+      "kind": "derived-from",
+      "to": "UC-EXPLORE"
+    },
+    {
+      "from": "FR-EXPLORER-ADDRESSING",
+      "kind": "derived-from",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "FR-EXPLORER-ADDRESSING",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-BUSINESS-LENS",
+      "kind": "derived-from",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "FR-EXPLORER-BUSINESS-LENS",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-CATALOG",
+      "kind": "derived-from",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "FR-EXPLORER-CATALOG",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-ORIENTATION",
+      "kind": "derived-from",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "FR-EXPLORER-ORIENTATION",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-PAGE",
+      "kind": "derived-from",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "FR-EXPLORER-PAGE",
+      "kind": "derived-from",
+      "to": "CON-NO-GRAPH-DATABASE"
+    },
+    {
+      "from": "FR-EXPLORER-PAGE",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-GENERATE"
+    },
+    {
+      "from": "FR-EXPLORER-PROJECTIONS",
+      "kind": "derived-from",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "FR-EXPLORER-PROJECTIONS",
+      "kind": "derived-from",
+      "to": "CON-NO-GRAPH-DATABASE"
+    },
+    {
+      "from": "FR-EXPLORER-PROJECTIONS",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-READER",
+      "kind": "derived-from",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "FR-EXPLORER-READER",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-SEARCH",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-EXPLORER-TOPOLOGY",
+      "kind": "derived-from",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "FR-EXPLORER-TOPOLOGY",
+      "kind": "derived-from",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "FR-FIX",
+      "kind": "derived-from",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "FR-FIX",
+      "kind": "derived-from",
+      "to": "UC-FIX"
+    },
+    {
+      "from": "FR-GRAPH",
+      "kind": "derived-from",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "FR-GRAPH",
+      "kind": "derived-from",
+      "to": "UC-INSPECT"
+    },
+    {
+      "from": "FR-ID-MIGRATION",
+      "kind": "derived-from",
+      "to": "BR-ID-FORM"
+    },
+    {
+      "from": "FR-ID-MIGRATION",
+      "kind": "derived-from",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "FR-ID-MIGRATION",
+      "kind": "derived-from",
+      "to": "UC-ID-MIGRATE"
+    },
+    {
+      "from": "FR-IMPACT",
+      "kind": "derived-from",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "FR-IMPACT",
+      "kind": "derived-from",
+      "to": "UC-IMPACT"
+    },
+    {
+      "from": "FR-INIT-PRESERVE",
+      "kind": "derived-from",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "FR-INIT-PRESERVE",
+      "kind": "derived-from",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "FR-INIT-SDD",
+      "kind": "derived-from",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "FR-INIT-SDD",
+      "kind": "derived-from",
+      "to": "CON-SDD-AGNOSTIC"
+    },
+    {
+      "from": "FR-INIT-SDD",
+      "kind": "derived-from",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "FR-INSPECT",
+      "kind": "derived-from",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "FR-INSPECT",
+      "kind": "derived-from",
+      "to": "UC-INSPECT"
+    },
+    {
+      "from": "FR-OPENSPEC",
+      "kind": "derived-from",
+      "to": "BR-MUTATION"
+    },
+    {
+      "from": "FR-OPENSPEC",
+      "kind": "derived-from",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "FR-OPENSPEC",
+      "kind": "derived-from",
+      "to": "CON-SDD-AGNOSTIC"
+    },
+    {
+      "from": "FR-OPENSPEC",
+      "kind": "derived-from",
+      "to": "UC-CITATIONS-VERIFY"
+    },
+    {
+      "from": "FR-PARSE",
+      "kind": "derived-from",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "FR-PARSE",
+      "kind": "derived-from",
+      "to": "UC-VALIDATE"
+    },
+    {
+      "from": "FR-PUBLIC-SITE",
+      "kind": "derived-from",
+      "to": "UC-PUBLIC-SITE"
+    },
+    {
+      "from": "FR-RECOVER",
+      "kind": "derived-from",
+      "to": "BR-AI"
+    },
+    {
+      "from": "FR-RECOVER",
+      "kind": "derived-from",
+      "to": "UC-RECOVER"
+    },
+    {
+      "from": "FR-RELEASE",
+      "kind": "derived-from",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "FR-SCHEMA",
+      "kind": "derived-from",
+      "to": "UC-SCHEMA"
+    },
+    {
+      "from": "FR-SPECKIT",
+      "kind": "derived-from",
+      "to": "BR-CHANGE"
+    },
+    {
+      "from": "FR-SPECKIT",
+      "kind": "derived-from",
+      "to": "BR-MUTATION"
+    },
+    {
+      "from": "FR-SPECKIT",
+      "kind": "derived-from",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "FR-SPECKIT",
+      "kind": "derived-from",
+      "to": "CON-SDD-AGNOSTIC"
+    },
+    {
+      "from": "FR-SPECKIT",
+      "kind": "derived-from",
+      "to": "UC-CHANGE"
+    },
+    {
+      "from": "FR-SPECKIT",
+      "kind": "derived-from",
+      "to": "UC-CITATIONS-VERIFY"
+    },
+    {
+      "from": "FR-VALIDATE-DIAGNOSTICS",
+      "kind": "derived-from",
+      "to": "BR-AI"
+    },
+    {
+      "from": "FR-VALIDATE-DIAGNOSTICS",
+      "kind": "derived-from",
+      "to": "UC-VALIDATE"
+    },
+    {
+      "from": "FR-VALIDATE-REFERENCES",
+      "kind": "derived-from",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "FR-VALIDATE-REFERENCES",
+      "kind": "derived-from",
+      "to": "UC-VALIDATE"
+    },
+    {
+      "from": "JRN-ADOPT",
+      "kind": "primary-actor",
+      "to": "ACT-REPOSITORY-MAINTAINER"
+    },
+    {
+      "from": "JRN-ADOPT",
+      "kind": "steps[].use-case",
+      "to": "UC-CHANGE"
+    },
+    {
+      "from": "JRN-ADOPT",
+      "kind": "steps[].use-case",
+      "to": "UC-DEFINE"
+    },
+    {
+      "from": "JRN-ADOPT",
+      "kind": "steps[].use-case",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "JRN-ADOPT",
+      "kind": "steps[].use-case",
+      "to": "UC-VALIDATE"
+    },
+    {
+      "from": "JRN-EXPLORER",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-STAKEHOLDER"
+    },
+    {
+      "from": "JRN-EXPLORER",
+      "kind": "steps[].use-case",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "JRN-EXPLORER",
+      "kind": "steps[].use-case",
+      "to": "UC-EXPLORER-GENERATE"
+    },
+    {
+      "from": "QR-ACCESSIBILITY",
+      "kind": "applies-to",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "QR-DETERMINISM",
+      "kind": "applies-to",
+      "to": "UC-CITATIONS-VERIFY"
+    },
+    {
+      "from": "QR-DETERMINISM",
+      "kind": "applies-to",
+      "to": "UC-EXPLORER-GENERATE"
+    },
+    {
+      "from": "QR-DETERMINISM",
+      "kind": "applies-to",
+      "to": "UC-IMPACT"
+    },
+    {
+      "from": "QR-DETERMINISM",
+      "kind": "applies-to",
+      "to": "UC-VALIDATE"
+    },
+    {
+      "from": "QR-EXPLAINABILITY",
+      "kind": "applies-to",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "QR-EXPLAINABILITY",
+      "kind": "applies-to",
+      "to": "JRN-ADOPT"
+    },
+    {
+      "from": "QR-EXTENSIBILITY",
+      "kind": "applies-to",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "QR-EXTENSIBILITY",
+      "kind": "applies-to",
+      "to": "UC-CITATIONS-VERIFY"
+    },
+    {
+      "from": "QR-PORTABILITY",
+      "kind": "applies-to",
+      "to": "UC-CITE"
+    },
+    {
+      "from": "QR-PORTABILITY",
+      "kind": "applies-to",
+      "to": "UC-INIT"
+    },
+    {
+      "from": "QR-PORTABILITY",
+      "kind": "applies-to",
+      "to": "UC-VALIDATE"
+    },
+    {
+      "from": "QR-PRESENTATION",
+      "kind": "applies-to",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "QR-SCALABILITY",
+      "kind": "applies-to",
+      "to": "UC-EXPLORER-BROWSE"
+    },
+    {
+      "from": "QR-SCALABILITY",
+      "kind": "applies-to",
+      "to": "UC-EXPLORER-GENERATE"
+    },
+    {
+      "from": "SB-ID-REUSE-REJECTED",
+      "kind": "illustrates",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "SB-REGENERATION-RESTORES",
+      "kind": "illustrates",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "SB-TAMPERED-BEATS-STALE",
+      "kind": "illustrates",
+      "to": "UC-CITATIONS-VERIFY"
+    },
+    {
+      "from": "SB-TAMPERED-BEATS-STALE",
+      "kind": "uses-terms",
+      "to": "TERM-CITATION"
+    },
+    {
+      "from": "TERM-ARCHITECTURE-SNAPSHOT",
+      "kind": "defined-in",
+      "to": "BC-PUBLICATION"
+    },
+    {
+      "from": "TERM-CITATION",
+      "kind": "defined-in",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "TERM-CURRENT-PRODUCT-MODEL",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-FOCUSED-TOPOLOGY",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-GRAPH-PROJECTION",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-METHODOLOGY",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-PRODUCT-ARTIFACT",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-PRODUCT-EXPLORER",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-PRODUCT-GRAPH",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "TERM-REFERENCE-IMPLEMENTATION",
+      "kind": "defined-in",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-CHANGE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-CHANGE",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-CHANGE",
+      "kind": "governed-by",
+      "to": "BR-CHANGE"
+    },
+    {
+      "from": "UC-CHANGE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-CHANGE",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-CHANGE",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "bounded-context",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "governed-by",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "uses-terms",
+      "to": "TERM-CITATION"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-CITATIONS-VERIFY",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "bounded-context",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "governed-by",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "uses-terms",
+      "to": "TERM-CITATION"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-CITE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "bounded-context",
+      "to": "BC-DELIVERY-INTEGRATION"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "governed-by",
+      "to": "BR-SDD"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "uses-terms",
+      "to": "TERM-CITATION"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "uses-terms",
+      "to": "TERM-GRAPH-PROJECTION"
+    },
+    {
+      "from": "UC-CONTEXT",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-DEFINE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-ENGINEERING-PORTAL",
+      "kind": "bounded-context",
+      "to": "BC-PUBLICATION"
+    },
+    {
+      "from": "UC-ENGINEERING-PORTAL",
+      "kind": "primary-actor",
+      "to": "ACT-ENGINEERING-READER"
+    },
+    {
+      "from": "UC-ENGINEERING-PORTAL",
+      "kind": "uses-terms",
+      "to": "TERM-ARCHITECTURE-SNAPSHOT"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-EXPLORE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-GRAPH"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-STAKEHOLDER"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "uses-terms",
+      "to": "TERM-FOCUSED-TOPOLOGY"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "uses-terms",
+      "to": "TERM-GRAPH-PROJECTION"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-EXPLORER"
+    },
+    {
+      "from": "UC-EXPLORER-BROWSE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-GRAPH"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "supporting-actors",
+      "to": "ACT-REPOSITORY-MAINTAINER"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-EXPLORER"
+    },
+    {
+      "from": "UC-EXPLORER-GENERATE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-GRAPH"
+    },
+    {
+      "from": "UC-FIX",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-FIX",
+      "kind": "governed-by",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "UC-FIX",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-FIX",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-FIX",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "governed-by",
+      "to": "BR-ID-FORM"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "governed-by",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "uses-terms",
+      "to": "TERM-CITATION"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-ID-MIGRATE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-IMPACT",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-IMPACT",
+      "kind": "governed-by",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "UC-IMPACT",
+      "kind": "governed-by",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "UC-IMPACT",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-IMPACT",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-IMPACT",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-GRAPH"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "primary-actor",
+      "to": "ACT-REPOSITORY-MAINTAINER"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "uses-terms",
+      "to": "TERM-METHODOLOGY"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-INIT",
+      "kind": "uses-terms",
+      "to": "TERM-REFERENCE-IMPLEMENTATION"
+    },
+    {
+      "from": "UC-INSPECT",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-INSPECT",
+      "kind": "governed-by",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "UC-INSPECT",
+      "kind": "governed-by",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "UC-INSPECT",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-INSPECT",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-INSPECT",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-GRAPH"
+    },
+    {
+      "from": "UC-PUBLIC-SITE",
+      "kind": "bounded-context",
+      "to": "BC-PUBLICATION"
+    },
+    {
+      "from": "UC-PUBLIC-SITE",
+      "kind": "primary-actor",
+      "to": "ACT-PUBLIC-READER"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "governed-by",
+      "to": "BR-CHANGE"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "uses-terms",
+      "to": "TERM-CURRENT-PRODUCT-MODEL"
+    },
+    {
+      "from": "UC-RECOVER",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-SCHEMA",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-SCHEMA",
+      "kind": "governed-by",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "UC-SCHEMA",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-SCHEMA",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "bounded-context",
+      "to": "BC-PRODUCT-DEFINITION"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "governed-by",
+      "to": "BR-AI"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "governed-by",
+      "to": "BR-CANONICAL"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "governed-by",
+      "to": "BR-IDENTITY"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "governed-by",
+      "to": "BR-RELATIONSHIPS"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "primary-actor",
+      "to": "ACT-PRODUCT-ENGINEER"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "supporting-actors",
+      "to": "ACT-AI-ASSISTANT"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-ARTIFACT"
+    },
+    {
+      "from": "UC-VALIDATE",
+      "kind": "uses-terms",
+      "to": "TERM-PRODUCT-GRAPH"
+    }
+  ],
+  "derived": {
+    "owns-terms": {
+      "BC-DELIVERY-INTEGRATION": [
+        "TERM-CITATION"
+      ],
+      "BC-PRODUCT-DEFINITION": [
+        "TERM-CURRENT-PRODUCT-MODEL",
+        "TERM-FOCUSED-TOPOLOGY",
+        "TERM-GRAPH-PROJECTION",
+        "TERM-METHODOLOGY",
+        "TERM-PRODUCT-ARTIFACT",
+        "TERM-PRODUCT-EXPLORER",
+        "TERM-PRODUCT-GRAPH",
+        "TERM-REFERENCE-IMPLEMENTATION"
+      ],
+      "BC-PUBLICATION": [
+        "TERM-ARCHITECTURE-SNAPSHOT"
+      ]
+    }
+  }
+}

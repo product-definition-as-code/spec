@@ -1,0 +1,231 @@
+{
+  "initiative": {
+    "repo": "product-definition-as-code/spec",
+    "number": 159,
+    "id": 6944354351,
+    "url": "https://github.com/product-definition-as-code/spec/issues/159"
+  },
+  "epics": [
+    {
+      "key": "A",
+      "repo": "product-definition-as-code/spec",
+      "id": 6944366151,
+      "number": 160,
+      "url": "https://github.com/product-definition-as-code/spec/issues/160"
+    },
+    {
+      "key": "B",
+      "repo": "product-definition-as-code/spec",
+      "id": 6944366622,
+      "number": 161,
+      "url": "https://github.com/product-definition-as-code/spec/issues/161"
+    },
+    {
+      "key": "C",
+      "repo": "juangcarmona/productshape",
+      "id": 6944367134,
+      "number": 329,
+      "url": "https://github.com/juangcarmona/productshape/issues/329"
+    },
+    {
+      "key": "D",
+      "repo": "juangcarmona/productshape",
+      "id": 6944367657,
+      "number": 330,
+      "url": "https://github.com/juangcarmona/productshape/issues/330"
+    }
+  ],
+  "children": [
+    {
+      "key": "A1",
+      "epic": "A",
+      "repo": "product-definition-as-code/spec",
+      "id": 6944388723,
+      "number": 162,
+      "url": "https://github.com/product-definition-as-code/spec/issues/162"
+    },
+    {
+      "key": "A2",
+      "epic": "A",
+      "repo": "product-definition-as-code/spec",
+      "id": 6944389278,
+      "number": 163,
+      "url": "https://github.com/product-definition-as-code/spec/issues/163"
+    },
+    {
+      "key": "B1",
+      "epic": "B",
+      "repo": "product-definition-as-code/spec",
+      "id": 6944389819,
+      "number": 164,
+      "url": "https://github.com/product-definition-as-code/spec/issues/164"
+    },
+    {
+      "key": "B2",
+      "epic": "B",
+      "repo": "product-definition-as-code/spec",
+      "id": 6944390284,
+      "number": 165,
+      "url": "https://github.com/product-definition-as-code/spec/issues/165"
+    },
+    {
+      "key": "C1",
+      "epic": "C",
+      "repo": "juangcarmona/productshape",
+      "id": 6944390864,
+      "number": 331,
+      "url": "https://github.com/juangcarmona/productshape/issues/331"
+    },
+    {
+      "key": "C2",
+      "epic": "C",
+      "repo": "juangcarmona/productshape",
+      "id": 6944391359,
+      "number": 332,
+      "url": "https://github.com/juangcarmona/productshape/issues/332"
+    },
+    {
+      "key": "D1",
+      "epic": "D",
+      "repo": "juangcarmona/productshape",
+      "id": 6944391816,
+      "number": 333,
+      "url": "https://github.com/juangcarmona/productshape/issues/333"
+    },
+    {
+      "key": "D2",
+      "epic": "D",
+      "repo": "juangcarmona/productshape",
+      "id": 6944392207,
+      "number": 334,
+      "url": "https://github.com/juangcarmona/productshape/issues/334"
+    }
+  ],
+  "synthesis": {
+    "repo": "product-definition-as-code/spec",
+    "id": 6944401311,
+    "number": 166,
+    "url": "https://github.com/product-definition-as-code/spec/issues/166"
+  },
+  "hierarchy": [
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/159",
+      "child": "https://github.com/product-definition-as-code/spec/issues/160",
+      "id": 6944354351
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/159",
+      "child": "https://github.com/product-definition-as-code/spec/issues/161",
+      "id": 6944354351
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/159",
+      "child": "https://github.com/juangcarmona/productshape/issues/329",
+      "id": 6944354351
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/159",
+      "child": "https://github.com/juangcarmona/productshape/issues/330",
+      "id": 6944354351
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/160",
+      "child": "https://github.com/product-definition-as-code/spec/issues/162",
+      "id": 6944366151
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/160",
+      "child": "https://github.com/product-definition-as-code/spec/issues/163",
+      "id": 6944366151
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/161",
+      "child": "https://github.com/product-definition-as-code/spec/issues/164",
+      "id": 6944366622
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/161",
+      "child": "https://github.com/product-definition-as-code/spec/issues/165",
+      "id": 6944366622
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/329",
+      "child": "https://github.com/juangcarmona/productshape/issues/331",
+      "id": 6944367134
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/329",
+      "child": "https://github.com/juangcarmona/productshape/issues/332",
+      "id": 6944367134
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/330",
+      "child": "https://github.com/juangcarmona/productshape/issues/333",
+      "id": 6944367657
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/330",
+      "child": "https://github.com/juangcarmona/productshape/issues/334",
+      "id": 6944367657
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/159",
+      "child": "https://github.com/product-definition-as-code/spec/issues/166",
+      "id": 6944354351
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/161",
+      "child": "https://github.com/product-definition-as-code/spec/issues/167",
+      "id": 6944366622
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/329",
+      "child": "https://github.com/juangcarmona/productshape/issues/335",
+      "id": 6944367134
+    }
+  ],
+  "dependencies": [
+    [
+      "B2",
+      "A1"
+    ],
+    [
+      "B2",
+      "B1"
+    ],
+    [
+      "C2",
+      "C1"
+    ],
+    [
+      "D2",
+      "D1"
+    ]
+  ],
+  "synthesisInputs": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D1",
+    "D2"
+  ],
+  "followupResearch": [
+    {
+      "key": "B3",
+      "repo": "product-definition-as-code/spec",
+      "number": 167,
+      "id": 6944685793,
+      "url": "https://github.com/product-definition-as-code/spec/issues/167"
+    },
+    {
+      "key": "C3",
+      "repo": "juangcarmona/productshape",
+      "number": 335,
+      "id": 6944686311,
+      "url": "https://github.com/juangcarmona/productshape/issues/335"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "product-definition-as-code/traceability/v1alpha1",
+  "requirements": {
+    "CON-CARD-DATA": {
+      "type": "constraint",
+      "sources": [
+        "UC-PAY"
+      ],
+      "actors": [
+        "ACT-CUSTOMER",
+        "ACT-PAYMENT-SERVICE"
+      ]
+    },
+    "CON-ORDER-OWNERSHIP": {
+      "type": "constraint",
+      "sources": [
+        "UC-CANCEL-ORDER",
+        "UC-REQUEST-REFUND",
+        "UC-TRACK-ORDER",
+        "UC-VIEW-ORDER-HISTORY"
+      ],
+      "actors": [
+        "ACT-CUSTOMER",
+        "ACT-PAYMENT-SERVICE",
+        "ACT-SUPPORT-AGENT"
+      ]
+    },
+    "FR-CANCEL": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANCEL",
+        "UC-CANCEL-ORDER"
+      ],
+      "actors": [
+        "ACT-CUSTOMER"
+      ]
+    },
+    "FR-CART": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-ADD-TO-CART"
+      ],
+      "actors": [
+        "ACT-CUSTOMER"
+      ]
+    },
+    "FR-CHECKOUT": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-PAYMENT",
+        "UC-CHECKOUT"
+      ],
+      "actors": [
+        "ACT-CUSTOMER",
+        "ACT-PAYMENT-SERVICE"
+      ]
+    },
+    "FR-ORDER-TRACKING": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-TRACK-ORDER"
+      ],
+      "actors": [
+        "ACT-CUSTOMER"
+      ]
+    },
+    "FR-REFUND-REQUEST": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-REFUND-001",
+        "UC-REQUEST-REFUND"
+      ],
+      "actors": [
+        "ACT-CUSTOMER",
+        "ACT-PAYMENT-SERVICE",
+        "ACT-SUPPORT-AGENT"
+      ]
+    },
+    "FR-SEARCH": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-SEARCH-PRODUCTS"
+      ],
+      "actors": [
+        "ACT-CUSTOMER"
+      ]
+    },
+    "QR-REFUND-AUDIT": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-APPROVE-REFUND",
+        "UC-REQUEST-REFUND"
+      ],
+      "actors": [
+        "ACT-CUSTOMER",
+        "ACT-PAYMENT-SERVICE",
+        "ACT-SUPPORT-AGENT"
+      ]
+    },
+    "QR-SEARCH-LATENCY": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-BROWSE-CATALOG",
+        "UC-SEARCH-PRODUCTS"
+      ],
+      "actors": [
+        "ACT-CUSTOMER"
+      ]
+    }
+  }
+}

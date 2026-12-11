@@ -1,0 +1,16 @@
+{
+  "label": "map",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-655kn24g",
+    "map",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\"system\":\"Repository\",\"corpus_status\":\"complete\",\"total_entities\":5,\"lock_status\":\"present\",\"components\":[{\"id\":\"adapter\",\"owns\":[\"src/adapter.ts\"],\"statement\":\"Adapts calculation requests into the public delivery boundary.\"},{\"id\":\"core\",\"owns\":[\"src/core.ts\"],\"forbids\":[\"adapter\"],\"statement\":\"Computes a stable result without depending on the delivery adapter.\"}],\"local_invariants\":1,\"forbidden_effects\":[{\"entity\":\"operation.core::answer\",\"effects\":[\"blocking\",\"io\"]}]}\n",
+  "stderr": "",
+  "mutations": {}
+}

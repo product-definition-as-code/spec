@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-11T12:25:00.146Z",
+  "errors": [],
+  "observations": [
+    {
+      "name": "sqlite-overview",
+      "url": "https://ael.sh/w/sqlite?view=overview",
+      "text": "AEL\nsqlite\n65ceee7\nJump…\n⌘K\nMarks\nHealth\nLocked\nSystem map\nOverview\nDocument\nHealth check\n.ael\nExplorer\nFacet\nComponent\nFile\nIntent\nArchitecture\nBehavior\nReasoning\nSystem\n\nAll rules pass\n\n4,705 / 4,705\npublic source symbols covered by component ownership or explicit anchors\n\nIntent\n48\nArchitecture\n95\nBehavior\n158\nReasoning\n31\nRoot components\nBuild tools\ntool/**\nExtensions\next/**\nmptest multi-process tests\nmptest/**\nSQLite core\nTcl binding\nsrc/tclsqlite.*\nTcl test harness\nsrc/test*.*\nComponent boundaries\nGraph\n01\nExtensions\n02\nFTS3\n03\nFTS5\n04\nR-Tree and geopoly\n05\nSession extension\n06\nRBU\n07\nRecovery extension\n08\nIncremental integrity check\n09\nIndex expert\n10\nICU\n11\nMisc loadable extensions\n12\nQuery result formatter\n13\nvec1 vector search\n14\nJNI binding\n15\nWASM and JS binding\n16\nSQLite core\n17\nC API layer\n18\nCore internal headers\n19\nB-Tree\n20\nB-Tree internals\n21\nBackup\n22\nUnlock notify\n23\nVACUUM\n24\nSQL compiler\n25\nSQL parser\n26\nName resolver\n27\nQuery planner\n28\nCode generator\n29\nSchema and DDL\n30\nVFS\n31\nUnix VFS\n32\nWindows VFS\n33\nKV VFS\n34\nmemdb VFS\n35\nMutex subsystem\n36\nMemory allocation\n37\nCore utilities\n38\nPager\n39\nPage cache\n40\nVDBE\n41\nVDBE internals\n42\nExternal sorter\n43\nBuilt-in SQL functions\n44\nIntrospection virtual tables\n45\nWAL\n46\nTcl binding\n47\nTcl test harness\n48\nBuild tools\n49\nLemon parser generator\n50\nmptest multi-process tests\n51\nPOSIX OS interfaces\nexternal\n52\nWin32 API\nexternal\n53\nTcl library\nexternal\n54\nzlib\nexternal\n01\n02\n03\n04\n05\n06\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\nuses\nforbids\ncontains\nuses\nforbids\ncontains\nSystem rules\nRepository\nLock\nPRESENT (UNVERIFIED)\nConstraints\nStable C API ABI\nExported sqlite3_* functions, constants, and object layouts promised in sqlite3.h never change incompatibly within SQLite 3.\nSQLite C API\nLoadable extension ABI\nBackward-compatible file format\nEvery SQLite 3.x release reads and writes databases created by every earlier 3.x release; newer features gate themselves on header version numbers.\nSQLite file format\nRollback journal format\nWAL file format\nNo external dependencies\nThe core library compiles as a single C translation unit (the amalgamation) needing only the C standard library and the host OS APIs used by its VFS.\nSQLite core\nSingle-file database\nA complete database is one cross-platform file (plus transient -journal or -wal/-shm files) that can be copied between machines of any endianness and word size.\nSQLite file format\nUntrusted database files\nDatabase files and schema text may be attacker-controlled; every structure read from disk is validated before use.\nB-Tree\nSchema and DDL\nSQLite file format\nInvariants\nAuthorizer checks every access\nWhen an authorizer is registered, every table and column access and every schema-changing action compiled into a statement is reported to it before the statement can run.\nSchema and DDL\nName resolver\nCode generator\nAuto-vacuum ptrmap consistent\nIn auto-vacuum databases every non-root page has a ptrmap entry naming its true type and parent, so relocation updates exactly one parent pointer.\nPointer map pages\nIncremental VACUUM step\nChangeset apply is atomic\nsqlite3changeset_apply either applies every change it does not explicitly skip or, on SQLITE_CHANGESET_ABORT or error, leaves the target database unchanged.\nSession extension\nChangeset format\nCheckpoint respects reader marks\nA checkpoint never copies a frame beyond the smallest aReadMark held by a live reader, so no reader's database-file pages are overwritten with newer content.\nWAL checkpoint\nWAL checkpoint info\nClose never frees live statements\nA connection's memory is never freed while any prepared statement or backup object still references it; sqlite3_close returns SQLITE_BUSY and sqlite3_close_v2 defers via the ZOMBIE state.\nC API layer\nConnection lifecycle\nCorrupt input is contained\nA database whose bytes were altered arbitrarily yields SQLITE_CORRUPT (or a wrong-but-safe result) and never an out-of-bounds read, write, or infinite loop.\nB-Tree\nSchema and DDL\nVDBE\nCrash-atomic commit\nIf the process or OS crashes at any instruction during a transaction, the database afterwards reflects either all of the transaction or none of it.\nPager\nWAL\nCursors saved before modification\nBefore any b-tree is structurally modified, every other cursor on that b-tree has its position saved as a key and is re-sought on next use.\nB-Tree cursor state\nB-Tree insert\nB-Tree delete\nForeign keys enforced\nWith foreign_keys=ON, no committed transaction leaves a child row whose parent key does not exist (immediate constraints at statement end, deferred at COMMIT).\nCode generator\nVDBE halt\nInterrupt is safe\nsqlite3_interrupt may be called from any thread at any time; the running statement stops at the next check with SQLITE_INTERRUPT and any partial write is rolled back.\nVDBE exec loop\nsqlite3_interrupt\nOOM never corrupts\nAny allocation failure surfaces as SQLITE_NOMEM and rolls back the statement or transaction; it never leaves a database or in-memory schema inconsistent.\nMemory allocation\nPager\nB-Tree\nPage accounting consistent\nEvery page of the database is exactly one of: the lock-byte page, a b-tree page reachable from one root, an overflow page on one chain, a freelist page, or a ptrmap page.\nB-Tree\nSQLite file format\nPower-loss atomic commit\nIf power is lost during a transaction, the database afterwards reflects all of it or none of it, provided synchronous is not OFF and the filesystem honors fsync.\nPager\nWAL\nRBU updates appear atomically\nReaders see either none of an RBU update (while the *-oal file is built) or all of it (after the rename to *-wal), never a partial update.\nRBU\nsqlite3rbu_step\nSchema cookie guards plans\nA prepared statement only executes against the schema it was compiled for: OP_Transaction compares the schema cookie and fails with SQLITE_SCHEMA (auto-reprepared for v2/v3) if it moved.\nSchema and DDL\nSchema cache\nVDBE exec loop\nSecure delete zeroes content\nWith secure_delete=ON, content removed by DELETE or DROP is overwritten with zeros in b-tree and freelist pages before the transaction commits.\nFree B-Tree page\nB-Tree delete\nSerializable isolation\nConcurrent transactions on one database are serializable: rollback mode excludes readers during commit, WAL mode gives each reader a fixed snapshot and forbids writes from stale snapshots.\nPager\nWAL\nB-Tree\nSerialized connection mutex\nIn SERIALIZED mode every public API call that touches a connection or its statements runs while holding that connection's recursive db->mutex.\nC API layer\nMutex subsystem\nShared-cache table lock rule\nWith shared cache, a connection writes a table only while holding its WRITE_LOCK, and other connections on the same BtShared cannot read it (unless read_uncommitted) until the writer's transaction ends.\nShared-cache table locks\nShared-cache table lock\nSingle writer\nAt most one connection across all processes holds a write transaction on a database: RESERVED (rollback) or WAL_WRITE_LOCK (WAL).\nWAL\nPager\nVFS\nStatement atomicity\nA statement that fails leaves none of its own changes behind unless its conflict action is FAIL, in which case rows changed before the failure are kept.\nVDBE\nVDBE halt\nCode generator\nUntrusted schema blocks unsafe functions\nWith trusted_schema=OFF, functions and virtual tables not marked SQLITE_INNOCUOUS cannot be reached from expressions stored in the schema (views, triggers, CHECK, DEFAULT, generated columns).\nSchema and DDL\nName resolver\nWAL commit frame is atomic\nReaders and recovery treat as committed only frames up to the last frame with a non-zero commit size whose salts match and whose cumulative checksum chains.\nWAL\nWAL file format\nWAL NORMAL: consistent, not durable\nUnder journal_mode=WAL with synchronous=NORMAL, power loss may discard the most recent commits but never corrupts the database, because the WAL is fsynced before any checkpoint writes the database file.\nWAL checkpoint\nWAL append frames\nWAL restart only when unused\nThe WAL is rewound to frame 1 or truncated only after every frame is backfilled and no reader holds read-lock slots 1..N-1.\nWAL restart log\nWAL checkpoint\nClose WAL\nWAL snapshot isolation\nA WAL reader sees exactly the commits whose frames are <= the mxFrame it captured at read start, and no later commit, until it ends the read transaction.\nWAL\nWAL read snapshot\nExternal components\nPOSIX OS interfaces\nTcl library\nWin32 API\nzlib\nForbidden effects\nsqlite3_interrupt\nBLOCKING\nALLOCATES\nIO\nCode expressions\nBLOCKING\nIO\nCollect dirty pages\nBLOCKING\nIO\nMark page dirty\nBLOCKING\nIO\nsqlite3_complete\nBLOCKING\nIO\nPlan WHERE loops\nBLOCKING\nIO\nResolve names\nBLOCKING\nIO\nsqlite3_randomness\nBLOCKING\nxShmBarrier\nBLOCKING\nIO\nWAL find frame\nBLOCKING\nRepository scan\n.ael/system.k\nWrap\nCopy link\nCopy file\n1\n\"\"\"SQLite system map: externally visible requirements, hard constraints, external dependencies, global invariants,\n2\nload-bearing filesystem assumptions, and the cross-subsystem crash-recovery and commit flows.\n3\n4\nPinned to SQLite 3.55.0, check-in 65ceee7c97b1ec3db2c2e76a78f3c254abc1d473.\n5\n\"\"\"\n6\nimport ael\n7\nimport ael.impl\n8\nimport ael.ref\n9\n10\n# --- Requirements -------------------------------------------------------------\n11\n12\nael.Requirement(\"embedded_sql_engine\") {\n13\n    title = \"Embedded SQL engine\"\n14\n    statement = \"Applications link SQLite as a library and execute SQL against ordinary files with no server, configuration, or separate process.\"\n15\n}\n16\n17\nael.Requirement(\"acid_transactions\") {\n18\n    title = \"ACID transactions\"\n19\n    statement = \"Every transaction is atomic, consistent, isolated (serializable), and — under the documented journal_mode/synchronous settings — durable.\"\n20\n}\n21\n22\nael.Requirement(\"crash_recovery\") {\n23\n    title = \"Crash recovery\"\n24\n    statement = \"After a process crash, OS crash, or power loss, the next connection to open the database automatically restores the last committed state.\"\n25\n}\n26\n27\nael.Requiremen",
+      "links": [
+        {
+          "text": "Build tools",
+          "url": "https://ael.sh/w/sqlite/e/component.build_tools"
+        },
+        {
+          "text": "Extensions",
+          "url": "https://ael.sh/w/sqlite/e/component.extensions"
+        },
+        {
+          "text": "mptest multi-process tests",
+          "url": "https://ael.sh/w/sqlite/e/component.mptest"
+        },
+        {
+          "text": "SQLite core",
+          "url": "https://ael.sh/w/sqlite/e/component.sqlite_core"
+        },
+        {
+          "text": "Tcl binding",
+          "url": "https://ael.sh/w/sqlite/e/component.tcl_binding"
+        },
+        {
+          "text": "Tcl test harness",
+          "url": "https://ael.sh/w/sqlite/e/component.test_harness"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.fts3"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.fts5"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.rtree"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.session"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.rbu"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.recover"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.intck"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.expert"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.icu"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.misc"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.qrf"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vec1"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.jni"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.wasm"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vdbe_internals"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.zlib"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.extensions"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.core_headers"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.btree"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vacuum"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.sql_compiler"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vfs"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.mutex"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.memory"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.util"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.pager"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.page_cache"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vdbe"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.sorter"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.builtin_functions"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.introspection_vtabs"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.wal"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.tcl"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.zlib"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.btree"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.btree_internals"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.schema"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vfs"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.mutex"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.memory"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.util"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.pager"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.page_cache"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.vdbe"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.builtin_functions"
+        },
+        {
+          "text": "",
+          "url": "https://ael.sh/w/sqlite/e/component.wal"
+        }
+      ]
+    },
+    {
+      "name": "sqlite-document",
+      "url": "https://ael.sh/w/sqlite?view=read",
+      "text": "AEL\nsqlite\n65ceee7\nJump…\n⌘K\nMarks\nHealth\nLocked\nSystem map\nOverview\nDocument\nHealth check\n.ael\nExplorer\nFacet\nComponent\nFile\nIntent\nArchitecture\nBehavior\nReasoning\nDocument\nDensity\nHeadline\nProse\nFull\nScope\nEvery component\nRequirements\nIntent\nACID transactions\n\nEvery transaction is atomic, consistent, isolated (serializable), and — under the documented journal_mode/synchronous settings — durable.\n\nsatisfied by\nComponents\nB-Tree\nCode generator\nPager\nVDBE\nFlows\nMulti-database commit\nRollback-journal commit\nmore\ntraded off in\nTradeoff\nForeign keys off by default\nBounded memory\n\nApplications can cap SQLite's heap use and survive allocation failure without corruption.\n\nsatisfied by\nComponents\nC API layer\nMemory allocation\nConcurrent readers with writer\n\nMany connections in many processes may read a database concurrently; in WAL mode readers proceed while one writer commits.\n\nsatisfied by\nComponent\nWAL\nFlow\nWAL commit\ntraded off in\nTradeoff\nWAL vs rollback journal\nCrash recovery\n\nAfter a process crash, OS crash, or power loss, the next connection to open the database automatically restores the last committed state.\n\nsatisfied by\nComponents\nPager\nWAL\nFlows\nHot-journal recovery\nWAL index recovery\ntraded off in\nTradeoff\nWAL autocheckpoint interval\nEmbedded SQL engine\n\nApplications link SQLite as a library and execute SQL against ordinary files with no server, configuration, or separate process.\n\nsatisfied by\nComponents\nBuilt-in SQL functions\nC API layer\nSQL compiler\nSQLite core\nVDBE\nFlow\nStatement lifecycle\nmotivates\nDecision\nServerless file locking\nEmbedded throughput\n\nCommon reads and writes complete with minimal syscalls and fsyncs so SQLite is competitive with direct file I/O.\n\nsatisfied by\nComponent\nVDBE\ntraded off in\nTradeoffs\nAuto-vacuum space vs writes\nWAL autocheckpoint interval\nsynchronous FULL vs NORMAL\nWAL vs rollback journal\nLoadable extensions\n\nSQL functions, collations, virtual tables, VFSes, and tokenizers can be added at runtime by applications or loadable extensions.\n\nsatisfied by\nComponents\nC API layer\nExtensions\nSchema and DDL\nPortable OS layer\n\nThe same core runs on Unix, Windows, WASM, and embedded targets, with all OS access replaceable at runtime through a VFS.\n\nsatisfied by\nComponent\nVFS\nUntrusted input safety\n\nMalformed SQL text or a maliciously crafted database file produces an error (SQLITE_ERROR/SQLITE_CORRUPT) and never memory corruption.\n\nsatisfied by\nComponents\nB-Tree\nSchema and DDL\nSQL compiler\nConstraints\nStable C API ABI\n\nExported sqlite3_* functions, constants, and object layouts promised in sqlite3.h never change incompatibly within SQLite 3.\n\nscopes\nInterfaces\nSQLite C API\nLoadable extension ABI\nBackward-compatible file format\n\nEvery SQLite 3.x release reads and writes databases created by every earlier 3.x release; newer features gate themselves on header version numbers.\n\nscopes\nInterfaces\nSQLite file format\nRollback journal format\nWAL file format\ntraded off in\nTradeoff\nForeign keys off by default\nInvariants\nComponents\nArchitecture\nInterfaces\nStates\nOperations\nBehavior\nFlows\nConfigs\nDecisions\nReasoning\nTradeoffs\nAssumptions\n.ael/system.k\nWrap\nCopy link\nCopy file\n1\n\"\"\"SQLite system map: externally visible requirements, hard constraints, external dependencies, global invariants,\n2\nload-bearing filesystem assumptions, and the cross-subsystem crash-recovery and commit flows.\n3\n4\nPinned to SQLite 3.55.0, check-in 65ceee7c97b1ec3db2c2e76a78f3c254abc1d473.\n5\n\"\"\"\n6\nimport ael\n7\nimport ael.impl\n8\nimport ael.ref\n9\n10\n# --- Requirements -------------------------------------------------------------\n11\n12\nael.Requirement(\"embedded_sql_engine\") {\n13\n    title = \"Embedded SQL engine\"\n14\n    statement = \"Applications link SQLite as a library and execute SQL against ordinary files with no server, configuration, or separate process.\"\n15\n}\n16\n17\nael.Requirement(\"acid_transactions\") {\n18\n    title = \"ACID transactions\"\n19\n    statement = \"Every transaction is atomic, consistent, isolated (serializable), and — under the documented journal_mode/synchronous settings — durable.\"\n20\n}\n21\n22\nael.Requirement(\"crash_recovery\") {\n23\n    title = \"Crash recovery\"\n24\n    statement = \"After a process crash, OS crash, or power loss, the next connection to open the database automatically restores the last committed state.\"\n25\n}\n26\n27\nael.Requirement(\"concurrent_readers_with_writer\") {\n28\n    title = \"Concurrent readers with writer\"\n29\n    statement = \"Many connections in many processes may read a database concurrently; in WAL mode readers proceed while one writer commits.\"\n30\n}\n31\n32\nael.Requirement(\"portable_os_layer\") {\n33\n    title = \"Portable OS layer\"\n34\n    statement = \"The same core runs on Unix, Windows, WASM, and embedded targets, with all OS access replaceable at runtime through a VFS.\"\n35\n}\n36\n37\nael.Requirement(\"bounded_memory\") {\n38\n    title = \"Bounded memory\"\n39\n    statement = \"Applications can cap SQLite's heap use and survive allocation failure without corruption.\"\n40\n}\n41\n42\nael.Requirement(\"embedded_throughput\") {\n43\n    title = \"Embedded throughput\"\n44\n    statement = \"Common reads and writes complete with minimal syscalls and fsyncs so SQLite is competitive with direct file I/O.\"\n45\n}\n46\n47\nael.Requirement(\"loadable_extensions\") {\n48\n    title = \"Loadable extensions\"\n49\n    statement = \"SQL functions, collations, virtual tables, VFSes, and tokenizers can be added at runtime by applications or loadable extensions.\"\n50\n}\n51\nIntent\nArchitecture\nBehavior\nReasoning\nForbids",
+      "links": [
+        {
+          "text": "B-Tree",
+          "url": "https://ael.sh/w/sqlite/e/component.btree"
+        },
+        {
+          "text": "Code generator",
+          "url": "https://ael.sh/w/sqlite/e/component.codegen"
+        },
+        {
+          "text": "Pager",
+          "url": "https://ael.sh/w/sqlite/e/component.pager"
+        },
+        {
+          "text": "VDBE",
+          "url": "https://ael.sh/w/sqlite/e/component.vdbe"
+        },
+        {
+          "text": "Multi-database commit",
+          "url": "https://ael.sh/w/sqlite/e/flow.multi_database_commit"
+        },
+        {
+          "text": "Rollback-journal commit",
+          "url": "https://ael.sh/w/sqlite/e/flow.rollback_commit"
+        },
+        {
+          "text": "Foreign keys off by default",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.foreign_keys_off_by_default"
+        },
+        {
+          "text": "C API layer",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "Memory allocation",
+          "url": "https://ael.sh/w/sqlite/e/component.memory"
+        },
+        {
+          "text": "WAL",
+          "url": "https://ael.sh/w/sqlite/e/component.wal"
+        },
+        {
+          "text": "WAL commit",
+          "url": "https://ael.sh/w/sqlite/e/flow.wal_commit"
+        },
+        {
+          "text": "WAL vs rollback journal",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.wal_vs_rollback_journal"
+        },
+        {
+          "text": "Pager",
+          "url": "https://ael.sh/w/sqlite/e/component.pager"
+        },
+        {
+          "text": "WAL",
+          "url": "https://ael.sh/w/sqlite/e/component.wal"
+        },
+        {
+          "text": "Hot-journal recovery",
+          "url": "https://ael.sh/w/sqlite/e/flow.rollback_hot_journal_recovery"
+        },
+        {
+          "text": "WAL index recovery",
+          "url": "https://ael.sh/w/sqlite/e/flow.wal_index_recovery"
+        },
+        {
+          "text": "WAL autocheckpoint interval",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.autocheckpoint_interval"
+        },
+        {
+          "text": "Built-in SQL functions",
+          "url": "https://ael.sh/w/sqlite/e/component.builtin_functions"
+        },
+        {
+          "text": "C API layer",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "SQL compiler",
+          "url": "https://ael.sh/w/sqlite/e/component.sql_compiler"
+        },
+        {
+          "text": "SQLite core",
+          "url": "https://ael.sh/w/sqlite/e/component.sqlite_core"
+        },
+        {
+          "text": "VDBE",
+          "url": "https://ael.sh/w/sqlite/e/component.vdbe"
+        },
+        {
+          "text": "Statement lifecycle",
+          "url": "https://ael.sh/w/sqlite/e/flow.statement_lifecycle"
+        },
+        {
+          "text": "Serverless file locking",
+          "url": "https://ael.sh/w/sqlite/e/decision.serverless_file_locking"
+        },
+        {
+          "text": "VDBE",
+          "url": "https://ael.sh/w/sqlite/e/component.vdbe"
+        },
+        {
+          "text": "Auto-vacuum space vs writes",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.auto_vacuum_space_vs_writes"
+        },
+        {
+          "text": "WAL autocheckpoint interval",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.autocheckpoint_interval"
+        },
+        {
+          "text": "synchronous FULL vs NORMAL",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.synchronous_full_vs_normal"
+        },
+        {
+          "text": "WAL vs rollback journal",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.wal_vs_rollback_journal"
+        },
+        {
+          "text": "C API layer",
+          "url": "https://ael.sh/w/sqlite/e/component.c_api"
+        },
+        {
+          "text": "Extensions",
+          "url": "https://ael.sh/w/sqlite/e/component.extensions"
+        },
+        {
+          "text": "Schema and DDL",
+          "url": "https://ael.sh/w/sqlite/e/component.schema"
+        },
+        {
+          "text": "VFS",
+          "url": "https://ael.sh/w/sqlite/e/component.vfs"
+        },
+        {
+          "text": "B-Tree",
+          "url": "https://ael.sh/w/sqlite/e/component.btree"
+        },
+        {
+          "text": "Schema and DDL",
+          "url": "https://ael.sh/w/sqlite/e/component.schema"
+        },
+        {
+          "text": "SQL compiler",
+          "url": "https://ael.sh/w/sqlite/e/component.sql_compiler"
+        },
+        {
+          "text": "SQLite C API",
+          "url": "https://ael.sh/w/sqlite/e/interface.c_api"
+        },
+        {
+          "text": "Loadable extension ABI",
+          "url": "https://ael.sh/w/sqlite/e/interface.extension_abi"
+        },
+        {
+          "text": "SQLite file format",
+          "url": "https://ael.sh/w/sqlite/e/interface.database_file_format"
+        },
+        {
+          "text": "Rollback journal format",
+          "url": "https://ael.sh/w/sqlite/e/interface.rollback_journal_format"
+        },
+        {
+          "text": "WAL file format",
+          "url": "https://ael.sh/w/sqlite/e/interface.wal_file_format"
+        },
+        {
+          "text": "Foreign keys off by default",
+          "url": "https://ael.sh/w/sqlite/e/tradeoff.foreign_keys_off_by_default"
+        }
+      ]
+    },
+    {
+      "name": "component source action",
+      "url": "https://ael.sh/w/sqlite/e/component.btree",
+      "text": "AEL\nsqlite\n65ceee7\nJump…\n⌘K\nMarks\nHealth\nLocked\nSystem map\nOverview\nDocument\nHealth check\n.ael\nAgent context\nExplorer\nFacet\nComponent\nFile\nIntent\nArchitecture\nComponents\nBackup\nB-Tree\nB-Tree internals\nBuild tools\nBuilt-in SQL functions\nC API layer\nCode generator\nCore internal headers\nIndex expert\nExtensions\nFTS3\nFTS5\nICU\nIncremental integrity check\nIntrospection virtual tables\nJNI binding\nLemon parser generator\nmemdb VFS\nMemory allocation\nMisc loadable extensions\nmptest multi-process tests\nMutex subsystem\nPage cache\nPager\nSQL parser\nQuery planner\nPOSIX OS interfaces\nQuery result formatter\nRBU\nRecovery extension\nName resolver\nR-Tree and geopoly\nSchema and DDL\nSession extension\nExternal sorter\nSQL compiler\nSQLite core\nTcl library\nTcl binding\nTcl test harness\nUnlock notify\nCore utilities\nVACUUM\nVDBE\nVDBE internals\nvec1 vector search\nVFS\nKV VFS\nUnix VFS\nWindows VFS\nWAL\nWASM and JS binding\nWin32 API\nzlib\nInterfaces\nSQLite C API\nChangeset format\nSQLite file format\nLoadable extension ABI\nMemory allocator methods\nMutex methods\nPage cache methods\nRecord format\nRollback journal format\nSQL function API\nSQL dialect\nVDBE bytecode\nVFS interface\nVirtual table module API\nWAL file format\nWAL index format\nStates\nB-Tree transaction state\nB-Tree cursor state\nDatabase freelist\nPointer map pages\nShared-cache table locks\nConnection lifecycle\nLibrary global configuration\nHeap accounting\nCached page images\nMain database file\nPager state machine\nRollback journal\nStatement journal\nParse tree\nWHERE plan\nSchema cache\nSorter runs\nRegisters and cursors\nStatement VM state\nFile lock level\nVFS registry\nWAL checkpoint info\nWAL read snapshot\nWAL file\nWAL index\nBehavior\nReasoning\nArchitecture › components\nB-Tree\n\ncomponent.btree\n\nImplements tables and indexes as b-trees over pager pages, with cursors, insertion/deletion with sibling rebalancing, overflow chains, free-page management, auto-vacuum, and shared-cache table locks.\n\nCode\nReferenced by\n.ael/btree/btree.k:28\n28\nael.Component(\"btree\") {\n29\n    title = \"B-Tree\"\n30\n    parent = ref.component(\"sqlite_core\")\n31\n    runtime = \"caller thread holding the connection mutex and, for shared cache, the BtShared mutex (sqlite3BtreeEnter)\"\n32\n    statement = \"Implements tables and indexes as b-trees over pager pages, with cursors, insertion/deletion with sibling rebalancing, overflow chains, free-page management, auto-vacuum, and shared-cache table locks.\"\n33\n    implements = [ref.interface(\"database_file_format\")]\n34\n    uses = [\n35\n        ael.Use(ref.component(\"pager\")) { purpose = \"Page fetch/write, transaction begin/commit/rollback, savepoints, and WAL enablement when header byte 19 == 2.\" }\n36\n        ael.Use(ref.component(\"mutex\")) { purpose = \"BtShared mutex and the shared-cache list mutex.\" }\n37\n        ael.Use(ref.component(\"memory\")) { purpose = \"Cursor and cell-assembly buffers.\" }\n38\n        ael.Use(ref.component(\"util\")) { purpose = \"Varint decoding of cell headers.\" }\n39\n        ael.Use(ref.component(\"btree_internals\")) { purpose = \"Own internal layout definitions.\" }\n40\n    ]\n41\n    forbids = [\n42\n        ael.Forbid(ref.component(\"posix_os\")) { reason = \"I/O goes through the pager and VFS.\" }\n43\n        ael.Forbid(ref.component(\"win32\")) { reason = \"I/O goes through the pager and VFS.\" }\n44\n        ael.Forbid(ref.component(\"wal\")) { reason = \"Journal mode is a pager detail; the b-tree sees the same page API in WAL and rollback mode.\" }\n45\n        ael.Forbid(ref.component(\"vdbe_internals\")) { reason = \"Records are opaque payloads to the b-tree; record comparison comes in via KeyInfo/UnpackedRecord callbacks declared in sqliteInt.h.\" }\n46\n    ]\n47\n    satisfies = [ref.requirement(\"acid_transactions\"), ref.requirement(\"untrusted_input_safety\")]\n48\n    preserves = [\n49\n        ref.invariant(\"page_accounting_consistent\")\n50\n        ref.invariant(\"cursors_saved_before_modification\")\n51\n        ref.invariant(\"corrupt_input_is_contained\")\npublic\ncaller thread holding the connection mutex and, for shared cache, the BtShared mutex (sqlite3BtreeEnter)\nin\nSQLite core\nMap\nB-Tree\nuses\nforbids\nimplements\nsatisfies\npreserves\nComponents\nInterfaces\nRequirements\nInvariants\nPager\nMutex subsystem\nMemory allocation\nCore utilities\nB-Tree internals\nPOSIX OS interfaces\nWin32 API\nWAL\nVDBE internals\nSQLite file format\nACID transactions\nUntrusted input safety\nPage accounting consistent\nCursors saved before modification\nCorrupt input is contained\nShared-cache table lock rule\nOOM never corrupts\nDecisions\nB+Tree tables, B-Tree indexes\nTables are B+trees keyed by 64-bit rowid with records only in leaves; indexes (and WITHOUT ROWID tables) are B-trees whose keys are full records.\nRowid tables get dense interior pages and fast sequential scans; index keys stay self-contained so covering indexes avoid table lookups.\n2 rejected alternatives\nPtrmap for auto-vacuum\nAuto-vacuum is implemented with pointer-map pages recording each page's parent rather than by rewriting trees at VACUUM time only.\nMoving a page needs only the ptrmap lookup and one parent update, so free pages can be reclaimed at every commit.\n2 rejected alternatives\nShared cache is opt-in\nShared cache is disabled by default and kept only for compatibility; connections normally get private caches and coordinate through file locks.\nTable-level locking inside one process adds SQLITE_LOCKED failure modes and mutex contention; WAL mode gives most of the concurrency benefit without them.\n2 rejected alternatives\nHistory\n0 changes\nContinue reading\nComponent\nB-Tree internals\nComponent\nBuild tools\nComponent\nBuilt-in SQL functions\nComponent\nC API layer\nComponent\nCode generator\nComponent\nCore internal headers\n.ael/btree/btree.k\nL28-L55\nWrap\nCopy link\nCopy lines\n4\nimport ael\n5\nimport ael.impl\n6\nimport ael.ref\n7\nimport ext\n8\n9\n# --- Format --------------------------------------------------------------------\n10\n11\next.FileFormat(\"database_file_format\") {\n12\n    title = \"SQLite file format\"\n13\n    min_reader_version = \"3.0.0\"\n14\n    magic = \"\\\"SQLite format 3\\\\000\\\" (16 bytes at offset 0); header byte 18 = write version, byte 19 = read version (1 legacy, 2 WAL)\"\n15\n    integrity = \"No page checksums: lockBtree validates the 100-byte header (magic, page size power of two 512..65536, payload fractions 64/32/32, versions); btreeInitPage validates every page header, cell pointer, and free-block chain on load; PRAGMA integrity_check verifies the whole structure.\"\n16\n    compatibility = \"Read version > 2 makes the file unreadable and write version > 2 makes it read-only to this library; schema format number (meta 4, values 1..4) gates descending indexes and boolean encoding; newer features must be invisible to older readers or raise these numbers.\"\n17\n    statement = \"The main database file: fixed-size pages holding table b+trees (64-bit rowid keys, data in leaves), index b-trees (record keys), overflow chains, freelist trunk/leaf pages, and optional pointer-map pages.\"\n18\n    description = \"Page 1 carries the 100-byte header (page size, change counter, freelist head and count, schema cookie, schema format, default cache size, largest root page for auto-vacuum, text encoding, user_version, incremental-vacuum flag, application_id, version-valid-for, SQLITE_VERSION_NUMBER). The page containing PENDING_BYTE is never used.\"\n19\n    preserves = [\nref.invariant(\"page_accounting_consistent\"),\nref.invariant(\"corrupt_input_is_contained\")\n]\n20\n}\n21\n22\nimpl.Bind(ref.interface(\"database_file_format\")) {\n23\n    code = [impl.symbol(\"lockBtree\", file = \"src/btree.c\"), impl.symbol(\"newDatabase\", file = \"src/btree.c\"), impl.symbol(\"btreeInitPage\", file = \"src/btree.c\")]\n24\n}\n25\n26\n# --- Components ----------------------------------------------------------------\n27\n28\nael.Component(\"btree\") {\n29\n    title = \"B-Tree\"\n30\n    parent = ref.component(\"sqlite_core\")\n31\n    runtime = \"caller thread holding the connection mutex and, for shared cache, the BtShared mutex (sqlite3BtreeEnter)\"\n32\n    statement = \"Implements tables and indexes as b-trees over pager pages, with cursors, insertion/deletion with sibling rebalancing, overflow chains, free-page management, auto-vacuum, and shared-cache table locks.\"\n33\n    implements = [ref.interface(\"database_file_format\")]\n34\n    uses = [\n35\n        ael.Use(ref.component(\"pager\")) {\npurpose = \"Page fetch/write, transaction begin/commit/rollback, savepoints, and WAL enablement when header byte 19 == 2.\"\n}\n36\n        ael.Use(ref.component(\"mutex\")) {\npurpose = \"BtShared mutex and the shared-cache list mutex.\"\n}\n37\n        ael.Use(ref.component(\"memory\")) {\npurpose = \"Cursor and cell-assembly buffers.\"\n}\n38\n        ael.Use(ref.component(\"util\")) { purpose = \"Varint decoding of cell headers.\" }\n39\n        ael.Use(ref.component(\"btree_internals\")) {\npurpose = \"Own internal layout definitions.\"\n}\n40\n    ]\n41\n    forbids = [\n42\n        ael.Forbid(ref.component(\"posix_os\")) {\nreason = \"I/O goes through the pager and VFS.\"\n}\n43\n        ael.Forbid(ref.component(\"win32\")) {\nreason = \"I/O goes thr"
+    },
+    {
+      "name": "component mobile",
+      "url": "https://ael.sh/w/sqlite/e/component.btree",
+      "outerWidth": 390,
+      "viewport": 390,
+      "text": "AEL\nsqlite\nSystem map\nOverview\nDocument\nHealth check\n.ael\nAgent context\nArchitecture › components\nB-Tree\n\ncomponent.btree\n\nImplements tables and indexes as b-trees over pager pages, with cursors, insertion/deletion with sibling rebalancing, overflow chains, free-page management, auto-vacuum, and shared-cache table locks.\n\nCode\nReferenced by\n.ael/btree/btree.k:28\npublic\ncaller thread holding the connection mutex and, for shared cache, the BtShared mutex (sqlite3BtreeEnter)\nin\nSQLite core\nMap\nB-Tree\nComponents\nuses\nPager\nPage fetch/write, transaction begin/commit/rollback, savepoints, and WAL enablement when header byte 19 == 2.\nMutex subsystem\nBtShared mutex and the shared-cache list mutex.\nMemory allocation\nCursor and cell-assembly buffers.\nCore utilities\nVarint decoding of cell headers.\nB-Tree internals\nOwn internal layout definitions.\nforbids\nPOSIX OS interfaces\nI/O goes through the pager and VFS.\nWin32 API\nI/O goes through the pager and VFS.\nWAL\nJournal mode is a pager detail; the b-tree sees the same page API in WAL and rollback mode.\nVDBE internals\nRecords are opaque payloads to the b-tree; record comparison comes in via KeyInfo/UnpackedRecord callbacks declared in sqliteInt.h.\nInterfaces\nimplements\nSQLite file format\nRequirements\nsatisfies\nACID transactions\nUntrusted input safety\nInvariants\npreserves\nPage accounting consistent\nCursors saved before modification\nCorrupt input is contained\nShared-cache table lock rule\nOOM never corrupts\nDecisions\nB+Tree tables, B-Tree indexes\nTables are B+trees keyed by 64-bit rowid with records only in leaves; indexes (and WITHOUT ROWID tables) are B-trees whose keys are full records.\nRowid tables get dense interior pages and fast sequential scans; index keys stay self-contained so covering indexes avoid table lookups.\n2 rejected alternatives\nPtrmap for auto-vacuum\nAuto-vacuum is implemented with pointer-map pages recording each page's parent rather than by rewriting trees at VACUUM time only.\nMoving a page needs only the ptrmap lookup and one parent update, so free pages can be reclaimed at every commit.\n2 rejected alternatives\nShared cache is opt-in\nShared cache is disabled by default and kept only for compatibility; connections normally get private caches and coordinate through file locks.\nTable-level locking inside one process adds SQLITE_LOCKED failure modes and mutex contention; WAL mode gives most of the concurrency benefit without them.\n2 rejected alternatives\nHistory\n0 changes\nContinue reading\nComponent\nB-Tree internals\nComponent\nBuild tools\nComponent\nBuilt-in SQL functions\nComponent\nC API layer\nComponent\nCode generator\nComponent\nCore internal headers"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "product-definition-as-code/index/v1alpha1",
+  "artifacts": {
+    "actor": [
+      {
+        "id": "ACT-A",
+        "title": "ACT-A",
+        "status": "draft",
+        "path": "docs/product/model/act-a.md"
+      }
+    ],
+    "bounded-context": [
+      {
+        "id": "BC-A",
+        "title": "BC-A",
+        "status": "draft",
+        "path": "docs/product/model/bc-a.md"
+      }
+    ],
+    "business-rule": [
+      {
+        "id": "BR-A",
+        "title": "BR-A",
+        "status": "draft",
+        "path": "docs/product/model/br-a.md"
+      }
+    ],
+    "domain-lifecycle": [
+      {
+        "id": "LC-A",
+        "title": "LC-A",
+        "status": "draft",
+        "path": "docs/product/model/lc-a.md"
+      }
+    ],
+    "structured-behaviour": [
+      {
+        "id": "SB-A",
+        "title": "SB-A",
+        "status": "draft",
+        "path": "docs/product/model/sb-a.md"
+      }
+    ],
+    "domain-term": [
+      {
+        "id": "TERM-A",
+        "title": "TERM-A",
+        "status": "draft",
+        "path": "docs/product/model/term-a.md"
+      }
+    ],
+    "use-case": [
+      {
+        "id": "UC-A",
+        "title": "UC-A",
+        "status": "draft",
+        "path": "docs/product/model/uc-a.md"
+      }
+    ]
+  }
+}

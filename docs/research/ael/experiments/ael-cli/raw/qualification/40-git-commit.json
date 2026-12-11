@@ -1,0 +1,15 @@
+{
+  "label": "git-commit",
+  "command": [
+    "git",
+    "commit",
+    "-q",
+    "-m",
+    "Probe semantic drift outside AEL proof claims"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}

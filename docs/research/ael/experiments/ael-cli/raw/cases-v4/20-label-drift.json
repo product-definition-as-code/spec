@@ -1,0 +1,20 @@
+{
+  "label": "label-drift",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-n8yffo5o",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 5,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"drift/label-modified\",\n      \"message\": \"labeled critical section `@ael-label delivery` for component.adapter modified since `.ael/ael.lock` in `src/adapter.ts`\",\n      \"entity\": {\n        \"kind\": \"component\",\n        \"id\": \"adapter\"\n      },\n      \"loc\": {\n        \"file\": \"src/adapter.ts\",\n        \"line\": 3\n      },\n      \"fix_in_code\": \"Restore the code inside the `@ael-label` section; do not wrap, bypass, or move it.\",\n      \"escalate_hint\": \"If the labeled code must change, ask an architect to review it and run `ael lock`. This rule cannot be waived.\",\n      \"doc\": \"ael doc drift/label-modified\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    "src/adapter.ts": "import { answer } from './core';\nexport function deliver(): number {\n    // @ael-label delivery\n    return answer() + 1;\n}\n"
+  }
+}

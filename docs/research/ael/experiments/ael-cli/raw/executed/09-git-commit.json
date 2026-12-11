@@ -1,0 +1,15 @@
+{
+  "label": "git-commit",
+  "command": [
+    "git",
+    "commit",
+    "-q",
+    "-m",
+    "Independent AEL fixture baseline"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}

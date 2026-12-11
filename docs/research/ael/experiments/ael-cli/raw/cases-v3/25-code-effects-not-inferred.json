@@ -1,0 +1,20 @@
+{
+  "label": "code-effects-not-inferred",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-8bbgv1ik",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 5,\n  \"active_changes\": [],\n  \"diagnostics\": [],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    "src/core.ts": "export function answer(): number {\n    console.log(\"an undeclared runtime side effect\");\n    return 2;\n}\n"
+  }
+}

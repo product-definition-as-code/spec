@@ -1,0 +1,607 @@
+{
+  "schema": "product-definition-as-code/index/v1alpha1",
+  "artifacts": {
+    "actor": [
+      {
+        "id": "ACT-AI-ASSISTANT",
+        "title": "AI Assistant",
+        "status": "active",
+        "path": "docs/product/model/actors/act-ai-assistant.md"
+      },
+      {
+        "id": "ACT-ENGINEERING-READER",
+        "title": "ProductShape Engineering Reader",
+        "status": "active",
+        "path": "docs/product/model/actors/act-engineering-reader.md"
+      },
+      {
+        "id": "ACT-PRODUCT-ENGINEER",
+        "title": "Product Engineer",
+        "status": "active",
+        "path": "docs/product/model/actors/act-product-engineer.md"
+      },
+      {
+        "id": "ACT-PRODUCT-STAKEHOLDER",
+        "title": "Product Stakeholder",
+        "status": "active",
+        "path": "docs/product/model/actors/act-product-stakeholder.md"
+      },
+      {
+        "id": "ACT-PUBLIC-READER",
+        "title": "ProductShape Public Reader",
+        "status": "active",
+        "path": "docs/product/model/actors/act-public-reader.md"
+      },
+      {
+        "id": "ACT-REPOSITORY-MAINTAINER",
+        "title": "Repository Maintainer",
+        "status": "active",
+        "path": "docs/product/model/actors/act-repository-maintainer.md"
+      }
+    ],
+    "bounded-context": [
+      {
+        "id": "BC-DELIVERY-INTEGRATION",
+        "title": "Delivery Integration",
+        "status": "active",
+        "path": "docs/product/model/domain/bounded-contexts/bc-delivery-integration.md"
+      },
+      {
+        "id": "BC-PRODUCT-DEFINITION",
+        "title": "Product Definition",
+        "status": "active",
+        "path": "docs/product/model/domain/bounded-contexts/bc-product-definition.md"
+      },
+      {
+        "id": "BC-PUBLICATION",
+        "title": "ProductShape Publication",
+        "status": "active",
+        "path": "docs/product/model/domain/bounded-contexts/bc-publication.md"
+      }
+    ],
+    "business-rule": [
+      {
+        "id": "BR-AI",
+        "title": "Deterministic validation is never delegated to an AI model",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-ai.md"
+      },
+      {
+        "id": "BR-CANONICAL",
+        "title": "Authored product artifacts are canonical",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-canonical.md"
+      },
+      {
+        "id": "BR-CHANGE",
+        "title": "Product-model changes follow the Product Change lifecycle",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-change.md"
+      },
+      {
+        "id": "BR-ID-FORM",
+        "title": "Artifact IDs name the artifact and carry no sequence number",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-id-form.md"
+      },
+      {
+        "id": "BR-IDENTITY",
+        "title": "Product artifact identity is defined by immutable IDs",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-identity.md"
+      },
+      {
+        "id": "BR-MUTATION",
+        "title": "Repository mutation is contained, planned, drift-safe and fails closed",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-mutation.md"
+      },
+      {
+        "id": "BR-RELATIONSHIPS",
+        "title": "Reverse relationships are derived, never manually maintained",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-relationships.md"
+      },
+      {
+        "id": "BR-SDD",
+        "title": "SDD frameworks cite product knowledge but do not own product semantics",
+        "status": "active",
+        "path": "docs/product/model/business-rules/br-sdd.md"
+      }
+    ],
+    "constraint": [
+      {
+        "id": "CON-BRAND",
+        "title": "The reference implementation is branded ProductShape; the methodology remains Product Definition as Code",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-brand.md"
+      },
+      {
+        "id": "CON-MARKDOWN",
+        "title": "Canonical product knowledge lives in authored files under version control",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-markdown.md"
+      },
+      {
+        "id": "CON-NO-GRAPH-DATABASE",
+        "title": "The product graph must not require a graph database",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-no-graph-database.md"
+      },
+      {
+        "id": "CON-NO-WEB-UI",
+        "title": "The product provides no interactive web application; static Product Explorer projections are permitted",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-no-web-ui.md"
+      },
+      {
+        "id": "CON-PUBLIC-GENERIC",
+        "title": "The public framework stays generic and free of private context",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-public-generic.md"
+      },
+      {
+        "id": "CON-SDD-AGNOSTIC",
+        "title": "Product Definition remains independent of any SDD framework",
+        "status": "active",
+        "path": "docs/product/model/requirements/constraints/con-sdd-agnostic.md"
+      }
+    ],
+    "functional-requirement": [
+      {
+        "id": "FR-CHANGE-APPLY",
+        "title": "Apply an approved Product Change without accepting it",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-change-apply.md"
+      },
+      {
+        "id": "FR-CHANGE-VALIDATE",
+        "title": "Validate a Product Change as an overlay on the baseline",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-change-validate.md"
+      },
+      {
+        "id": "FR-CITATIONS-VERIFY",
+        "title": "Compute one citation status per citation",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-citations-verify.md"
+      },
+      {
+        "id": "FR-CITE",
+        "title": "Emit citation records in three forms",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-cite.md"
+      },
+      {
+        "id": "FR-CONTEXT",
+        "title": "Render a deterministic cited context projection for delivery intake",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-context.md"
+      },
+      {
+        "id": "FR-DISTRIBUTION",
+        "title": "Generate AI provider integrations from canonical assets",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-distribution.md"
+      },
+      {
+        "id": "FR-DOCTOR",
+        "title": "Report repository health without changing anything",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-doctor.md"
+      },
+      {
+        "id": "FR-ENGINEERING-PORTAL",
+        "title": "Present ProductShape engineering outputs distinctly",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-engineering-portal.md"
+      },
+      {
+        "id": "FR-EXPLORE",
+        "title": "Provide a product-graph-aware idea-exploration skill",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explore.md"
+      },
+      {
+        "id": "FR-EXPLORER-ADDRESSING",
+        "title": "Hold one selected artifact and address every view",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-addressing.md"
+      },
+      {
+        "id": "FR-EXPLORER-BUSINESS-LENS",
+        "title": "Read a use case in business language through the business lens",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-business-lens.md"
+      },
+      {
+        "id": "FR-EXPLORER-CATALOG",
+        "title": "Discover artifacts at scale through the Catalog",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-catalog.md"
+      },
+      {
+        "id": "FR-EXPLORER-ORIENTATION",
+        "title": "Orient the reader on an Overview that maps every artifact by kind",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-orientation.md"
+      },
+      {
+        "id": "FR-EXPLORER-PAGE",
+        "title": "Generate a self-contained Product Explorer page",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-page.md"
+      },
+      {
+        "id": "FR-EXPLORER-PROJECTIONS",
+        "title": "Show the product as a map in three views, every one an accelerator over the Reader",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-projections.md"
+      },
+      {
+        "id": "FR-EXPLORER-READER",
+        "title": "Read one artifact at a time in the Product Explorer",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-reader.md"
+      },
+      {
+        "id": "FR-EXPLORER-SEARCH",
+        "title": "Find artifacts through ranked offline search",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-search.md"
+      },
+      {
+        "id": "FR-EXPLORER-TOPOLOGY",
+        "title": "Traverse relationships through the Focus view",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-explorer-topology.md"
+      },
+      {
+        "id": "FR-FIX",
+        "title": "Repair filename misalignment mechanically and without partial results",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-fix.md"
+      },
+      {
+        "id": "FR-GRAPH",
+        "title": "Compile the product graph with derived reverse relationships",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-graph.md"
+      },
+      {
+        "id": "FR-ID-MIGRATION",
+        "title": "Migrate numeric ID suffixes only with consent, atomically and without collisions",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-id-migration.md"
+      },
+      {
+        "id": "FR-IMPACT",
+        "title": "Analyze structural impact deterministically",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-impact.md"
+      },
+      {
+        "id": "FR-INIT-PRESERVE",
+        "title": "Initialize a repository without destroying user content",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-init-preserve.md"
+      },
+      {
+        "id": "FR-INIT-SDD",
+        "title": "Initialization detects SDD frameworks and can adopt a supported one",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-init-sdd.md"
+      },
+      {
+        "id": "FR-INSPECT",
+        "title": "Inspect any artifact by ID",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-inspect.md"
+      },
+      {
+        "id": "FR-OPENSPEC",
+        "title": "Integrate with OpenSpec through citations that bind, configuration that informs and a hosted product workflow that governs",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-openspec.md"
+      },
+      {
+        "id": "FR-PARSE",
+        "title": "Parse product artifacts deterministically",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-parse.md"
+      },
+      {
+        "id": "FR-PUBLIC-SITE",
+        "title": "Explain ProductShape and its process on the public site",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-public-site.md"
+      },
+      {
+        "id": "FR-RECOVER",
+        "title": "Deterministic recovery session management",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-recover.md"
+      },
+      {
+        "id": "FR-RELEASE",
+        "title": "Keep the released CLI and public guidance executable as one contract",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-release.md"
+      },
+      {
+        "id": "FR-SCHEMA",
+        "title": "Expose the frontmatter contract of every artifact kind",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-schema.md"
+      },
+      {
+        "id": "FR-SPECKIT",
+        "title": "Integrate with Spec Kit through citations that bind, managed guidance that informs and a hosted product workflow that governs",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-speckit.md"
+      },
+      {
+        "id": "FR-VALIDATE-DIAGNOSTICS",
+        "title": "Report structural violations as stable diagnostics",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-validate-diagnostics.md"
+      },
+      {
+        "id": "FR-VALIDATE-REFERENCES",
+        "title": "Detect unresolved product references",
+        "status": "active",
+        "path": "docs/product/model/requirements/functional/fr-validate-references.md"
+      }
+    ],
+    "journey": [
+      {
+        "id": "JRN-ADOPT",
+        "title": "Adopt Product Definition as Code in a repository",
+        "status": "active",
+        "path": "docs/product/model/journeys/jrn-adopt.md"
+      },
+      {
+        "id": "JRN-EXPLORER",
+        "title": "Understand the product without the repository",
+        "status": "active",
+        "path": "docs/product/model/journeys/jrn-explorer.md"
+      }
+    ],
+    "quality-requirement": [
+      {
+        "id": "QR-ACCESSIBILITY",
+        "title": "Make the generated Product Explorer fully operable without a pointer or colour vision",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-accessibility.md"
+      },
+      {
+        "id": "QR-DETERMINISM",
+        "title": "Produce identical results for identical product content",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-determinism.md"
+      },
+      {
+        "id": "QR-EXPLAINABILITY",
+        "title": "Remain explainable in under five minutes",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-explainability.md"
+      },
+      {
+        "id": "QR-EXTENSIBILITY",
+        "title": "Admit new SDD integrations through the stable Citation Contract",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-extensibility.md"
+      },
+      {
+        "id": "QR-PORTABILITY",
+        "title": "Run consistently on supported development platforms",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-portability.md"
+      },
+      {
+        "id": "QR-PRESENTATION",
+        "title": "Present the Product Explorer as a calm, compact, text-first engineering instrument",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-presentation.md"
+      },
+      {
+        "id": "QR-SCALABILITY",
+        "title": "Stay usable as the product model grows",
+        "status": "active",
+        "path": "docs/product/model/requirements/quality/qr-scalability.md"
+      }
+    ],
+    "structured-behaviour": [
+      {
+        "id": "SB-ID-REUSE-REJECTED",
+        "title": "A retired ID is never reused for a different artifact",
+        "status": "active",
+        "path": "docs/product/model/behaviours/sb-id-reuse-rejected.md"
+      },
+      {
+        "id": "SB-REGENERATION-RESTORES",
+        "title": "Rebuilding derived outputs restores them identically",
+        "status": "active",
+        "path": "docs/product/model/behaviours/sb-regeneration-restores.md"
+      },
+      {
+        "id": "SB-TAMPERED-BEATS-STALE",
+        "title": "A tampered embedding is reported even when its target also moved",
+        "status": "active",
+        "path": "docs/product/model/behaviours/sb-tampered-beats-stale.md"
+      }
+    ],
+    "domain-term": [
+      {
+        "id": "TERM-ARCHITECTURE-SNAPSHOT",
+        "title": "Architecture Snapshot",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-architecture-snapshot.md"
+      },
+      {
+        "id": "TERM-CITATION",
+        "title": "Citation",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-citation.md"
+      },
+      {
+        "id": "TERM-CURRENT-PRODUCT-MODEL",
+        "title": "Current Product Model",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-current-product-model.md"
+      },
+      {
+        "id": "TERM-FOCUSED-TOPOLOGY",
+        "title": "Focus view",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-focused-topology.md"
+      },
+      {
+        "id": "TERM-GRAPH-PROJECTION",
+        "title": "Graph Projection",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-graph-projection.md"
+      },
+      {
+        "id": "TERM-METHODOLOGY",
+        "title": "Methodology",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-methodology.md"
+      },
+      {
+        "id": "TERM-PRODUCT-ARTIFACT",
+        "title": "Product Artifact",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-product-artifact.md"
+      },
+      {
+        "id": "TERM-PRODUCT-EXPLORER",
+        "title": "Product Explorer",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-product-explorer.md"
+      },
+      {
+        "id": "TERM-PRODUCT-GRAPH",
+        "title": "Product Graph",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-product-graph.md"
+      },
+      {
+        "id": "TERM-REFERENCE-IMPLEMENTATION",
+        "title": "Reference Implementation",
+        "status": "active",
+        "path": "docs/product/model/domain/terms/term-reference-implementation.md"
+      }
+    ],
+    "use-case": [
+      {
+        "id": "UC-CHANGE",
+        "title": "Evolve the Product Definition through a Product Change",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-change.md"
+      },
+      {
+        "id": "UC-CITATIONS-VERIFY",
+        "title": "Verify citations against the product model",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-citations-verify.md"
+      },
+      {
+        "id": "UC-CITE",
+        "title": "Emit a citation to a product artifact",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-cite.md"
+      },
+      {
+        "id": "UC-CONTEXT",
+        "title": "Ground delivery intake in a cited context projection",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-context.md"
+      },
+      {
+        "id": "UC-DEFINE",
+        "title": "Define the product model",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-define.md"
+      },
+      {
+        "id": "UC-ENGINEERING-PORTAL",
+        "title": "Explore ProductShape engineering outputs",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-engineering-portal.md"
+      },
+      {
+        "id": "UC-EXPLORE",
+        "title": "Explore a product idea before committing to a change",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-explore.md"
+      },
+      {
+        "id": "UC-EXPLORER-BROWSE",
+        "title": "Explore the product through the Product Explorer",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-explorer-browse.md"
+      },
+      {
+        "id": "UC-EXPLORER-GENERATE",
+        "title": "Generate a Product Explorer page",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-explorer-generate.md"
+      },
+      {
+        "id": "UC-FIX",
+        "title": "Repair filename misalignment across the model",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-fix.md"
+      },
+      {
+        "id": "UC-ID-MIGRATE",
+        "title": "Migrate numeric ID suffixes away from an existing model",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-id-migrate.md"
+      },
+      {
+        "id": "UC-IMPACT",
+        "title": "Analyze structural impact of a product artifact",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-impact.md"
+      },
+      {
+        "id": "UC-INIT",
+        "title": "Initialize Product Definition in a repository",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-init.md"
+      },
+      {
+        "id": "UC-INSPECT",
+        "title": "Inspect a product artifact",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-inspect.md"
+      },
+      {
+        "id": "UC-PUBLIC-SITE",
+        "title": "Understand ProductShape through its public site",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-public-site.md"
+      },
+      {
+        "id": "UC-RECOVER",
+        "title": "Recover an initial Product Definition from an existing system",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-recover.md"
+      },
+      {
+        "id": "UC-SCHEMA",
+        "title": "Discover the allowed frontmatter for an artifact kind",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-schema.md"
+      },
+      {
+        "id": "UC-VALIDATE",
+        "title": "Validate the product model",
+        "status": "active",
+        "path": "docs/product/model/use-cases/uc-validate.md"
+      }
+    ]
+  }
+}

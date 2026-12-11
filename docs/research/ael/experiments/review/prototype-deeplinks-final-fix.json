@@ -1,0 +1,12 @@
+[
+  {
+    "fragment": "model=__proto__&id=UC-CHECKOUT&view=dossier",
+    "errors": [],
+    "heading": "use-caseUC-CHECKOUT\nCheck out\n\nactive · Canonical Markdown · ProductShape main 73206cd"
+  },
+  {
+    "fragment": "model=shop&id=__proto__&view=dossier",
+    "errors": [],
+    "heading": "use-caseUC-ADD-TO-CART\nAdd to cart\n\nactive · Canonical Markdown · ProductShape main 73206cd"
+  }
+]

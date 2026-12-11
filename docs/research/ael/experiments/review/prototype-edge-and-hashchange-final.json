@@ -1,0 +1,11 @@
+{
+  "edgeTamper": {
+    "exit": 1,
+    "stderr": "file:///tmp/ael-independent-review/edge-final-1796992578065/build-prototype.mjs:17\n if(JSON.stringify(core.buildGraphJson(baseline.graph))!==JSON.stringify(graph))throw new Error('Graph snapshot does not match the currently validated canonical model: '+name);\n                                                                                      ^\n\nError: Graph snapshot does not match the currently validated canonical model: lifecycle\n    at file:///tmp/ael-independent-review/edge-final-1796992578065/build-prototype.mjs:17:87\n\nNode.js v22.22.1\n"
+  },
+  "hashchange": {
+    "errors": [],
+    "href": "#model=shop&id=ACT-CUSTOMER&view=dossier",
+    "injected": null
+  }
+}

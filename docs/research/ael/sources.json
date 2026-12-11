@@ -1,0 +1,87 @@
+{
+  "retrievedAt": "2026-12-11T12:28:57.384352+00:00",
+  "discovery": {
+    "start": "https://ael.sh/",
+    "browserRequest": {
+      "userAgent": "Mozilla/5.0",
+      "accept": "text/html"
+    },
+    "shellRequest": "curl receives installer, not HTML",
+    "officialLinks": [
+      "https://github.com/0xff-ai/ael",
+      "https://github.com/0xff-ai/ael-examples",
+      "https://github.com/0xff-ai/ael-evals",
+      "https://ael.sh/docs/",
+      "https://ael.sh/w/sqlite",
+      "https://ael.sh/w/redis",
+      "https://ael.sh/w/tokio",
+      "https://ael.sh/w/preact",
+      "https://ael.sh/w/self"
+    ],
+    "accessLimits": [
+      "Web extraction tool could not open ael.sh; browser-negotiated curl and Chromium succeeded",
+      "Officially linked ael-evals repository returned repository not found; no results inferred"
+    ]
+  },
+  "repositories": [
+    {
+      "key": "pdac",
+      "url": "https://github.com/product-definition-as-code/spec",
+      "revision": "6c45b0f8fbbd6117fe228999500eff86aae357dd",
+      "localPath": "/home/juan/.codex/worktrees/ael-research/spec",
+      "licenseFiles": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "6030a01746146c612db469f741f1ca948bfbc11f4b987afca1f12e4fa30770db"
+        }
+      ]
+    },
+    {
+      "key": "productshape",
+      "url": "https://github.com/juangcarmona/productshape",
+      "revision": "73206cd3f530ead361e73221e17f50f5126f1cce",
+      "localPath": "/home/juan/.codex/worktrees/ael-research/productshape",
+      "licenseFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "key": "ael",
+      "url": "https://github.com/0xff-ai/ael",
+      "revision": "c230c4346063c68baf0f4cee3f8fd1d8e255ac48",
+      "localPath": "/home/juan/.codex/worktrees/ael-research/upstream-ael",
+      "licenseFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "key": "ael-examples",
+      "url": "https://github.com/0xff-ai/ael-examples",
+      "revision": "0a42875fcb005b493c416cb77d7953a23bfdcc34",
+      "localPath": "/home/juan/.codex/worktrees/ael-research/upstream-examples",
+      "licenseFiles": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    }
+  ],
+  "freshRemoteHeads": {
+    "site": "657954d35ec3dba6c394255a757a9266079861d9",
+    "runner": "1b11d2de9a6a6d70c79bb5f14e7d86767ed0536d",
+    "orgProfile": "6107ff0ecb73e20bd89f7839b1c55e8da669314c"
+  },
+  "corePackage": {
+    "version": "0.28.0",
+    "dist.integrity": "sha512-rr5T+q8WenxpHoTIcI3irz9GsMHhXn400l7yRLbQjQIYx1PfWqqOAYJNwZCUJcEkid24tCtUUXxY1JPZOmiwmg==",
+    "dist.shasum": "1f9e5c6e174ac5efb98a8a2eba6730cae9cdd373",
+    "license": "Apache-2.0"
+  }
+}

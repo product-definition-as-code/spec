@@ -1,0 +1,145 @@
+flowchart LR
+  ACT_CUSTOMER["ACT-CUSTOMER"]
+  ACT_PAYMENT_SERVICE["ACT-PAYMENT-SERVICE"]
+  ACT_SUPPORT_AGENT["ACT-SUPPORT-AGENT"]
+  BC_ORDERING["BC-ORDERING"]
+  BC_PAYMENTS["BC-PAYMENTS"]
+  BR_CANCEL["BR-CANCEL"]
+  BR_PAYMENT["BR-PAYMENT"]
+  BR_REFUND_001["BR-REFUND-001"]
+  CON_CARD_DATA["CON-CARD-DATA"]
+  CON_ORDER_OWNERSHIP["CON-ORDER-OWNERSHIP"]
+  FR_CANCEL["FR-CANCEL"]
+  FR_CART["FR-CART"]
+  FR_CHECKOUT["FR-CHECKOUT"]
+  FR_ORDER_TRACKING["FR-ORDER-TRACKING"]
+  FR_REFUND_REQUEST["FR-REFUND-REQUEST"]
+  FR_SEARCH["FR-SEARCH"]
+  JRN_FOLLOW_ORDER["JRN-FOLLOW-ORDER"]
+  JRN_PURCHASE["JRN-PURCHASE"]
+  JRN_REFUND["JRN-REFUND"]
+  QR_REFUND_AUDIT["QR-REFUND-AUDIT"]
+  QR_SEARCH_LATENCY["QR-SEARCH-LATENCY"]
+  SB_CANCEL["SB-CANCEL"]
+  SB_REFUND_001["SB-REFUND-001"]
+  SB_REFUND_002["SB-REFUND-002"]
+  TERM_CART["TERM-CART"]
+  TERM_DELIVERY["TERM-DELIVERY"]
+  TERM_ORDER["TERM-ORDER"]
+  TERM_PAYMENT["TERM-PAYMENT"]
+  TERM_REFUND["TERM-REFUND"]
+  UC_ADD_TO_CART["UC-ADD-TO-CART"]
+  UC_APPROVE_REFUND["UC-APPROVE-REFUND"]
+  UC_BROWSE_CATALOG["UC-BROWSE-CATALOG"]
+  UC_CANCEL_ORDER["UC-CANCEL-ORDER"]
+  UC_CHECKOUT["UC-CHECKOUT"]
+  UC_PAY["UC-PAY"]
+  UC_REQUEST_REFUND["UC-REQUEST-REFUND"]
+  UC_SEARCH_PRODUCTS["UC-SEARCH-PRODUCTS"]
+  UC_TRACK_ORDER["UC-TRACK-ORDER"]
+  UC_VIEW_ORDER_HISTORY["UC-VIEW-ORDER-HISTORY"]
+  BR_CANCEL -- "applies-to" --> UC_CANCEL_ORDER
+  BR_CANCEL -- "uses-terms" --> TERM_ORDER
+  BR_PAYMENT -- "applies-to" --> UC_CHECKOUT
+  BR_PAYMENT -- "applies-to" --> UC_PAY
+  BR_PAYMENT -- "uses-terms" --> TERM_ORDER
+  BR_PAYMENT -- "uses-terms" --> TERM_PAYMENT
+  BR_REFUND_001 -- "applies-to" --> UC_APPROVE_REFUND
+  BR_REFUND_001 -- "applies-to" --> UC_REQUEST_REFUND
+  BR_REFUND_001 -- "uses-terms" --> TERM_DELIVERY
+  BR_REFUND_001 -- "uses-terms" --> TERM_REFUND
+  CON_CARD_DATA -- "applies-to" --> UC_PAY
+  CON_CARD_DATA -- "uses-terms" --> TERM_PAYMENT
+  CON_ORDER_OWNERSHIP -- "applies-to" --> UC_CANCEL_ORDER
+  CON_ORDER_OWNERSHIP -- "applies-to" --> UC_REQUEST_REFUND
+  CON_ORDER_OWNERSHIP -- "applies-to" --> UC_TRACK_ORDER
+  CON_ORDER_OWNERSHIP -- "applies-to" --> UC_VIEW_ORDER_HISTORY
+  CON_ORDER_OWNERSHIP -- "uses-terms" --> TERM_ORDER
+  FR_CANCEL -- "derived-from" --> BR_CANCEL
+  FR_CANCEL -- "derived-from" --> UC_CANCEL_ORDER
+  FR_CANCEL -- "uses-terms" --> TERM_ORDER
+  FR_CART -- "derived-from" --> UC_ADD_TO_CART
+  FR_CART -- "uses-terms" --> TERM_CART
+  FR_CHECKOUT -- "derived-from" --> BR_PAYMENT
+  FR_CHECKOUT -- "derived-from" --> UC_CHECKOUT
+  FR_CHECKOUT -- "uses-terms" --> TERM_ORDER
+  FR_ORDER_TRACKING -- "derived-from" --> UC_TRACK_ORDER
+  FR_ORDER_TRACKING -- "uses-terms" --> TERM_DELIVERY
+  FR_ORDER_TRACKING -- "uses-terms" --> TERM_ORDER
+  FR_REFUND_REQUEST -- "derived-from" --> BR_REFUND_001
+  FR_REFUND_REQUEST -- "derived-from" --> UC_REQUEST_REFUND
+  FR_REFUND_REQUEST -- "uses-terms" --> TERM_DELIVERY
+  FR_REFUND_REQUEST -- "uses-terms" --> TERM_REFUND
+  FR_SEARCH -- "derived-from" --> UC_SEARCH_PRODUCTS
+  JRN_FOLLOW_ORDER -- "primary-actor" --> ACT_CUSTOMER
+  JRN_FOLLOW_ORDER -- "steps[].use-case" --> UC_CANCEL_ORDER
+  JRN_FOLLOW_ORDER -- "steps[].use-case" --> UC_TRACK_ORDER
+  JRN_PURCHASE -- "primary-actor" --> ACT_CUSTOMER
+  JRN_PURCHASE -- "steps[].use-case" --> UC_ADD_TO_CART
+  JRN_PURCHASE -- "steps[].use-case" --> UC_BROWSE_CATALOG
+  JRN_PURCHASE -- "steps[].use-case" --> UC_CHECKOUT
+  JRN_PURCHASE -- "steps[].use-case" --> UC_PAY
+  JRN_PURCHASE -- "steps[].use-case" --> UC_SEARCH_PRODUCTS
+  JRN_REFUND -- "primary-actor" --> ACT_CUSTOMER
+  JRN_REFUND -- "steps[].use-case" --> UC_APPROVE_REFUND
+  JRN_REFUND -- "steps[].use-case" --> UC_REQUEST_REFUND
+  JRN_REFUND -- "steps[].use-case" --> UC_VIEW_ORDER_HISTORY
+  QR_REFUND_AUDIT -- "applies-to" --> UC_APPROVE_REFUND
+  QR_REFUND_AUDIT -- "applies-to" --> UC_REQUEST_REFUND
+  QR_SEARCH_LATENCY -- "applies-to" --> UC_BROWSE_CATALOG
+  QR_SEARCH_LATENCY -- "applies-to" --> UC_SEARCH_PRODUCTS
+  SB_CANCEL -- "illustrates" --> BR_CANCEL
+  SB_CANCEL -- "uses-terms" --> TERM_ORDER
+  SB_REFUND_001 -- "illustrates" --> BR_REFUND_001
+  SB_REFUND_001 -- "uses-terms" --> TERM_DELIVERY
+  SB_REFUND_001 -- "uses-terms" --> TERM_REFUND
+  SB_REFUND_002 -- "illustrates" --> BR_REFUND_001
+  SB_REFUND_002 -- "uses-terms" --> TERM_DELIVERY
+  SB_REFUND_002 -- "uses-terms" --> TERM_REFUND
+  TERM_CART -- "defined-in" --> BC_ORDERING
+  TERM_DELIVERY -- "defined-in" --> BC_ORDERING
+  TERM_DELIVERY -- "uses-terms" --> TERM_ORDER
+  TERM_ORDER -- "defined-in" --> BC_ORDERING
+  TERM_PAYMENT -- "defined-in" --> BC_PAYMENTS
+  TERM_PAYMENT -- "uses-terms" --> TERM_ORDER
+  TERM_REFUND -- "defined-in" --> BC_PAYMENTS
+  TERM_REFUND -- "uses-terms" --> TERM_PAYMENT
+  UC_ADD_TO_CART -- "bounded-context" --> BC_ORDERING
+  UC_ADD_TO_CART -- "primary-actor" --> ACT_CUSTOMER
+  UC_ADD_TO_CART -- "uses-terms" --> TERM_CART
+  UC_APPROVE_REFUND -- "bounded-context" --> BC_PAYMENTS
+  UC_APPROVE_REFUND -- "governed-by" --> BR_REFUND_001
+  UC_APPROVE_REFUND -- "primary-actor" --> ACT_SUPPORT_AGENT
+  UC_APPROVE_REFUND -- "supporting-actors" --> ACT_PAYMENT_SERVICE
+  UC_APPROVE_REFUND -- "uses-terms" --> TERM_REFUND
+  UC_BROWSE_CATALOG -- "bounded-context" --> BC_ORDERING
+  UC_BROWSE_CATALOG -- "primary-actor" --> ACT_CUSTOMER
+  UC_CANCEL_ORDER -- "bounded-context" --> BC_ORDERING
+  UC_CANCEL_ORDER -- "governed-by" --> BR_CANCEL
+  UC_CANCEL_ORDER -- "primary-actor" --> ACT_CUSTOMER
+  UC_CANCEL_ORDER -- "uses-terms" --> TERM_ORDER
+  UC_CHECKOUT -- "bounded-context" --> BC_ORDERING
+  UC_CHECKOUT -- "governed-by" --> BR_PAYMENT
+  UC_CHECKOUT -- "primary-actor" --> ACT_CUSTOMER
+  UC_CHECKOUT -- "uses-terms" --> TERM_CART
+  UC_CHECKOUT -- "uses-terms" --> TERM_ORDER
+  UC_PAY -- "bounded-context" --> BC_PAYMENTS
+  UC_PAY -- "governed-by" --> BR_PAYMENT
+  UC_PAY -- "primary-actor" --> ACT_CUSTOMER
+  UC_PAY -- "supporting-actors" --> ACT_PAYMENT_SERVICE
+  UC_PAY -- "uses-terms" --> TERM_ORDER
+  UC_PAY -- "uses-terms" --> TERM_PAYMENT
+  UC_REQUEST_REFUND -- "bounded-context" --> BC_PAYMENTS
+  UC_REQUEST_REFUND -- "governed-by" --> BR_REFUND_001
+  UC_REQUEST_REFUND -- "primary-actor" --> ACT_CUSTOMER
+  UC_REQUEST_REFUND -- "uses-terms" --> TERM_DELIVERY
+  UC_REQUEST_REFUND -- "uses-terms" --> TERM_REFUND
+  UC_SEARCH_PRODUCTS -- "bounded-context" --> BC_ORDERING
+  UC_SEARCH_PRODUCTS -- "primary-actor" --> ACT_CUSTOMER
+  UC_TRACK_ORDER -- "bounded-context" --> BC_ORDERING
+  UC_TRACK_ORDER -- "primary-actor" --> ACT_CUSTOMER
+  UC_TRACK_ORDER -- "uses-terms" --> TERM_DELIVERY
+  UC_TRACK_ORDER -- "uses-terms" --> TERM_ORDER
+  UC_VIEW_ORDER_HISTORY -- "bounded-context" --> BC_ORDERING
+  UC_VIEW_ORDER_HISTORY -- "primary-actor" --> ACT_CUSTOMER
+  UC_VIEW_ORDER_HISTORY -- "uses-terms" --> TERM_ORDER

@@ -1,0 +1,13 @@
+{
+  "label": "before-ignore-commit",
+  "command": [
+    "git",
+    "rev-parse",
+    "HEAD"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "4b64e84e6b3cf9c65d329b487926bdb61198ef37\n",
+  "stderr": "",
+  "mutations": {}
+}

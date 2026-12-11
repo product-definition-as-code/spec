@@ -1,0 +1,20 @@
+{
+  "label": "forbidden-import",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-zfhul739",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 5,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"arch/forbidden-dep\",\n      \"message\": \"`src/core.js` (component.core) imports `src/adapter` (component.adapter), which is forbidden by `component.core` [per: decision.core_independent]\",\n      \"entity\": {\n        \"kind\": \"component\",\n        \"id\": \"core\"\n      },\n      \"loc\": {\n        \"file\": \"src/core.js\",\n        \"line\": 1\n      },\n      \"governing_decisions\": [\n        {\n          \"key\": {\n            \"kind\": \"decision\",\n            \"id\": \"core_independent\"\n          },\n          \"title\": \"Independent core\",\n          \"statement\": \"Keep delivery dependencies outside the pure calculation core.\",\n          \"rationale\": \"The core can be reused without delivery infrastructure.\",\n          \"rejected_alternatives\": {\n            \"core_calls_adapter\": \"Creates an inversion that makes core reuse depend on delivery.\"\n          }\n        }\n      ],\n      \"fix_in_code\": \"Eliminate the direct `uses`, `calls`, `reads`, `writes`, or source import into the forbidden component, routing through an allowed intermediary if needed.\",\n      \"escalate_hint\": \"Escalate if the dependency is structurally required and a `forbids` edge or `Change` waiver must be revised. Do not re-propose already-rejected alternatives: core_calls_adapter.\",\n      \"doc\": \"ael doc arch/forbidden-dep\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    "src/core.js": "import { deliver } from './adapter';\nexport function answer() {\n    return 2;\n}\n"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "check": "fresh snapshot replay without original repositories",
+    "exit": 0,
+    "models": 3
+  },
+  {
+    "check": "compiler failure exits immediately without success receipt",
+    "exit": 1,
+    "firstFailedModel": "self",
+    "successReceiptWritten": false
+  }
+]
