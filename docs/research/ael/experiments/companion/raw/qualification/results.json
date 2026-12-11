@@ -1,0 +1,133 @@
+{
+  "researchOnly": true,
+  "workspace": "/home/juan/.cache/lighthouse/tmp/ael-companion-15h4kyjm",
+  "allExpected": true,
+  "commandRecords": 39,
+  "cases": [
+    {
+      "name": "baseline",
+      "exit": 0,
+      "mechanicallyConsistent": true,
+      "citations": [
+        "current",
+        "current"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "exact-key-present"
+      ],
+      "plainCitations": [
+        "current",
+        "current"
+      ]
+    },
+    {
+      "name": "wrong-but-well-formed",
+      "exit": 0,
+      "mechanicallyConsistent": true,
+      "citations": [
+        "current",
+        "current"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "exact-key-present"
+      ],
+      "plainCitations": [
+        "current",
+        "current"
+      ]
+    },
+    {
+      "name": "missing-entity",
+      "exit": 1,
+      "mechanicallyConsistent": false,
+      "citations": [
+        "current",
+        "current"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "missing"
+      ],
+      "plainCitations": [
+        "current",
+        "current"
+      ]
+    },
+    {
+      "name": "stale-citation-and-revision",
+      "exit": 1,
+      "mechanicallyConsistent": false,
+      "citations": [
+        "current",
+        "stale"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "exact-key-present"
+      ],
+      "plainCitations": [
+        "current",
+        "stale"
+      ]
+    },
+    {
+      "name": "renamed-entity-old-key",
+      "exit": 1,
+      "mechanicallyConsistent": false,
+      "citations": [
+        "current",
+        "current"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "alias-only"
+      ],
+      "plainCitations": [
+        "current",
+        "current"
+      ]
+    },
+    {
+      "name": "explicit-rename-repair",
+      "exit": 0,
+      "mechanicallyConsistent": true,
+      "citations": [
+        "current",
+        "current"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "exact-key-present"
+      ],
+      "plainCitations": [
+        "current",
+        "current"
+      ]
+    },
+    {
+      "name": "wrong-clock-origin",
+      "exit": 0,
+      "mechanicallyConsistent": true,
+      "citations": [
+        "current",
+        "current"
+      ],
+      "aelKeys": [
+        "exact-key-present",
+        "exact-key-present"
+      ],
+      "plainCitations": [
+        "current",
+        "current"
+      ]
+    }
+  ],
+  "knownFalseCorrespondences": [
+    "wrong-but-well-formed",
+    "wrong-clock-origin"
+  ],
+  "semanticCorrespondenceEstablished": false,
+  "conclusion": "Pins, citations and exact keys can be checked; correspondence remains review. Plain cited documents retain the same product citation freshness without a new binding format."
+}

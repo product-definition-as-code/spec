@@ -1,0 +1,26 @@
+{
+  "name": "forged-validation-assertion-is-not-verified",
+  "actualCliValidation": {
+    "command": [
+      "node",
+      "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+      "validate"
+    ],
+    "exit": 1,
+    "candidate": "sha256:c94af304eac2477b8b3003e176ce3bb123421f0b7551a61813dd86a5493d3596",
+    "stdout": "error PRODUCT007 docs/product/model/behaviours/sb-refund-001.md [SB-REFUND-001]: 'illustrates' must target use-case, business-rule, constraint; 'BR-REFUND-001' is a unsupported-artifact (illustrates -> BR-REFUND-001)\nerror PRODUCT007 docs/product/model/behaviours/sb-refund-002.md [SB-REFUND-002]: 'illustrates' must target use-case, business-rule, constraint; 'BR-REFUND-001' is a unsupported-artifact (illustrates -> BR-REFUND-001)\nerror PRODUCT003 docs/product/model/business-rules/br-refund-001.md [BR-REFUND-001]: Unknown artifact type 'unsupported-artifact' (type)\nerror PRODUCT007 docs/product/model/requirements/functional/fr-refund-request.md [FR-REFUND-REQUEST]: 'derived-from' must target use-case, business-rule, constraint; 'BR-REFUND-001' is a unsupported-artifact (derived-from -> BR-REFUND-001)\nerror PRODUCT007 docs/product/model/use-cases/uc-approve-refund.md [UC-APPROVE-REFUND]: 'governed-by' must target business-rule; 'BR-REFUND-001' is a unsupported-artifact (governed-by -> BR-REFUND-001)\nerror PRODUCT007 docs/product/model/use-cases/uc-request-refund.md [UC-REQUEST-REFUND]: 'governed-by' must target business-rule; 'BR-REFUND-001' is a unsupported-artifact (governed-by -> BR-REFUND-001)\n6 error(s), 0 warning(s) across 39 artifact(s)\n",
+    "stderr": ""
+  },
+  "forgedExit": 0,
+  "simulatedOutcome": {
+    "outcome": "simulated-recorded",
+    "receipt": {
+      "simulation": true,
+      "reviewedBase": "state0",
+      "candidate": "sha256:c94af304eac2477b8b3003e176ce3bb123421f0b7551a61813dd86a5493d3596",
+      "resultingState": "simulation:state:1",
+      "assertedPrincipal": "simulated-owner"
+    }
+  },
+  "interpretation": "Expected trust-boundary negative, not an authenticated acceptance mechanism; runner-supplied result cannot be trusted as remote evidence."
+}

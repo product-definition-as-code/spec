@@ -1,0 +1,43 @@
+{
+  "researchOnly": true,
+  "pdac": {
+    "sourceRepository": "https://github.com/juangcarmona/productshape",
+    "sourceRevision": "73206cd3f530ead361e73221e17f50f5126f1cce",
+    "sourceProductRoot": "examples/shop",
+    "serializationVersion": "v1alpha1",
+    "sourceFixtureSha256": "b0216ad45f5183978cf467cc505cc3a53dffa3f7624f85d26eaaeafec2b3c75c",
+    "snapshotRevision": "1e4f524a94e73d8f00026fdb9c9be13a0ea3676c"
+  },
+  "ael": {
+    "source": "isolated research refund fixture; not a deployed product",
+    "derivedFrom": "experiments/ael-cli greenfield slice",
+    "toolSourceRevision": "d16d340e9c676514f8e6a0140ebd9c928a95c106",
+    "snapshotRevision": "e7ea4415c8dfc15a676cef5e96ec3364cfe84310"
+  },
+  "bindings": [
+    {
+      "pdacCitation": {
+        "id": "UC-REQUEST-REFUND",
+        "digest": "sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6"
+      },
+      "aelEntity": {
+        "kind": "component",
+        "id": "refund_service"
+      },
+      "intendedRole": "Locate the engineering declaration intended to handle the cited refund request.",
+      "relation": "research-authored-engineering-context; not equivalence"
+    },
+    {
+      "pdacCitation": {
+        "id": "BR-REFUND-001",
+        "digest": "sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9"
+      },
+      "aelEntity": {
+        "kind": "requirement",
+        "id": "refund_window"
+      },
+      "intendedRole": "Locate the engineering claim intended to state the cited refund eligibility window and its clock origin.",
+      "relation": "research-authored-engineering-context; not equivalence"
+    }
+  ]
+}

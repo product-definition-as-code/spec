@@ -1,0 +1,17 @@
+{
+  "name": "git-commit",
+  "command": [
+    "git",
+    "-C",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-iuoqrbwb/ael",
+    "commit",
+    "-q",
+    "-m",
+    "Probe semantically different clock origin"
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-iuoqrbwb",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": ""
+}

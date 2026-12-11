@@ -1,0 +1,15 @@
+{
+  "name": "git-add",
+  "command": [
+    "git",
+    "-C",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-iuoqrbwb/ael",
+    "add",
+    "."
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-iuoqrbwb",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": ""
+}

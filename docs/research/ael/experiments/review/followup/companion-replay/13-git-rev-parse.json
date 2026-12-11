@@ -1,0 +1,15 @@
+{
+  "name": "git-rev-parse",
+  "command": [
+    "git",
+    "-C",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv/shop",
+    "rev-parse",
+    "HEAD"
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "0c551c7dca11277678e5da867a145d1195eab49c\n",
+  "stderr": ""
+}

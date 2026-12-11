@@ -182,6 +182,21 @@
       "parent": "https://github.com/juangcarmona/productshape/issues/329",
       "child": "https://github.com/juangcarmona/productshape/issues/335",
       "id": 6944367134
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/329",
+      "child": "https://github.com/juangcarmona/productshape/issues/336",
+      "id": 6944367134
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/330",
+      "child": "https://github.com/juangcarmona/productshape/issues/337",
+      "id": 6944367657
+    },
+    {
+      "parent": "https://github.com/juangcarmona/productshape/issues/330",
+      "child": "https://github.com/juangcarmona/productshape/issues/338",
+      "id": 6944367657
     }
   ],
   "dependencies": [
@@ -200,6 +215,14 @@
     [
       "D2",
       "D1"
+    ],
+    [
+      "B3",
+      "B2"
+    ],
+    [
+      "C3",
+      "C2"
     ]
   ],
   "synthesisInputs": [
@@ -210,7 +233,9 @@
     "C1",
     "C2",
     "D1",
-    "D2"
+    "D2",
+    "B3",
+    "C3"
   ],
   "followupResearch": [
     {
@@ -226,6 +251,36 @@
       "number": 335,
       "id": 6944686311,
       "url": "https://github.com/juangcarmona/productshape/issues/335"
+    }
+  ],
+  "proposals": [
+    {
+      "key": "O1",
+      "repo": "juangcarmona/productshape",
+      "number": 336,
+      "url": "https://github.com/juangcarmona/productshape/issues/336",
+      "id": 6944779130
+    },
+    {
+      "key": "O2",
+      "repo": "juangcarmona/productshape",
+      "number": 337,
+      "url": "https://github.com/juangcarmona/productshape/issues/337",
+      "id": 6944779584
+    },
+    {
+      "key": "O3",
+      "repo": "juangcarmona/productshape",
+      "number": 338,
+      "url": "https://github.com/juangcarmona/productshape/issues/338",
+      "id": 6944780075
+    }
+  ],
+  "deliveries": [
+    {
+      "url": "https://github.com/product-definition-as-code/spec/pull/168",
+      "mergeCommit": "83cf0f68c9875475531dda10014ccb80ee466050",
+      "scope": "Initial non-normative evidence bundle"
     }
   ]
 }
