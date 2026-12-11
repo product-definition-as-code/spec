@@ -1,0 +1,16 @@
+{
+  "name": "git-config",
+  "command": [
+    "git",
+    "-C",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv/ael",
+    "config",
+    "user.name",
+    "Companion research fixture"
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": ""
+}

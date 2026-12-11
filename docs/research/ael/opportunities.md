@@ -8,13 +8,19 @@ Initial research wave, 2026-12-11. Read the [evidence index](README.md) and [ind
 
 **Adapt; ProductShape implementation. Priority: high.** AEL's typed semantic model retains enough information for task-specific contracts and visualizations. ProductShape's existing core also retains frontmatter, but public graph/inspect/context outputs do not carry the local lifecycle state/transition structure. The [executed tooling probe](experiments/tooling/results.json) demonstrates the gap and a small source-bound projection using existing core functions. Expected value is reliable input for lifecycle/scenario tools; the cost is defining and maintaining a versioned DTO. Dependencies: compatibility decision, selected fields, bounded output and source/path security. Next evidence: a production API proposal with complete authored-field fidelity, stale-source rejection and a real consumer. No PDaC change is necessary. A new interchange language is not justified by this result.
 
+**Concrete proposal:** [ProductShape #336](https://github.com/juangcarmona/productshape/issues/336), awaiting owner scope selection.
+
 ### O2 — Make lifecycle and behaviour knowledge visible in its own form
 
 **Adapt; Product Explorer. Priority: high.** AEL's source has FlowLine, StateRail, BoundaryMatrix and other distinct diagrams; the inspected live deployment sometimes shows simpler tables instead. The lesson is to select a representation for the question, not to copy that source or its visual identity. Product Explorer already has multiple maps, a Business Lens and a Reader. The [working prototype](experiments/explorer/prototype.html) joins actual compiled product data to exact authored semantics and exposes lifecycle state flags, transitions and provenance. Expected value: less reconstruction of lifecycle meaning from generic edges. Risks: invented execution order, misleading coverage, crowded tables and inaccessible graph controls. Dependencies: O1 or direct renderer access to already parsed artifacts. Next evidence: task walkthroughs with an actual domain model, longer transition sets, accessibility review and measured comprehension. Current browser checks demonstrate operability, not superiority.
 
+**Concrete proposal:** [ProductShape #337](https://github.com/juangcarmona/productshape/issues/337), awaiting owner scope selection.
+
 ### O3 — Stop using proof language for declared examples
 
 **Reconsider/adapt; ProductShape product copy and education. Priority: high, small scope.** AEL explicitly separates resolved verifier anchors from executed tests. ProductShape already separates external evidence from authored Structured Behaviours, yet the inspected Business Lens requirement/copy uses “proved by” wording for those declared examples. A change to “specified examples” or similar could prevent an overclaim without adding a mechanism. Benefit is clearer interpretation; risk is silently changing accepted product vocabulary or obscuring real external verification. Dependencies: a narrowly scoped Product Change/copy decision and tests preserving separate evidence statuses. Next evidence: comprehension of scenario-declared, verifier-linked, executed, stale and unknown states. No label alone can authenticate an external result.
+
+**Concrete proposal:** [ProductShape #338](https://github.com/juangcarmona/productshape/issues/338), awaiting owner scope selection.
 
 ### O4 — Reuse existing cited context and bring relevant rationale closer
 
@@ -34,9 +40,13 @@ Initial research wave, 2026-12-11. Read the [evidence index](README.md) and [ind
 
 **Reconsider; methodology experiment, possible later RFC. Priority: medium, substantive decision.** AEL separates local self-declared acceptance from actual review enforcement. The recovered November 14 proposal similarly identified a shared implementation PR and explicit human acceptance bound to exact reviewed content/base. PDaC currently retains reviewed-merge acceptance. Simulate both approaches before asking for a normative change. Expected value is less friction in discovery/presales; risks are accepting different bytes, stale bases, duplicate retries or an agent's own approval. Dependencies: existing source/decision authority and an owner-approved future scope. Next evidence: reviewed content changes after authorization, concurrent decisions and interrupted persistence. AEL `--yes` is not evidence that a different PDaC acceptance mechanism is safe or authorized.
 
+The [executed simulation](reports/07-acceptance-simulation.md) records four real CLI validations and twelve in-memory cases, including exact-content/base binding, stale validation, retries and a deliberately accepted forged principal assertion. Review exposed and corrected mutable request/receipt state. This demonstrates narrow protocol mechanics, not real authentication, durable transactions, ergonomics or a normative reason to replace reviewed merge. A UI retaining conforming reviewed merge may already fit the present workflow.
+
 ### O8 — Explore a companion architecture contract rather than ontology conversion
 
 **Integrate/investigate further; external capability. Priority: conditional.** AEL binds code architecture; PDaC binds product meaning, while ArcShape owns the target repository's architecture documentation. A source-linked bundle could show those authorities together. Expected value is navigation and statically observable boundary checks; risks are competing architecture authorities, unsupported import resolution, repeated maintenance and false assurances. Executed AEL probes and upstream issues show alias-resolution and weakening-classification limits in the inspected release. Dependencies: suitable architecture owner, complete mapping provenance and qualified language/resolution support. Next evidence: one real TypeScript workspace with negative alias and boundary cases, explicit unmapped concepts and maintenance effort. No automatic actor→component, lifecycle→store, active→implemented or Product Change→waiver conversion.
+
+The [executed companion experiment](reports/06-companion.md) records seven association cases: wrong capability and delivery-versus-payment timing both pass every implemented integrity check. Plain cited Markdown detects the same product freshness. The added manifest provides exact-key/pin inventory, but no demonstrated task benefit justifies a production binding format. Prefer cited documents until a real task shows otherwise.
 
 ### O9 — Improve progressive recovery and expose model/tooling version distinctions
 

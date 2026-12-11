@@ -1,0 +1,17 @@
+{
+  "name": "ael-native-alias-lookup",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-8t84hgdw/ael",
+    "inspect",
+    "requirement.refund_window",
+    "--json"
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-8t84hgdw",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\"roots\":[{\"kind\":\"requirement\",\"id\":\"refund_window_v2\"}],\"entities\":[{\"key\":{\"kind\":\"requirement\",\"id\":\"refund_window_v2\"},\"aliases\":[\"refund_window\"],\"title\":\"Refund window\",\"statement\":\"Allows customers to request refunds within thirty days of delivery.\",\"body\":{\"Requirement\":{}},\"loc\":{\"file\":\".ael/system.k\",\"line\":3}},{\"key\":{\"kind\":\"component\",\"id\":\"refund_service\"},\"title\":\"Refund service\",\"statement\":\"Handles customer refund requests under the thirty-day refund policy.\",\"body\":{\"Component\":{\"external\":false,\"visibility\":\"public\",\"satisfies\":[{\"kind\":\"requirement\",\"id\":\"refund_window_v2\"}]}},\"loc\":{\"file\":\".ael/system.k\",\"line\":8}}],\"resolved_anchors\":[],\"unresolved_anchors\":[],\"budget\":{\"kind\":\"max\",\"tokens\":2500},\"estimated_tokens\":76,\"truncated\":false,\"hard_clamped\":false}\n",
+  "stderr": ""
+}

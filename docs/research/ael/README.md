@@ -2,6 +2,8 @@
 
 Non-normative research started 2026-12-11. [Initiative #159](https://github.com/product-definition-as-code/spec/issues/159) is the mobile-friendly control point; native epics, child issues and dependencies link specification and ProductShape work. Research and disposable experiments are authorized. Released normative contracts and production features remain unchanged.
 
+Initial evidence delivered in [merged PR #168](https://github.com/product-definition-as-code/spec/pull/168), with all repository CI checks passing. Initial A1/A2/B1/B2/C1/C2/D1/D2 slices are complete; the broader research questions remain tracked in the epics.
+
 ## Read first
 
 1. [Current baseline and historical recovery](reports/00-baseline-and-recovery.md): exact repositories, versions, branches, sessions, published work and unfinished proposals.
@@ -10,6 +12,8 @@ Non-normative research started 2026-12-11. [Initiative #159](https://github.com/
 4. [Tooling and architecture](reports/03-tooling.md): existing mechanisms and a source-bound semantic projection using the released core.
 5. [Explorer investigation](reports/04-explorer.md): Constellation recovery, AEL Workbench, current Explorer and working real-model prototypes.
 6. [Independent implementation review](reports/05-independent-review.md), [methodology review](reports/review-ael-methodology.md) and [opportunity portfolio](opportunities.md): challenged claims, evidence strength, tradeoffs and next decisions.
+
+Follow-up experiments: [explicit companion mapping](reports/06-companion.md), [content/base-bound acceptance simulation](reports/07-acceptance-simulation.md) and their [independent review](reports/08-followup-review.md). Both preserve deliberately passing adverse cases: the wrong meaning can have current citations, and a forged local identity can satisfy local assertions.
 
 Source pins and access limitations are in [sources.json](sources.json). Issue identities and native links are in [tracking.json](tracking.json); GitHub remains the current work-status authority. No new management framework is introduced.
 
@@ -47,4 +51,6 @@ The prototype uses original code and ProductShape's inspected design basis. AEL'
 
 Current recommendation: consider separately scoped ProductShape/Explorer improvements first. No evidence currently requires a new normative version. The portfolio also retains longer-term authority, adoption and conceptual questions; rejecting an immediate implementation does not dispose of those questions.
 
-Additional research now executing: [content/base-bound acceptance simulation #167](https://github.com/product-definition-as-code/spec/issues/167) and [explicit PDaC–AEL companion mapping #335](https://github.com/juangcarmona/productshape/issues/335). These experiments do not authorize a new acceptance path or production integration.
+Additional research slices: [content/base-bound acceptance simulation #167](https://github.com/product-definition-as-code/spec/issues/167) and [explicit PDaC–AEL companion mapping #335](https://github.com/juangcarmona/productshape/issues/335). These experiments do not authorize a new acceptance path or production integration.
+
+Concrete proposals for owner selection: [semantic read interface #336](https://github.com/juangcarmona/productshape/issues/336), [authored lifecycle presentation #337](https://github.com/juangcarmona/productshape/issues/337), [truthful Business Lens copy #338](https://github.com/juangcarmona/productshape/issues/338). Each includes fresh-session inputs, bounded scope, tradeoffs and acceptance checks. No production implementation is approved.

@@ -1,0 +1,17 @@
+{
+  "name": "git-commit",
+  "command": [
+    "git",
+    "-C",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-8t84hgdw/shop",
+    "commit",
+    "-q",
+    "-m",
+    "Unchanged ProductShape shop model research copy"
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-8t84hgdw",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": ""
+}

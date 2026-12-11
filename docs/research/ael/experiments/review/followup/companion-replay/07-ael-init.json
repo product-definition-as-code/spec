@@ -1,0 +1,15 @@
+{
+  "name": "ael-init",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv/ael",
+    "init"
+  ],
+  "root": "/home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv",
+  "exit": 0,
+  "expected": 0,
+  "stdout": "Initialized AEL workspace `ael` in /home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv/ael/.ael\n  created /home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv/ael/.ael/kcl.mod\n  created /home/juan/.cache/lighthouse/tmp/ael-companion-xtnbrkwv/ael/.ael/.gitignore\n",
+  "stderr": ""
+}
