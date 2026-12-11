@@ -1,0 +1,1370 @@
+[
+  {
+    "view": "reader",
+    "theme": "light",
+    "contrast": [
+      {
+        "selector": "header.site h1",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".detail h3.artifact",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(31, 36, 48)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 15.52
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(31, 36, 48)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 15.52
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(31, 36, 48)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 15.52
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(31, 36, 48)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 15.52
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(31, 36, 48)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 15.52
+      },
+      {
+        "selector": ".detail .body",
+        "fg": "rgb(31, 36, 48)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 15.52
+      }
+    ],
+    "headerBounds": [
+      {
+        "label": "Overview",
+        "rect": {
+          "x": 339.921875,
+          "y": 0,
+          "width": 88.75,
+          "height": 45.390625,
+          "top": 0,
+          "right": 428.671875,
+          "bottom": 45.390625,
+          "left": 339.921875
+        }
+      },
+      {
+        "label": "Focus",
+        "rect": {
+          "x": 428.671875,
+          "y": 0,
+          "width": 63.28125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 491.953125,
+          "bottom": 45.390625,
+          "left": 428.671875
+        }
+      },
+      {
+        "label": "Columns",
+        "rect": {
+          "x": 491.953125,
+          "y": 0,
+          "width": 83.828125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 575.78125,
+          "bottom": 45.390625,
+          "left": 491.953125
+        }
+      },
+      {
+        "label": "Artifacts",
+        "rect": {
+          "x": 575.78125,
+          "y": 0,
+          "width": 81.65625,
+          "height": 45.390625,
+          "top": 0,
+          "right": 657.4375,
+          "bottom": 45.390625,
+          "left": 575.78125
+        }
+      },
+      {
+        "label": "Search the product/",
+        "rect": {
+          "x": 891.296875,
+          "y": 7.09375,
+          "width": 240,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1131.296875,
+          "bottom": 38.28125,
+          "left": 891.296875
+        }
+      },
+      {
+        "label": "Business lens",
+        "rect": {
+          "x": 1145.6875,
+          "y": 7.09375,
+          "width": 130.015625,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1275.703125,
+          "bottom": 38.28125,
+          "left": 1145.6875
+        }
+      },
+      {
+        "label": "Light appearance",
+        "rect": {
+          "x": 1291.09375,
+          "y": 10.21875,
+          "width": 30.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1321.46875,
+          "bottom": 35.15625,
+          "left": 1291.09375
+        }
+      },
+      {
+        "label": "Dark appearance",
+        "rect": {
+          "x": 1321.46875,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1352.84375,
+          "bottom": 35.15625,
+          "left": 1321.46875
+        }
+      },
+      {
+        "label": "Follow the system appearance",
+        "rect": {
+          "x": 1352.84375,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1384.21875,
+          "bottom": 35.15625,
+          "left": 1352.84375
+        }
+      },
+      {
+        "label": "Keyboard shortcuts",
+        "rect": {
+          "x": 1399.609375,
+          "y": 9.6875,
+          "width": 26,
+          "height": 26,
+          "top": 9.6875,
+          "right": 1425.609375,
+          "bottom": 35.6875,
+          "left": 1399.609375
+        }
+      }
+    ]
+  },
+  {
+    "view": "overview",
+    "theme": "light",
+    "contrast": [
+      {
+        "selector": ".mchip",
+        "fg": "rgb(35, 89, 181)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(35, 89, 181)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(35, 89, 181)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(105, 65, 198)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.62
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(105, 65, 198)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.62
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(105, 65, 198)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.62
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(24, 121, 78)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.41
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(11, 114, 133)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.59
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(11, 114, 133)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.59
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(181, 71, 8)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.43
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(181, 71, 8)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.43
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(181, 71, 8)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.43
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(138, 97, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.54
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(138, 97, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.54
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(138, 97, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.54
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(138, 97, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.54
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(138, 97, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.54
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(176, 40, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.12
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(176, 40, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.12
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(176, 40, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.12
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(176, 40, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.12
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(176, 40, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.12
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(176, 40, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.12
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(86, 96, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.27
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(86, 96, 122)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.27
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(180, 35, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.57
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(180, 35, 24)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.57
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(70, 108, 16)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.15
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(70, 108, 16)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.15
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(70, 108, 16)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.15
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(18, 22, 29)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 18.13
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".maphint",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".maphint",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      },
+      {
+        "selector": ".maphint",
+        "fg": "rgb(79, 85, 96)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.5
+      }
+    ],
+    "headerBounds": [
+      {
+        "label": "Overview",
+        "rect": {
+          "x": 339.921875,
+          "y": 0,
+          "width": 88.75,
+          "height": 45.390625,
+          "top": 0,
+          "right": 428.671875,
+          "bottom": 45.390625,
+          "left": 339.921875
+        }
+      },
+      {
+        "label": "Focus",
+        "rect": {
+          "x": 428.671875,
+          "y": 0,
+          "width": 63.28125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 491.953125,
+          "bottom": 45.390625,
+          "left": 428.671875
+        }
+      },
+      {
+        "label": "Columns",
+        "rect": {
+          "x": 491.953125,
+          "y": 0,
+          "width": 83.828125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 575.78125,
+          "bottom": 45.390625,
+          "left": 491.953125
+        }
+      },
+      {
+        "label": "Artifacts",
+        "rect": {
+          "x": 575.78125,
+          "y": 0,
+          "width": 81.65625,
+          "height": 45.390625,
+          "top": 0,
+          "right": 657.4375,
+          "bottom": 45.390625,
+          "left": 575.78125
+        }
+      },
+      {
+        "label": "Search the product/",
+        "rect": {
+          "x": 891.296875,
+          "y": 7.09375,
+          "width": 240,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1131.296875,
+          "bottom": 38.28125,
+          "left": 891.296875
+        }
+      },
+      {
+        "label": "Business lens",
+        "rect": {
+          "x": 1145.6875,
+          "y": 7.09375,
+          "width": 130.015625,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1275.703125,
+          "bottom": 38.28125,
+          "left": 1145.6875
+        }
+      },
+      {
+        "label": "Light appearance",
+        "rect": {
+          "x": 1291.09375,
+          "y": 10.21875,
+          "width": 30.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1321.46875,
+          "bottom": 35.15625,
+          "left": 1291.09375
+        }
+      },
+      {
+        "label": "Dark appearance",
+        "rect": {
+          "x": 1321.46875,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1352.84375,
+          "bottom": 35.15625,
+          "left": 1321.46875
+        }
+      },
+      {
+        "label": "Follow the system appearance",
+        "rect": {
+          "x": 1352.84375,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1384.21875,
+          "bottom": 35.15625,
+          "left": 1352.84375
+        }
+      },
+      {
+        "label": "Keyboard shortcuts",
+        "rect": {
+          "x": 1399.609375,
+          "y": 9.6875,
+          "width": 26,
+          "height": 26,
+          "top": 9.6875,
+          "right": 1425.609375,
+          "bottom": 35.6875,
+          "left": 1399.609375
+        }
+      }
+    ]
+  },
+  {
+    "view": "reader",
+    "theme": "dark",
+    "contrast": [
+      {
+        "selector": "header.site h1",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".detail h3.artifact",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".detail dl.meta dt",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(212, 217, 225)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 13.24
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(212, 217, 225)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 13.24
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(212, 217, 225)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 13.24
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(212, 217, 225)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 13.24
+      },
+      {
+        "selector": ".detail a.ref",
+        "fg": "rgb(212, 217, 225)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 13.24
+      },
+      {
+        "selector": ".detail .body",
+        "fg": "rgb(212, 217, 225)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 13.24
+      }
+    ],
+    "headerBounds": [
+      {
+        "label": "Overview",
+        "rect": {
+          "x": 339.921875,
+          "y": 0,
+          "width": 88.75,
+          "height": 45.390625,
+          "top": 0,
+          "right": 428.671875,
+          "bottom": 45.390625,
+          "left": 339.921875
+        }
+      },
+      {
+        "label": "Focus",
+        "rect": {
+          "x": 428.671875,
+          "y": 0,
+          "width": 63.28125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 491.953125,
+          "bottom": 45.390625,
+          "left": 428.671875
+        }
+      },
+      {
+        "label": "Columns",
+        "rect": {
+          "x": 491.953125,
+          "y": 0,
+          "width": 83.828125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 575.78125,
+          "bottom": 45.390625,
+          "left": 491.953125
+        }
+      },
+      {
+        "label": "Artifacts",
+        "rect": {
+          "x": 575.78125,
+          "y": 0,
+          "width": 81.65625,
+          "height": 45.390625,
+          "top": 0,
+          "right": 657.4375,
+          "bottom": 45.390625,
+          "left": 575.78125
+        }
+      },
+      {
+        "label": "Search the product/",
+        "rect": {
+          "x": 891.296875,
+          "y": 7.09375,
+          "width": 240,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1131.296875,
+          "bottom": 38.28125,
+          "left": 891.296875
+        }
+      },
+      {
+        "label": "Business lens",
+        "rect": {
+          "x": 1145.6875,
+          "y": 7.09375,
+          "width": 130.015625,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1275.703125,
+          "bottom": 38.28125,
+          "left": 1145.6875
+        }
+      },
+      {
+        "label": "Light appearance",
+        "rect": {
+          "x": 1291.09375,
+          "y": 10.21875,
+          "width": 30.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1321.46875,
+          "bottom": 35.15625,
+          "left": 1291.09375
+        }
+      },
+      {
+        "label": "Dark appearance",
+        "rect": {
+          "x": 1321.46875,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1352.84375,
+          "bottom": 35.15625,
+          "left": 1321.46875
+        }
+      },
+      {
+        "label": "Follow the system appearance",
+        "rect": {
+          "x": 1352.84375,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1384.21875,
+          "bottom": 35.15625,
+          "left": 1352.84375
+        }
+      },
+      {
+        "label": "Keyboard shortcuts",
+        "rect": {
+          "x": 1399.609375,
+          "y": 9.6875,
+          "width": 26,
+          "height": 26,
+          "top": 9.6875,
+          "right": 1425.609375,
+          "bottom": 35.6875,
+          "left": 1399.609375
+        }
+      }
+    ]
+  },
+  {
+    "view": "overview",
+    "theme": "dark",
+    "contrast": [
+      {
+        "selector": ".mchip",
+        "fg": "rgb(128, 169, 255)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.08
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(128, 169, 255)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.08
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(128, 169, 255)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.08
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(171, 143, 250)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.19
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(171, 143, 250)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.19
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(171, 143, 250)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.19
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(79, 203, 140)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.17
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(67, 196, 218)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.07
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(67, 196, 218)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.07
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(247, 156, 80)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.79
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(247, 156, 80)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.79
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(247, 156, 80)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.79
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(227, 181, 68)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.8
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(227, 181, 68)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.8
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(227, 181, 68)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.8
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(227, 181, 68)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.8
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(227, 181, 68)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 9.8
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(242, 126, 194)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(242, 126, 194)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(242, 126, 194)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(242, 126, 194)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(242, 126, 194)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(242, 126, 194)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.63
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(169, 178, 197)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.82
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(169, 178, 197)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 8.82
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(247, 119, 108)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 6.98
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(247, 119, 108)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 6.98
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(165, 208, 90)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 10.52
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(165, 208, 90)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 10.52
+      },
+      {
+        "selector": ".mchip",
+        "fg": "rgb(165, 208, 90)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 10.52
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".tile-h",
+        "fg": "rgb(238, 241, 245)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 16.57
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".ctx",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".maphint",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".maphint",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      },
+      {
+        "selector": ".maphint",
+        "fg": "rgb(154, 163, 178)",
+        "bg": "rgb(15, 18, 22)",
+        "ratio": 7.38
+      }
+    ],
+    "headerBounds": [
+      {
+        "label": "Overview",
+        "rect": {
+          "x": 339.921875,
+          "y": 0,
+          "width": 88.75,
+          "height": 45.390625,
+          "top": 0,
+          "right": 428.671875,
+          "bottom": 45.390625,
+          "left": 339.921875
+        }
+      },
+      {
+        "label": "Focus",
+        "rect": {
+          "x": 428.671875,
+          "y": 0,
+          "width": 63.28125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 491.953125,
+          "bottom": 45.390625,
+          "left": 428.671875
+        }
+      },
+      {
+        "label": "Columns",
+        "rect": {
+          "x": 491.953125,
+          "y": 0,
+          "width": 83.828125,
+          "height": 45.390625,
+          "top": 0,
+          "right": 575.78125,
+          "bottom": 45.390625,
+          "left": 491.953125
+        }
+      },
+      {
+        "label": "Artifacts",
+        "rect": {
+          "x": 575.78125,
+          "y": 0,
+          "width": 81.65625,
+          "height": 45.390625,
+          "top": 0,
+          "right": 657.4375,
+          "bottom": 45.390625,
+          "left": 575.78125
+        }
+      },
+      {
+        "label": "Search the product/",
+        "rect": {
+          "x": 891.296875,
+          "y": 7.09375,
+          "width": 240,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1131.296875,
+          "bottom": 38.28125,
+          "left": 891.296875
+        }
+      },
+      {
+        "label": "Business lens",
+        "rect": {
+          "x": 1145.6875,
+          "y": 7.09375,
+          "width": 130.015625,
+          "height": 31.1875,
+          "top": 7.09375,
+          "right": 1275.703125,
+          "bottom": 38.28125,
+          "left": 1145.6875
+        }
+      },
+      {
+        "label": "Light appearance",
+        "rect": {
+          "x": 1291.09375,
+          "y": 10.21875,
+          "width": 30.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1321.46875,
+          "bottom": 35.15625,
+          "left": 1291.09375
+        }
+      },
+      {
+        "label": "Dark appearance",
+        "rect": {
+          "x": 1321.46875,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1352.84375,
+          "bottom": 35.15625,
+          "left": 1321.46875
+        }
+      },
+      {
+        "label": "Follow the system appearance",
+        "rect": {
+          "x": 1352.84375,
+          "y": 10.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "top": 10.21875,
+          "right": 1384.21875,
+          "bottom": 35.15625,
+          "left": 1352.84375
+        }
+      },
+      {
+        "label": "Keyboard shortcuts",
+        "rect": {
+          "x": 1399.609375,
+          "y": 9.6875,
+          "width": 26,
+          "height": 26,
+          "top": 9.6875,
+          "right": 1425.609375,
+          "bottom": 35.6875,
+          "left": 1399.609375
+        }
+      }
+    ]
+  }
+]

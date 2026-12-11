@@ -83,5 +83,41 @@
     "dist.integrity": "sha512-rr5T+q8WenxpHoTIcI3irz9GsMHhXn400l7yRLbQjQIYx1PfWqqOAYJNwZCUJcEkid24tCtUUXxY1JPZOmiwmg==",
     "dist.shasum": "1f9e5c6e174ac5efb98a8a2eba6730cae9cdd373",
     "license": "Apache-2.0"
+  },
+  "directionFollowup": {
+    "retrievedAt": "2026-12-11T13:46:49.711232+00:00",
+    "skills": {
+      "repository": "https://github.com/juangcarmona/skills",
+      "revision": "a759761f1ce17328a7b46e1836cfe2cec3510365",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "skills/write-like-human/SKILL.md",
+          "metadataVersion": "0.1.2",
+          "gitBlobSha": "42648bb3d7d2afe7d9c65886142c983b5a055df7"
+        },
+        {
+          "path": "skills/write-for-llms/SKILL.md",
+          "metadataVersion": "0.1.2",
+          "gitBlobSha": "d07389f0bfc1b887652ac776b2836110c4de59da"
+        }
+      ]
+    },
+    "aelSurfaceProposal": {
+      "url": "https://github.com/0xff-ai/ael/issues/2",
+      "state": "open",
+      "author": "raulk",
+      "created": "2026-12-09",
+      "commentsAtInspection": 0,
+      "statusMeaning": "Proposal, not implementation or confirmed collaboration"
+    },
+    "priorEditorialPass": "https://github.com/product-definition-as-code/spec/issues/67",
+    "priorArt": [
+      "https://www.omg.org/spec/MOF/2.5.1/PDF",
+      "https://www.w3.org/TR/shacl/"
+    ],
+    "accessLimits": [
+      "skills.sh and ael.sh not retrievable with web extraction; pinned GitHub sources available"
+    ]
   }
 }

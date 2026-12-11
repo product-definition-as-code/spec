@@ -2,6 +2,12 @@
 
 Initial research wave, 2026-12-11. Read the [evidence index](README.md) and [independent review](reports/05-independent-review.md) before treating a recommendation as accepted scope. Confidence below concerns a mechanism demonstrated in the experiment; human comprehension, adoption and maintenance benefit remain hypotheses unless explicitly measured. No normative contract or production feature is changed.
 
+## Updated owner priority
+
+**O13 — Adapt; ProductShape visual presentation. High priority for exploration.** The current Explorer already works well. Compare calmer framing, spacing and hierarchy on identical data/routes before adding features. [Working CSS-only prototype](experiments/explorer-clean/index.html) and [report11](reports/11-visual-cleanup.md) preserve data/JavaScript and measured graph geometry. [ProductShape339](https://github.com/juangcarmona/productshape/issues/339) owns this direction; it is independent of O1/O2. Less framing may weaken link affordance; more whitespace reduces facts visible at once. Owner preference and task benefit remain unmeasured.
+
+Use the inspected write-like-human/write-for-llms skills for targeted editorial clarity and O3 evidence wording, preserving meaning and local terminology. [Report10](reports/10-direction.md) includes a small non-approved copy example and an unsent AEL conversation draft. [Research170](https://github.com/product-definition-as-code/spec/issues/170) keeps relational/metamodel questions open; a useful formal representation could simplify existing concepts or tooling as well as express a missing concept. Prior PDD closure does not settle those new questions.
+
 ## First candidates for a separately approved implementation
 
 ### O1 — Preserve structured semantics in a read-only tooling projection

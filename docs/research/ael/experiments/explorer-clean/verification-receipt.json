@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-11T13:42:49.020Z",
+  "captures": [
+    {
+      "candidate": "baseline",
+      "view": "reader",
+      "width": 1440,
+      "theme": "light",
+      "path": "baseline-reader-1440-light.png",
+      "documentWidth": 1440,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "baseline",
+      "view": "overview",
+      "width": 1440,
+      "theme": "light",
+      "path": "baseline-overview-1440-light.png",
+      "documentWidth": 1440,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "baseline",
+      "view": "reader",
+      "width": 1440,
+      "theme": "dark",
+      "path": "baseline-reader-1440-dark.png",
+      "documentWidth": 1440,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "baseline",
+      "view": "overview",
+      "width": 1440,
+      "theme": "dark",
+      "path": "baseline-overview-1440-dark.png",
+      "documentWidth": 1440,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "baseline",
+      "view": "reader",
+      "width": 390,
+      "theme": "light",
+      "path": "baseline-reader-390-light.png",
+      "documentWidth": 390,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "baseline",
+      "view": "overview",
+      "width": 390,
+      "theme": "light",
+      "path": "baseline-overview-390-light.png",
+      "documentWidth": 390,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "baseline",
+      "view": "reader",
+      "width": 390,
+      "theme": "dark",
+      "path": "baseline-reader-390-dark.png",
+      "documentWidth": 390,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "baseline",
+      "view": "overview",
+      "width": 390,
+      "theme": "dark",
+      "path": "baseline-overview-390-dark.png",
+      "documentWidth": 390,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "variant",
+      "view": "reader",
+      "width": 1440,
+      "theme": "light",
+      "path": "variant-reader-1440-light.png",
+      "documentWidth": 1440,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "variant",
+      "view": "overview",
+      "width": 1440,
+      "theme": "light",
+      "path": "variant-overview-1440-light.png",
+      "documentWidth": 1440,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "variant",
+      "view": "reader",
+      "width": 1440,
+      "theme": "dark",
+      "path": "variant-reader-1440-dark.png",
+      "documentWidth": 1440,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "variant",
+      "view": "overview",
+      "width": 1440,
+      "theme": "dark",
+      "path": "variant-overview-1440-dark.png",
+      "documentWidth": 1440,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "variant",
+      "view": "reader",
+      "width": 390,
+      "theme": "light",
+      "path": "variant-reader-390-light.png",
+      "documentWidth": 390,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "variant",
+      "view": "overview",
+      "width": 390,
+      "theme": "light",
+      "path": "variant-overview-390-light.png",
+      "documentWidth": 390,
+      "kindIcons": 110
+    },
+    {
+      "candidate": "variant",
+      "view": "reader",
+      "width": 390,
+      "theme": "dark",
+      "path": "variant-reader-390-dark.png",
+      "documentWidth": 390,
+      "kindIcons": 92
+    },
+    {
+      "candidate": "variant",
+      "view": "overview",
+      "width": 390,
+      "theme": "dark",
+      "path": "variant-overview-390-dark.png",
+      "documentWidth": 390,
+      "kindIcons": 110
+    }
+  ],
+  "interactions": [
+    {
+      "task": "Business Lens",
+      "pressed": "true"
+    },
+    {
+      "task": "offline exact ID search",
+      "text": "Search the product\nSearch\nEsc\nKIND\nACT\nActors\nJRN\nJourneys\nUC\nUse Cases\nBR\nBusiness Rules\nTERM\nDomain Terms\nBC\nBounded Contexts\nFR\nFunctional Requirements\nQR\nQuality Requirements\nCON\nConstraints\nSB\nStructured Behaviours\nCONTEXT\nOrdering\nPayments\n\n1 match\n\nUC\nCheck out\nUC-CHECKOUT\n↑ ↓ move\nEnter open\nEsc close"
+    },
+    {
+      "task": "map navigation",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer-clean/variant.html#/columns/UC-CHECKOUT?a=light"
+    },
+    {
+      "task": "keyboard focus",
+      "focus": {
+        "tag": "DIV",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "task": "phone menu preserves navigation and appearance controls",
+      "expanded": "true"
+    },
+    {
+      "task": "phone appearance control",
+      "appearance": "dark"
+    }
+  ],
+  "geometryChecks": [
+    {
+      "key": "1440-light-reader",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 0
+    },
+    {
+      "key": "1440-light-overview",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 53
+    },
+    {
+      "key": "1440-light-focus",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 67
+    },
+    {
+      "key": "1440-light-columns",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 120
+    },
+    {
+      "key": "1440-dark-reader",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 0
+    },
+    {
+      "key": "1440-dark-overview",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 53
+    },
+    {
+      "key": "1440-dark-focus",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 67
+    },
+    {
+      "key": "1440-dark-columns",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 120
+    },
+    {
+      "key": "390-light-reader",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 0
+    },
+    {
+      "key": "390-light-overview",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 53
+    },
+    {
+      "key": "390-light-focus",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 67
+    },
+    {
+      "key": "390-light-columns",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 120
+    },
+    {
+      "key": "390-dark-reader",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 0
+    },
+    {
+      "key": "390-dark-overview",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 53
+    },
+    {
+      "key": "390-dark-focus",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 67
+    },
+    {
+      "key": "390-dark-columns",
+      "computedGraphGeometryUnchanged": true,
+      "controlsAndStateUnchanged": true,
+      "count": 120
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

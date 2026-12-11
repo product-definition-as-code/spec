@@ -1,0 +1,1101 @@
+{
+  "reviewer": "coordinator; did not author visual CSS",
+  "date": "2026-12-11T13:46:50.320Z",
+  "checks": [
+    {
+      "candidate": "baseline",
+      "width": 390,
+      "documentWidth": 390,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 8.5,
+          "right": 281.25,
+          "width": 272.75,
+          "height": 22.09375,
+          "display": "block"
+        },
+        {
+          "text": "Search the product/",
+          "left": 287.1875,
+          "right": 331.375,
+          "width": 44.1875,
+          "height": 44.1875,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "baseline",
+      "width": 820,
+      "documentWidth": 820,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 9.59375,
+          "right": 193.296875,
+          "width": 183.703125,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 201.296875,
+          "right": 282.046875,
+          "width": 80.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 282.046875,
+          "right": 337.328125,
+          "width": 55.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 337.328125,
+          "right": 413.15625,
+          "width": 75.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 413.15625,
+          "right": 486.8125,
+          "width": 73.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 594.90625,
+          "right": 629.6875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 637.6875,
+          "right": 673.28125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 682.28125,
+          "right": 712.65625,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 712.65625,
+          "right": 744.03125,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 744.03125,
+          "right": 775.40625,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "baseline",
+      "width": 900,
+      "documentWidth": 900,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 9.59375,
+          "right": 193.296875,
+          "width": 183.703125,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 201.296875,
+          "right": 282.046875,
+          "width": 80.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 282.046875,
+          "right": 337.328125,
+          "width": 55.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 337.328125,
+          "right": 413.15625,
+          "width": 75.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 413.15625,
+          "right": 486.8125,
+          "width": 73.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 674.90625,
+          "right": 709.6875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 717.6875,
+          "right": 753.28125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 762.28125,
+          "right": 792.65625,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 792.65625,
+          "right": 824.03125,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 824.03125,
+          "right": 855.40625,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "baseline",
+      "width": 901,
+      "documentWidth": 901,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 9.59375,
+          "right": 193.296875,
+          "width": 183.703125,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 201.296875,
+          "right": 282.046875,
+          "width": 80.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 282.046875,
+          "right": 337.328125,
+          "width": 55.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 337.328125,
+          "right": 413.15625,
+          "width": 75.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 413.15625,
+          "right": 486.8125,
+          "width": 73.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 675.90625,
+          "right": 710.6875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 718.6875,
+          "right": 754.28125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 763.28125,
+          "right": 793.65625,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 793.65625,
+          "right": 825.03125,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 825.03125,
+          "right": 856.40625,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "baseline",
+      "width": 1024,
+      "documentWidth": 1024,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 14.390625,
+          "right": 198.09375,
+          "width": 183.703125,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 319.75,
+          "right": 408.5,
+          "width": 88.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 408.5,
+          "right": 471.78125,
+          "width": 63.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 471.78125,
+          "right": 555.609375,
+          "width": 83.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 555.609375,
+          "right": 637.265625,
+          "width": 81.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 774.9375,
+          "right": 809.71875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 824.109375,
+          "right": 859.703125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 875.09375,
+          "right": 905.46875,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 905.46875,
+          "right": 936.84375,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 936.84375,
+          "right": 968.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "baseline",
+      "width": 1180,
+      "documentWidth": 1180,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 14.390625,
+          "right": 198.09375,
+          "width": 183.703125,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 319.75,
+          "right": 408.5,
+          "width": 88.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 408.5,
+          "right": 471.78125,
+          "width": 63.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 471.78125,
+          "right": 555.609375,
+          "width": 83.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 555.609375,
+          "right": 637.265625,
+          "width": 81.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 930.9375,
+          "right": 965.71875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 980.109375,
+          "right": 1015.703125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1031.09375,
+          "right": 1061.46875,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1061.46875,
+          "right": 1092.84375,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1092.84375,
+          "right": 1124.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "baseline",
+      "width": 1440,
+      "documentWidth": 1440,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 14.390625,
+          "right": 198.09375,
+          "width": 183.703125,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 319.75,
+          "right": 408.5,
+          "width": 88.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 408.5,
+          "right": 471.78125,
+          "width": 63.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 471.78125,
+          "right": 555.609375,
+          "width": 83.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 555.609375,
+          "right": 637.265625,
+          "width": 81.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 891.296875,
+          "right": 1131.296875,
+          "width": 240,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 1145.6875,
+          "right": 1275.703125,
+          "width": 130.015625,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1291.09375,
+          "right": 1321.46875,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1321.46875,
+          "right": 1352.84375,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1352.84375,
+          "right": 1384.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 390,
+      "documentWidth": 390,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 8.5,
+          "right": 281.25,
+          "width": 272.75,
+          "height": 22.09375,
+          "display": "block"
+        },
+        {
+          "text": "Search the product/",
+          "left": 287.1875,
+          "right": 331.375,
+          "width": 44.1875,
+          "height": 44.1875,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 820,
+      "documentWidth": 820,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 9.59375,
+          "right": 219.859375,
+          "width": 210.265625,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 227.859375,
+          "right": 308.609375,
+          "width": 80.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 308.609375,
+          "right": 363.890625,
+          "width": 55.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 363.890625,
+          "right": 439.71875,
+          "width": 75.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 439.71875,
+          "right": 513.375,
+          "width": 73.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 594.90625,
+          "right": 629.6875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 637.6875,
+          "right": 673.28125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 682.28125,
+          "right": 712.65625,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 712.65625,
+          "right": 744.03125,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 744.03125,
+          "right": 775.40625,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 900,
+      "documentWidth": 900,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 9.59375,
+          "right": 219.859375,
+          "width": 210.265625,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 227.859375,
+          "right": 308.609375,
+          "width": 80.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 308.609375,
+          "right": 363.890625,
+          "width": 55.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 363.890625,
+          "right": 439.71875,
+          "width": 75.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 439.71875,
+          "right": 513.375,
+          "width": 73.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 674.90625,
+          "right": 709.6875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 717.6875,
+          "right": 753.28125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 762.28125,
+          "right": 792.65625,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 792.65625,
+          "right": 824.03125,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 824.03125,
+          "right": 855.40625,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 901,
+      "documentWidth": 901,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 9.59375,
+          "right": 219.859375,
+          "width": 210.265625,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 227.859375,
+          "right": 308.609375,
+          "width": 80.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 308.609375,
+          "right": 363.890625,
+          "width": 55.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 363.890625,
+          "right": 439.71875,
+          "width": 75.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 439.71875,
+          "right": 513.375,
+          "width": 73.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 675.90625,
+          "right": 710.6875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 718.6875,
+          "right": 754.28125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 763.28125,
+          "right": 793.65625,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 793.65625,
+          "right": 825.03125,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 825.03125,
+          "right": 856.40625,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 1024,
+      "documentWidth": 1024,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 14.390625,
+          "right": 224.65625,
+          "width": 210.265625,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 339.921875,
+          "right": 428.671875,
+          "width": 88.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 428.671875,
+          "right": 491.953125,
+          "width": 63.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 491.953125,
+          "right": 575.78125,
+          "width": 83.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 575.78125,
+          "right": 657.4375,
+          "width": 81.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 774.9375,
+          "right": 809.71875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 824.109375,
+          "right": 859.703125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 875.09375,
+          "right": 905.46875,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 905.46875,
+          "right": 936.84375,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 936.84375,
+          "right": 968.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 1180,
+      "documentWidth": 1180,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 14.390625,
+          "right": 224.65625,
+          "width": 210.265625,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 339.921875,
+          "right": 428.671875,
+          "width": 88.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 428.671875,
+          "right": 491.953125,
+          "width": 63.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 491.953125,
+          "right": 575.78125,
+          "width": 83.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 575.78125,
+          "right": 657.4375,
+          "width": 81.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 930.9375,
+          "right": 965.71875,
+          "width": 34.78125,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 980.109375,
+          "right": 1015.703125,
+          "width": 35.59375,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1031.09375,
+          "right": 1061.46875,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1061.46875,
+          "right": 1092.84375,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1092.84375,
+          "right": 1124.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    },
+    {
+      "candidate": "variant",
+      "width": 1440,
+      "documentWidth": 1440,
+      "header": [
+        {
+          "text": "shop’s Product Explorer",
+          "left": 14.390625,
+          "right": 224.65625,
+          "width": 210.265625,
+          "height": 20.390625,
+          "display": "block"
+        },
+        {
+          "text": "Overview",
+          "left": 339.921875,
+          "right": 428.671875,
+          "width": 88.75,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Focus",
+          "left": 428.671875,
+          "right": 491.953125,
+          "width": 63.28125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Columns",
+          "left": 491.953125,
+          "right": 575.78125,
+          "width": 83.828125,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Artifacts",
+          "left": 575.78125,
+          "right": 657.4375,
+          "width": 81.65625,
+          "height": 45.390625,
+          "display": "flex"
+        },
+        {
+          "text": "Search the product/",
+          "left": 891.296875,
+          "right": 1131.296875,
+          "width": 240,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "Business lens",
+          "left": 1145.6875,
+          "right": 1275.703125,
+          "width": 130.015625,
+          "height": 31.1875,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1291.09375,
+          "right": 1321.46875,
+          "width": 30.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1321.46875,
+          "right": 1352.84375,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        },
+        {
+          "text": "",
+          "left": 1352.84375,
+          "right": 1384.21875,
+          "width": 31.375,
+          "height": 24.9375,
+          "display": "flex"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Chromium only; no human preference, full accessibility or screen reader qualification"
+  ],
+  "onlyAppendedCssIndependentlyConfirmed": true
+}
