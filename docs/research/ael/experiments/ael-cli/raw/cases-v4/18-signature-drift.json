@@ -1,0 +1,20 @@
+{
+  "label": "signature-drift",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-n8yffo5o",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 5,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"drift/signature-changed\",\n      \"message\": \"signature of anchored symbol `src/core.ts#answer` for operation.core::answer changed since `.ael/ael.lock` in `src/core.ts`\",\n      \"entity\": {\n        \"kind\": \"operation\",\n        \"id\": \"core::answer\"\n      },\n      \"loc\": {\n        \"file\": \"src/core.ts\",\n        \"line\": 1\n      },\n      \"fix_in_code\": \"Restore the expected anchored symbol signature in code or update the contract in `.ael/` if the change is intentional.\",\n      \"escalate_hint\": \"Escalate to an architect if a breaking signature change is intentional and `.ael/` contracts should be updated.\",\n      \"doc\": \"ael doc drift/signature-changed\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    "src/core.ts": "export function answer(extra: number): number {\n    return 2;\n}\n"
+  }
+}

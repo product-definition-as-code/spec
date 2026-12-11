@@ -1,0 +1,21 @@
+{
+  "sourceDrift": {
+    "exit": 1,
+    "stderr": "file:///tmp/ael-independent-review/fixed-prototype/build-prototype.mjs:13\n for(const n of graph.nodes){const canonicalPath=path.resolve(root,n.path);if(!canonicalPath.startsWith(root+path.sep))throw new Error('Artifact path escapes model root: '+n.path);const bytes=await fs.readFile(canonicalPath);const normalized=Buffer.from(bytes.toString('latin1').replace(/\\r\\n?/g,'\\n'),'latin1');const digest='sha256:'+createHash('sha256').update(normalized).digest('hex');if(digest!==n.digest)throw new Error('Stale source/graph digest for '+name+'/'+n.id);const raw=bytes.toString('utf8');const [,fm,...rest]=raw.split(/^---\\s*$/m);const frontmatter=YAML.parse(fm);for(const field of ['id','type','title','status'])if(frontmatter[field]!==n[field])throw new Error('Source/graph metadata mismatch: '+n.id+'/'+field);artifacts[n.id]={...n,frontmatter,body:rest.join('---').trim(),raw};}\n                                                                                                                                                                                                                                                                                                                                                                                                                                ^\n\nError: Stale source/graph digest for lifecycle/LC-A\n    at file:///tmp/ael-independent-review/fixed-prototype/build-prototype.mjs:13:417\n\nNode.js v22.22.1\n"
+  },
+  "newArtifactWithStaleGraph": {
+    "validationExit": 0,
+    "builderExit": 0,
+    "validationOutput": "0 error(s), 0 warning(s) across 8 artifact(s)\n",
+    "stderr": ""
+  },
+  "encodedPath": {
+    "validationExit": 0,
+    "builderExit": 0,
+    "source": {
+      "href": "models/shop/docs/product/model/use-cases/quote%22%20data-review-injected%3D%22yes/uc-checkout.md",
+      "injected": null,
+      "outerHTML": "<a href=\"models/shop/docs/product/model/use-cases/quote%22%20data-review-injected%3D%22yes/uc-checkout.md\">Canonical Markdown</a>"
+    }
+  }
+}

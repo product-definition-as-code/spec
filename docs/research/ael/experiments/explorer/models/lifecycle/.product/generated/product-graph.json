@@ -1,0 +1,115 @@
+{
+  "schema": "product-definition-as-code/graph/v1alpha1",
+  "nodes": [
+    {
+      "id": "ACT-A",
+      "type": "actor",
+      "title": "ACT-A",
+      "status": "draft",
+      "path": "docs/product/model/act-a.md",
+      "digest": "sha256:4df50152b97287e7b95452c3ed39e07283cdba44318b39e35786ecef6acb5d3f"
+    },
+    {
+      "id": "BC-A",
+      "type": "bounded-context",
+      "title": "BC-A",
+      "status": "draft",
+      "path": "docs/product/model/bc-a.md",
+      "digest": "sha256:0923aef3e13b4f7c8055d0ab90652c542851d24a02f02da2e333ab8bf3eea4b0"
+    },
+    {
+      "id": "BR-A",
+      "type": "business-rule",
+      "title": "BR-A",
+      "status": "draft",
+      "path": "docs/product/model/br-a.md",
+      "digest": "sha256:3e3e325eabf8c207ee512f9acb6c17b6bf6fd2ca8374b2df4ec5cbeecbfd0d40"
+    },
+    {
+      "id": "LC-A",
+      "type": "domain-lifecycle",
+      "title": "LC-A",
+      "status": "draft",
+      "path": "docs/product/model/lc-a.md",
+      "digest": "sha256:79d9e79712b5a0cc0475b507a381c396d23dac9a0e21da1813e53745d624209e"
+    },
+    {
+      "id": "SB-A",
+      "type": "structured-behaviour",
+      "title": "SB-A",
+      "status": "draft",
+      "path": "docs/product/model/sb-a.md",
+      "digest": "sha256:ea5601bcd80438fa6e0c74ee53ed550f0f8147b0fd01c1c356462ea720a8f185"
+    },
+    {
+      "id": "TERM-A",
+      "type": "domain-term",
+      "title": "TERM-A",
+      "status": "draft",
+      "path": "docs/product/model/term-a.md",
+      "digest": "sha256:3f49dac663b7582b56580e250035db5affe7d1ad035896215c6c5c02917d7c8a"
+    },
+    {
+      "id": "UC-A",
+      "type": "use-case",
+      "title": "UC-A",
+      "status": "draft",
+      "path": "docs/product/model/uc-a.md",
+      "digest": "sha256:3e1b4d20a67b84655c21f4393d474b1c3443dbc7bc0ae0675da8895aa6851e8f"
+    }
+  ],
+  "edges": [
+    {
+      "from": "LC-A",
+      "kind": "subject",
+      "to": "TERM-A"
+    },
+    {
+      "from": "LC-A",
+      "kind": "transitions[].governed-by",
+      "to": "BR-A"
+    },
+    {
+      "from": "LC-A",
+      "kind": "transitions[].initiated-by",
+      "to": "ACT-A"
+    },
+    {
+      "from": "LC-A",
+      "kind": "transitions[].realized-by",
+      "to": "UC-A"
+    },
+    {
+      "from": "SB-A",
+      "kind": "covers-transition.lifecycle",
+      "to": "LC-A"
+    },
+    {
+      "from": "SB-A",
+      "kind": "illustrates",
+      "to": "UC-A"
+    },
+    {
+      "from": "TERM-A",
+      "kind": "defined-in",
+      "to": "BC-A"
+    },
+    {
+      "from": "UC-A",
+      "kind": "governed-by",
+      "to": "BR-A"
+    },
+    {
+      "from": "UC-A",
+      "kind": "primary-actor",
+      "to": "ACT-A"
+    }
+  ],
+  "derived": {
+    "owns-terms": {
+      "BC-A": [
+        "TERM-A"
+      ]
+    }
+  }
+}

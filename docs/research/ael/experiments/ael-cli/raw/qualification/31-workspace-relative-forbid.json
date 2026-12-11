@@ -1,0 +1,27 @@
+{
+  "label": "workspace-relative-forbid",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-zfhul739",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 5,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"arch/forbidden-dep\",\n      \"message\": \"`packages/core/src/index.js` (component.core) imports `packages/adapter/src/index` (component.adapter), which is forbidden by `component.core` [per: decision.core_independent]\",\n      \"entity\": {\n        \"kind\": \"component\",\n        \"id\": \"core\"\n      },\n      \"loc\": {\n        \"file\": \"packages/core/src/index.js\",\n        \"line\": 1\n      },\n      \"governing_decisions\": [\n        {\n          \"key\": {\n            \"kind\": \"decision\",\n            \"id\": \"core_independent\"\n          },\n          \"title\": \"Independent core\",\n          \"statement\": \"Keep delivery dependencies outside the pure calculation core.\",\n          \"rationale\": \"The core can be reused without delivery infrastructure.\",\n          \"rejected_alternatives\": {\n            \"core_calls_adapter\": \"Creates an inversion that makes core reuse depend on delivery.\"\n          }\n        }\n      ],\n      \"fix_in_code\": \"Eliminate the direct `uses`, `calls`, `reads`, `writes`, or source import into the forbidden component, routing through an allowed intermediary if needed.\",\n      \"escalate_hint\": \"Escalate if the dependency is structurally required and a `forbids` edge or `Change` waiver must be revised. Do not re-propose already-rejected alternatives: core_calls_adapter.\",\n      \"doc\": \"ael doc arch/forbidden-dep\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    ".ael/kcl.mod": "[package]\nname = \"pdac_ael_research\"\nedition = \"v0.13.3\"\nversion = \"0.1.0\"\n\n[dependencies]\nael = { path = \".gen/ael\" }\npacks = { path = \".gen/packs\" }\n\n[ael]\nignore = [\"tests/**\", \"src/**\"]\n",
+    ".ael/system.k": "import ael\nimport ael.impl\nimport ael.ref\n\nael.Component(\"core\") {\n    title = \"Calculation core\"\n    statement = \"Computes a stable result without depending on the delivery adapter.\"\n    forbids = [ael.Forbid(ref.component(\"adapter\")) { per = [ref.decision(\"core_independent\")] }]\n    preserves = [ref.invariant(\"answer_is_two\")]\n}\nael.Component(\"adapter\") {\n    title = \"Delivery adapter\"\n    statement = \"Adapts calculation requests into the public delivery boundary.\"\n    uses = [ael.Use(ref.component(\"core\")) { purpose = \"Delegates calculation to the independent core.\" }]\n}\nael.Operation(ref.component(\"core\"), \"answer\") {\n    title = \"Compute answer\"\n    statement = \"Returns exactly two for each invocation without external side effects.\"\n    post = [\"The returned numeric value is exactly two.\"]\n    preserves = [ref.invariant(\"answer_is_two\")]\n    effects = { forbids = [\"io\", \"blocking\"] }\n}\nael.Invariant(\"answer_is_two\") {\n    title = \"Answer is two\"\n    statement = \"Every successful calculation returns exactly the numeric value two.\"\n    scope = [ref.component(\"core\")]\n    category = \"consistency\"\n}\nael.Decision(\"core_independent\") {\n    title = \"Independent core\"\n    statement = \"Keep delivery dependencies outside the pure calculation core.\"\n    rationale = \"The core can be reused without delivery infrastructure.\"\n    governs = [ref.component(\"core\")]\n    rejected_alternatives = { core_calls_adapter = \"Creates an inversion that makes core reuse depend on delivery.\" }\n}\nimpl.Bind(ref.component(\"core\")) { owns = [impl.glob(\"packages/core/src/index.js\")] }\nimpl.Bind(ref.component(\"adapter\")) { owns = [impl.glob(\"packages/adapter/src/index.js\")] }\nimpl.Bind(ref.component(\"core\").operation(\"answer\")) { code = [impl.symbol(\"answer\", \"packages/core/src/index.js\")] }\nimpl.Bind(ref.invariant(\"answer_is_two\")) { verified_by = [impl.file(\"tests/answer.test.mjs\")] }\n",
+    "package.json": "{\"name\":\"ael-research-workspace\",\"private\":true,\"workspaces\":[\"packages/*\"]}\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\n",
+    "packages/core/package.json": "{\"name\":\"@research/core\",\"exports\":\"./src/index.js\"}\n",
+    "packages/adapter/package.json": "{\"name\":\"@research/adapter\",\"exports\":\"./src/index.js\"}\n",
+    "packages/adapter/src/index.js": "export function deliver() {\n  // @ael-label delivery\n  return 1;\n}\n",
+    "packages/core/src/index.js": "import { deliver } from \"../../adapter/src/index\";\nexport function answer() {\n    return 2;\n}\n"
+  }
+}

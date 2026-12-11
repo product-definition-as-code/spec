@@ -1,0 +1,13 @@
+{
+  "label": "baseline-test",
+  "command": [
+    "node",
+    "--experimental-strip-types",
+    "tests/answer.test.mjs"
+  ],
+  "exit": 1,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "node:internal/util:226\n    throw new ERR_NO_TYPESCRIPT();\n          ^\n\nError [ERR_NO_TYPESCRIPT]: Node.js is not compiled with TypeScript support\n    at assertTypeScript (node:internal/util:226:11)\n    at node:internal/modules/typescript:41:3\n    at node:internal/util:785:15\n    at parseTypeScript (node:internal/modules/typescript:53:17)\n    at processTypeScriptCode (node:internal/modules/typescript:133:42)\n    at stripTypeScriptModuleTypes (node:internal/modules/typescript:163:10)\n    at ModuleLoader.<anonymous> (node:internal/modules/esm/translators:605:16)\n    at #translate (node:internal/modules/esm/loader:546:20)\n    at afterLoad (node:internal/modules/esm/loader:596:29)\n    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:601:12) {\n  code: 'ERR_NO_TYPESCRIPT'\n}\n\nNode.js v22.22.1\n",
+  "mutations": {}
+}

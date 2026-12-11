@@ -1,0 +1,15 @@
+{
+  "label": "git-commit",
+  "command": [
+    "git",
+    "commit",
+    "-q",
+    "-m",
+    "Probe semantic diff coverage weakening classification"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}

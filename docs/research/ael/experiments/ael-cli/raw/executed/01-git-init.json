@@ -1,0 +1,13 @@
+{
+  "label": "git-init",
+  "command": [
+    "git",
+    "init",
+    "-q"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}

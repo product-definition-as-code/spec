@@ -1,0 +1,15 @@
+{
+  "label": "workspace-relative-forbid-lock",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-j9jbqufe",
+    "lock"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "ael lock: wrote .ael/ael.lock \u2014 2 entities (1 signatures, 1 verifiers, 0 labels)\ndelta:     3 changed (review each one)\n  - label `delivery` on `component.adapter` (removed)\n  - signature `packages::core::src::answer` on `operation.core::answer` (added)\n  - signature `src::core::answer` on `operation.core::answer` (removed)\n",
+  "stderr": "",
+  "mutations": {}
+}

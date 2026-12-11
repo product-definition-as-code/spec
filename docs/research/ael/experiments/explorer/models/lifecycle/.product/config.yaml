@@ -1,0 +1,7 @@
+version: v1alpha2
+product-root: docs/product
+extensions:
+  prodshape:
+    generated:
+      root: .product/generated
+      commit: false

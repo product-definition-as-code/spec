@@ -82,6 +82,10 @@ The completed research has an [owner-accepted conclusion](docs/research/v0.4.0/g
 
 Follow the [practical integration guide](docs/guides/formal-verification.md) and [executable booking reference](docs/research/v0.4.0/experiments/13-implementation-bridge/README.md) to connect selected intent to checked contracts, compiled code and evidence across Product Changes. The [independent synthesis](docs/research/v0.4.0/reports/16-final-synthesis.md) preserves failed thresholds, governance friction, assumptions and unexecuted work. This is non-normative guidance, not production qualification or independent human expert validation.
 
+## AEL research
+
+The [AEL ecosystem investigation](docs/research/ael/README.md) records official sources, executable checks, the recovered baseline, methodology comparisons and real-model Explorer prototypes. It is non-normative research coordinated by [initiative #159](https://github.com/product-definition-as-code/spec/issues/159); it does not select a new specification version.
+
 ## How implementation disagreement has already corrected this spec
 
 [Validation](spec/validation.md) defined a content digest as SHA-256 over an artifact's "UTF-8 bytes". Two codebases read that differently: the conformance runner, then named `pdac-lint`, hashed the file's bytes, while the reference implementation hashed the re-encoding of the file's decoded text. For well-formed UTF-8 the two readings agree, so every fixture passed under both and nothing surfaced the gap. On bytes that are not well-formed UTF-8 they diverge, and the same citation is `current` under one tool and `stale` under the other.

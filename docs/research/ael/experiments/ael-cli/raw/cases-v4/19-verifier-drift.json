@@ -1,0 +1,20 @@
+{
+  "label": "verifier-drift",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-n8yffo5o",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 5,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"drift/verifier-modified\",\n      \"message\": \"verifier file `tests/answer.test.mjs` for invariant.answer_is_two changed since `.ael/ael.lock`\",\n      \"entity\": {\n        \"kind\": \"invariant\",\n        \"id\": \"answer_is_two\"\n      },\n      \"loc\": {\n        \"file\": \"tests/answer.test.mjs\",\n        \"line\": 1\n      },\n      \"fix_in_code\": \"Restore the bound test or proof file. To test new behavior, add a new test instead.\",\n      \"escalate_hint\": \"If the verifier must change, ask an architect to review it and run `ael lock`. This rule cannot be waived.\",\n      \"doc\": \"ael doc drift/verifier-modified\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    "tests/answer.test.mjs": "import assert from 'node:assert/strict';\nimport { readFile } from 'node:fs/promises';\nconst source = await readFile(new URL('../src/core.ts', import.meta.url), 'utf8');\n// For this bounded fixture, evaluate the literal return expression. This test is\n// intentionally independent of AEL and has no TypeScript runtime dependency.\nconst result = Number(source.match(/return\\s+(\\d+);/)[1]);\nassert.equal(result, 999);\n"
+  }
+}

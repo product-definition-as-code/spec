@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "name": "context-first",
+      "command": [
+        "node",
+        "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+        "context",
+        "LC-A",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "context-second",
+      "command": [
+        "node",
+        "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+        "context",
+        "LC-A",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "inspect",
+      "command": [
+        "node",
+        "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+        "inspect",
+        "LC-A",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "unknown-id",
+      "command": [
+        "node",
+        "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+        "context",
+        "LC-NO-SUCH-ARTIFACT",
+        "--format",
+        "json"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "semantic-first",
+      "command": [
+        "node",
+        "/tmp/ael-independent-review/tooling/project-model.mjs",
+        "/tmp/ael-independent-review/explorer/models/lifecycle",
+        "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+        "/tmp/ael-independent-review/explorer/models/lifecycle/.product/generated/product-graph.json",
+        "LC-A"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "semantic-second",
+      "command": [
+        "node",
+        "/tmp/ael-independent-review/tooling/project-model.mjs",
+        "/tmp/ael-independent-review/explorer/models/lifecycle",
+        "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+        "/tmp/ael-independent-review/explorer/models/lifecycle/.product/generated/product-graph.json",
+        "LC-A"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "semantic-unknown-id",
+      "command": [
+        "node",
+        "/tmp/ael-independent-review/tooling/project-model.mjs",
+        "/tmp/ael-independent-review/explorer/models/lifecycle",
+        "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+        "/tmp/ael-independent-review/explorer/models/lifecycle/.product/generated/product-graph.json",
+        "LC-NO-SUCH-ARTIFACT"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "shop-context",
+      "command": [
+        "node",
+        "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+        "context",
+        "UC-REQUEST-REFUND",
+        "--format",
+        "json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "stale-snapshot",
+      "command": [
+        "node",
+        "/tmp/ael-independent-review/tooling/project-model.mjs",
+        "/tmp/ael-independent-review/explorer/models/lifecycle",
+        "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+        "/home/juan/.cache/lighthouse/tmp/ael-tooling-negative-zdw69j1y/stale.json",
+        "LC-A"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "warning-policy-validation",
+      "command": [
+        "node",
+        "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+        "validate"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "warning-policy-projection",
+      "command": [
+        "node",
+        "/tmp/ael-independent-review/tooling/project-model.mjs",
+        "/home/juan/.cache/lighthouse/tmp/ael-tooling-warning-policy-jwi7kulh/model",
+        "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+        "/home/juan/.cache/lighthouse/tmp/ael-tooling-warning-policy-jwi7kulh/model/.product/generated/product-graph.json",
+        "LC-A"
+      ],
+      "exit": 1
+    }
+  ],
+  "contextDeterministic": true,
+  "projectionDeterministic": true,
+  "staleJoinRefused": true,
+  "unknownIdsRefused": true,
+  "warningPolicyHonored": true,
+  "lifecycleStatesPreservedByExistingCore": 2,
+  "lifecycleTransitionsPreservedByExistingCore": 1,
+  "publicContextOmitsStructuredFrontmatter": true,
+  "publicInspectOmitsStructuredFrontmatter": true,
+  "contextSha256": "0369424f57d0ea9c35c8eb273ffb8562bdc6be1dd01d29c6c89aa52cfbc2c33f",
+  "projectionSha256": "82dac94fbed976a8b2370964d4df261a1263382e9e4617e7476d20e3c3a64f34",
+  "limits": [
+    "Research projection, not a normative format or approved public API",
+    "References are structural; no semantic impact, implemented-behavior or execution claim",
+    "No PDaC-to-AEL semantic conversion is asserted"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "_id": "@0xff-ai/ael-linux-x64-gnu@0.1.0",
+  "_rev": "3-73c7fadd928b2481a852a61d005c2bd2",
+  "name": "@0xff-ai/ael-linux-x64-gnu",
+  "dist-tags": {
+    "next": "0.1.0-rc.1",
+    "latest": "0.1.0"
+  },
+  "versions": [
+    "0.0.0-stage",
+    "0.1.0-rc.1",
+    "0.1.0"
+  ],
+  "time": {
+    "created": "2026-12-10T21:02:04.093Z",
+    "modified": "2026-12-10T21:52:49.729Z",
+    "0.0.0-stage": "2026-12-10T21:02:04.093Z",
+    "0.1.0-rc.1": "2026-12-10T21:06:14.837Z",
+    "0.1.0": "2026-12-10T21:52:49.400Z"
+  },
+  "bugs": {
+    "url": "https://github.com/0xff-ai/ael/issues"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/0xff-ai/ael#readme",
+  "repository": {
+    "url": "git+https://github.com/0xff-ai/ael.git",
+    "type": "git"
+  },
+  "description": "AEL binary for x86_64-unknown-linux-gnu",
+  "maintainers": [
+    "raul-0xff <raul@0xff.ai>"
+  ],
+  "readmeFilename": "README.md",
+  "_contentLength": 21016,
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "dist": {
+    "shasum": "75b1699a681aeb5991b1ce37543e4b8ebdd73868",
+    "tarball": "https://registry.npmjs.org/@0xff-ai/ael-linux-x64-gnu/-/ael-linux-x64-gnu-0.1.0.tgz",
+    "fileCount": 4,
+    "integrity": "sha512-u7jDoqTbLlrYooEGewKY0xUDy0dgGL8nkxZmXLLnQ2+bKlvuwRxgcXIkQKLGvJB17IAnt52bYP+58+jaHMjTBA==",
+    "signatures": [
+      {
+        "sig": "MEYCIQCfZO2aH9RymmyEdAcR9C7axjcHmszoRXJkrfTVjxphYgIhAIGYaK6uvCgcc/Nc1kn5D0P0znMuF8j0J4DqKSBpxhO3",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+        "sig": "MEUCIDFcOSLvNObhslvM7PQLKYbbqH4onfaDTDfgrsZTpTqyAiEA2up84bVhav7qmtguurIRpNIV6w44sLQa7UnSL5kPFtc="
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/@0xff-ai%2fael-linux-x64-gnu@0.1.0",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 45127143
+  },
+  "libc": [
+    "glibc"
+  ],
+  "gitHead": "d16d340e9c676514f8e6a0140ebd9c928a95c106",
+  "version": "0.1.0",
+  "_npmUser": "raul-0xff <raul@0xff.ai>",
+  "_npmVersion": "11.21.3",
+  "directories": {},
+  "_nodeVersion": "24.23.0",
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "host": "s3://npm-registry-packages-npm-production",
+    "tmp": "tmp/ael-linux-x64-gnu_0.1.0_1796939569098_0.36202970728508777"
+  }
+}

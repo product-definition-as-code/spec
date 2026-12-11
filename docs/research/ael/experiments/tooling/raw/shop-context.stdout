@@ -1,0 +1,89 @@
+{
+  "schema": "product-definition-as-code/context/v1alpha1",
+  "depth": 1,
+  "requested": [
+    {
+      "id": "UC-REQUEST-REFUND",
+      "type": "use-case",
+      "title": "Request a refund",
+      "file": "docs/product/model/use-cases/uc-request-refund.md",
+      "digest": "sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6",
+      "citation": "<!-- pdac:cite id=\"UC-REQUEST-REFUND\" digest=\"sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6\" -->",
+      "body": "## Goal\n\nThe customer asks for money back for a delivered order.\n\n## Trigger\n\nThe actor starts it from the shop.\n\n## Preconditions\n\nThe actor is signed in.\n\n## Main Flow\n\n1. The actor asks for it.\n2. The shop does it and shows the result.\n\n## Alternative Flows\n\nNone.\n\n## Failure Conditions\n\nIf the shop cannot complete it, nothing changes and the actor is told why.\n\n## Postconditions\n\nThe outcome is visible to the actor.\n"
+    }
+  ],
+  "related": [
+    {
+      "id": "ACT-CUSTOMER",
+      "type": "actor",
+      "title": "Customer",
+      "file": "docs/product/model/actors/act-customer.md",
+      "digest": "sha256:ce207a7f81386601236f715ba2c1aafb53d9cb1434962a035715670d8c4da509",
+      "citation": "<!-- pdac:cite id=\"ACT-CUSTOMER\" digest=\"sha256:ce207a7f81386601236f715ba2c1aafb53d9cb1434962a035715670d8c4da509\" -->"
+    },
+    {
+      "id": "BC-PAYMENTS",
+      "type": "bounded-context",
+      "title": "Payments",
+      "file": "docs/product/model/domain/bounded-contexts/bc-payments.md",
+      "digest": "sha256:277f0cbcf9a11ce7df406f65574d9232ae6bb813ac9bf0560a82b1e23f8031a1",
+      "citation": "<!-- pdac:cite id=\"BC-PAYMENTS\" digest=\"sha256:277f0cbcf9a11ce7df406f65574d9232ae6bb813ac9bf0560a82b1e23f8031a1\" -->"
+    },
+    {
+      "id": "BR-REFUND-001",
+      "type": "business-rule",
+      "title": "Refund window",
+      "file": "docs/product/model/business-rules/br-refund-001.md",
+      "digest": "sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9",
+      "citation": "<!-- pdac:cite id=\"BR-REFUND-001\" digest=\"sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9\" -->"
+    },
+    {
+      "id": "CON-ORDER-OWNERSHIP",
+      "type": "constraint",
+      "title": "Only the owner acts on an order",
+      "file": "docs/product/model/requirements/constraints/con-order-ownership.md",
+      "digest": "sha256:ed33fc9f3887432f5358bfe8ceb641bc4655bfec5b7c32ed57a17631f2efd071",
+      "citation": "<!-- pdac:cite id=\"CON-ORDER-OWNERSHIP\" digest=\"sha256:ed33fc9f3887432f5358bfe8ceb641bc4655bfec5b7c32ed57a17631f2efd071\" -->"
+    },
+    {
+      "id": "FR-REFUND-REQUEST",
+      "type": "functional-requirement",
+      "title": "Accept refund requests in the window",
+      "file": "docs/product/model/requirements/functional/fr-refund-request.md",
+      "digest": "sha256:bd993625cc064687e6696a38ab1958e112d3468010a59c32e372b089640991a3",
+      "citation": "<!-- pdac:cite id=\"FR-REFUND-REQUEST\" digest=\"sha256:bd993625cc064687e6696a38ab1958e112d3468010a59c32e372b089640991a3\" -->"
+    },
+    {
+      "id": "JRN-REFUND",
+      "type": "journey",
+      "title": "Get money back",
+      "file": "docs/product/model/journeys/jrn-refund.md",
+      "digest": "sha256:ad4344056e2219d8797d37058d574dfaad7512d63785e91dcdee4464bc7c5d27",
+      "citation": "<!-- pdac:cite id=\"JRN-REFUND\" digest=\"sha256:ad4344056e2219d8797d37058d574dfaad7512d63785e91dcdee4464bc7c5d27\" -->"
+    },
+    {
+      "id": "QR-REFUND-AUDIT",
+      "type": "quality-requirement",
+      "title": "Auditable refunds",
+      "file": "docs/product/model/requirements/quality/qr-refund-audit.md",
+      "digest": "sha256:5c344b1569a76b8618c7caf2e11d5c05f4770a859e0495bd1ee5057bf2dc93b5",
+      "citation": "<!-- pdac:cite id=\"QR-REFUND-AUDIT\" digest=\"sha256:5c344b1569a76b8618c7caf2e11d5c05f4770a859e0495bd1ee5057bf2dc93b5\" -->"
+    },
+    {
+      "id": "TERM-DELIVERY",
+      "type": "domain-term",
+      "title": "Delivery",
+      "file": "docs/product/model/domain/terms/term-delivery.md",
+      "digest": "sha256:fced0285bf9d8ebad1fa037baeb31b10f9a202a16ff983c4290ffd48f6644b25",
+      "citation": "<!-- pdac:cite id=\"TERM-DELIVERY\" digest=\"sha256:fced0285bf9d8ebad1fa037baeb31b10f9a202a16ff983c4290ffd48f6644b25\" -->"
+    },
+    {
+      "id": "TERM-REFUND",
+      "type": "domain-term",
+      "title": "Refund",
+      "file": "docs/product/model/domain/terms/term-refund.md",
+      "digest": "sha256:6aa943b6f09bacfef2f6a5fb3ec53ac6c862e3071505c370dd8bfe9793c83f59",
+      "citation": "<!-- pdac:cite id=\"TERM-REFUND\" digest=\"sha256:6aa943b6f09bacfef2f6a5fb3ec53ac6c862e3071505c370dd8bfe9793c83f59\" -->"
+    }
+  ]
+}

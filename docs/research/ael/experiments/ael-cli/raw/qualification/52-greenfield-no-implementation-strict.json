@@ -1,0 +1,20 @@
+{
+  "label": "greenfield-no-implementation-strict",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-greenfield-ta_qjvvy",
+    "check",
+    "--strict",
+    "--depth",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 2,\n  \"active_changes\": [],\n  \"diagnostics\": [],\n  \"coverage\": {\n    \"modeled_public_symbols\": 0,\n    \"total_public_symbols\": 0\n  },\n  \"coverage_label\": \"public source symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 0,\n  \"total_verifiers\": 0,\n  \"depth\": []\n}\n",
+  "stderr": "",
+  "mutations": {
+    ".ael/system.k": "import ael\nimport ael.ref\nael.Requirement(\"refund_window\") {\n    title = \"Refund window\"\n    statement = \"Allows customers to request refunds within thirty days of payment.\"\n}\nael.Component(\"refund_service\") {\n    title = \"Refund service\"\n    statement = \"Handles customer refund requests under the thirty-day refund policy.\"\n    satisfies = [ref.requirement(\"refund_window\")]\n}\n"
+  }
+}

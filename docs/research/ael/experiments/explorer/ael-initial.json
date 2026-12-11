@@ -1,0 +1,136 @@
+{
+  "url": "https://ael.sh/w/sqlite?view=graph",
+  "title": "sqlite/sqlite · AEL Workbench",
+  "body": "AEL\nsqlite\n65ceee7\nJump…\n⌘K\nMarks\nHealth\nLocked\nSystem map\nOverview\nDocument\nHealth check\n.ael\nExplorer\nFacet\nComponent\nFile\nIntent\nArchitecture\nBehavior\nReasoning\nBuild tools\n1 component\n1\nExtensions\n14 components\n3\n1\nmptest multi-process\ntests\nPOSIX OS interfaces\nSQLite core\nB-Tree\n3 components\n4\n4\nBuilt-in SQL\nfunctions\nC API layer\nCore internal headers\nIntrospection virtual\ntables\nMemory allocation\nMutex subsystem\nPage cache\nPager\nExternal sorter\nSQL compiler\n5 components\n4\n5\nCore utilities\nVACUUM\nVDBE\n1 component\n11\n3\nVFS\n4 components\n3\n3\nWAL\nTcl library\nTcl binding\nTcl test harness\nWin32 API\nzlib\n60%\nFit\nReset\nSystem map\nSystem\nOverlays\nBoundaries\nFlows\nInterfaces\nShow all\nSpotlight\nCross-cutting\n\nuses\nforbids\n.ael/system.k\nWrap\nCopy link\nCopy file\n1\n\"\"\"SQLite system map: externally visible requirements, hard constraints, external dependencies, global invariants,\n2\nload-bearing filesystem assumptions, and the cross-subsystem crash-recovery and commit flows.\n3\n4\nPinned to SQLite 3.55.0, check-in 65ceee7c97b1ec3db2c2e76a78f3c254abc1d473.\n5\n\"\"\"\n6\nimport ael\n7\nimport ael.impl\n8\nimport ael.ref\n9\n10\n# --- Requirements -------------------------------------------------------------\n11\n12\nael.Requirement(\"embedded_sql_engine\") {\n13\n    title = \"Embedded SQL engine\"\n14\n    statement = \"Applications link SQLite as a library and execute SQL against ordinary files with no server, configuration, or separate process.\"\n15\n}\n16\n17\nael.Requirement(\"acid_transactions\") {\n18\n    title = \"ACID transactions\"\n19\n    statement = \"Every transaction is atomic, consistent, isolated (serializable), and — under the documented journal_mode/synchronous settings — durable.\"\n20\n}\n21\n22\nael.Requirement(\"crash_recovery\") {\n23\n    title = \"Crash recovery\"\n24\n    statement = \"After a process crash, OS crash, or power loss, the next connection to open the database automatically restores the last committed state.\"\n25\n}\n26\n27\nael.Requirement(\"concurrent_readers_with_writer\") {\n28\n    title = \"Concurrent readers with writer\"\n29\n    statement = \"Many connections in many processes may read a database concurrently; in WAL mode readers proceed while one writer commits.\"\n30\n}\n31\n32\nael.Requirement(\"portable_os_layer\") {\n33\n    title = \"Portable OS layer\"\n34\n    statement = \"The same core runs on Unix, Windows, WASM, and embedded targets, with all OS access replaceable at runtime through a VFS.\"\n35\n}\n36\n37\nael.Requirement(\"bounded_memory\") {\n38\n    title = \"Bounded memory\"\n39\n    statement = \"Applications can cap SQLite's heap use and survive allocation failure without corruption.\"\n40\n}\n41\n42\nael.Requirement(\"embedded_throughput\") {\n43\n    title = \"Embedded throughput\"\n44\n    statement = \"Common reads and writes complete with minimal syscalls and fsyncs so SQLite is competitive with direct file I/O.\"\n45\n}\n46\n47\nael.Requirement(\"loadable_extensions\") {\n48\n    title = \"Loadable extensions\"\n49\n    statement = \"SQL functions, collations, virtual tables, VFSes, and tokenizers can be added at runtime by applications or loadable extensions.\"\n50\n}\n51\nIntent\nArchitecture\nBehavior\nReasoning\nForbids",
+  "links": [
+    {
+      "text": "System map",
+      "url": "https://ael.sh/w/sqlite?view=graph"
+    },
+    {
+      "text": "Overview",
+      "url": "https://ael.sh/w/sqlite?view=overview"
+    },
+    {
+      "text": "Document",
+      "url": "https://ael.sh/w/sqlite?view=read"
+    },
+    {
+      "text": "Health check",
+      "url": "https://ael.sh/w/sqlite/check"
+    },
+    {
+      "text": ".ael",
+      "url": "https://ael.sh/w/sqlite?view=spec"
+    },
+    {
+      "text": "Build tools1 component1",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.build_tools"
+    },
+    {
+      "text": "Extensions14 components31",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.extensions"
+    },
+    {
+      "text": "mptest multi-processtests",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.mptest"
+    },
+    {
+      "text": "POSIX OS interfaces",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.posix_os"
+    },
+    {
+      "text": "SQLite core",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.sqlite_core"
+    },
+    {
+      "text": "B-Tree3 components44",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.btree"
+    },
+    {
+      "text": "Built-in SQLfunctions",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.builtin_functions"
+    },
+    {
+      "text": "C API layer",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.c_api"
+    },
+    {
+      "text": "Core internal headers",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.core_headers"
+    },
+    {
+      "text": "Introspection virtualtables",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.introspection_vtabs"
+    },
+    {
+      "text": "Memory allocation",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.memory"
+    },
+    {
+      "text": "Mutex subsystem",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.mutex"
+    },
+    {
+      "text": "Page cache",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.page_cache"
+    },
+    {
+      "text": "Pager",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.pager"
+    },
+    {
+      "text": "External sorter",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.sorter"
+    },
+    {
+      "text": "SQL compiler5 components45",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.sql_compiler"
+    },
+    {
+      "text": "Core utilities",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.util"
+    },
+    {
+      "text": "VACUUM",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.vacuum"
+    },
+    {
+      "text": "VDBE1 component113",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.vdbe"
+    },
+    {
+      "text": "VFS4 components33",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.vfs"
+    },
+    {
+      "text": "WAL",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.wal"
+    },
+    {
+      "text": "Tcl library",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.tcl"
+    },
+    {
+      "text": "Tcl binding",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.tcl_binding"
+    },
+    {
+      "text": "Tcl test harness",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.test_harness"
+    },
+    {
+      "text": "Win32 API",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.win32"
+    },
+    {
+      "text": "zlib",
+      "url": "https://ael.sh/w/sqlite?view=graph&at=component.zlib"
+    },
+    {
+      "text": "",
+      "url": "https://ael.sh/w/sqlite/file/.ael/system.k?tab=source"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "provenance": "Observed Chromium output transcribed from independent review tool result before the raw file was replaced by the final rerun",
+  "observations": [
+    {
+      "fragment": "model=__proto__&id=UC-CHECKOUT&view=dossier",
+      "errors": [
+        "TypeError: Cannot read properties of undefined (reading 'UC-CHECKOUT')"
+      ],
+      "heading": ""
+    },
+    {
+      "fragment": "model=shop&id=__proto__&view=dossier",
+      "errors": [
+        "TypeError: Cannot read properties of undefined (reading 'split')"
+      ],
+      "heading": ""
+    }
+  ]
+}

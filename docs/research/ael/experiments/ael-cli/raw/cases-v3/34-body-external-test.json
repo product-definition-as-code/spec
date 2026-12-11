@@ -1,0 +1,12 @@
+{
+  "label": "body-external-test",
+  "command": [
+    "node",
+    "tests/answer.test.mjs"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "",
+  "stderr": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n999 !== 2\n\n    at file:///home/juan/.cache/lighthouse/tmp/ael-research-cli-8bbgv1ik/tests/answer.test.mjs:7:8 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 999,\n  expected: 2,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.22.1\n",
+  "mutations": {}
+}

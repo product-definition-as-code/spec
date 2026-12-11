@@ -1,0 +1,17 @@
+flowchart LR
+  ACT_A["ACT-A"]
+  BC_A["BC-A"]
+  BR_A["BR-A"]
+  LC_A["LC-A"]
+  SB_A["SB-A"]
+  TERM_A["TERM-A"]
+  UC_A["UC-A"]
+  LC_A -- "subject" --> TERM_A
+  LC_A -- "transitions[].governed-by" --> BR_A
+  LC_A -- "transitions[].initiated-by" --> ACT_A
+  LC_A -- "transitions[].realized-by" --> UC_A
+  SB_A -- "covers-transition.lifecycle" --> LC_A
+  SB_A -- "illustrates" --> UC_A
+  TERM_A -- "defined-in" --> BC_A
+  UC_A -- "governed-by" --> BR_A
+  UC_A -- "primary-actor" --> ACT_A

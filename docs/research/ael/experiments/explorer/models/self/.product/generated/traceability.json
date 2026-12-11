@@ -1,0 +1,482 @@
+{
+  "schema": "product-definition-as-code/traceability/v1alpha1",
+  "requirements": {
+    "CON-BRAND": {
+      "type": "constraint",
+      "sources": [],
+      "actors": []
+    },
+    "CON-MARKDOWN": {
+      "type": "constraint",
+      "sources": [
+        "BC-PRODUCT-DEFINITION"
+      ],
+      "actors": []
+    },
+    "CON-NO-GRAPH-DATABASE": {
+      "type": "constraint",
+      "sources": [
+        "BC-PRODUCT-DEFINITION"
+      ],
+      "actors": []
+    },
+    "CON-NO-WEB-UI": {
+      "type": "constraint",
+      "sources": [],
+      "actors": []
+    },
+    "CON-PUBLIC-GENERIC": {
+      "type": "constraint",
+      "sources": [],
+      "actors": []
+    },
+    "CON-SDD-AGNOSTIC": {
+      "type": "constraint",
+      "sources": [
+        "BC-DELIVERY-INTEGRATION"
+      ],
+      "actors": []
+    },
+    "FR-CHANGE-APPLY": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CHANGE",
+        "UC-CHANGE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-CHANGE-VALIDATE": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CHANGE",
+        "UC-CHANGE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-CITATIONS-VERIFY": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-SDD",
+        "UC-CITATIONS-VERIFY"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-CITE": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-SDD",
+        "UC-CITE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-CONTEXT": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-SDD",
+        "UC-CONTEXT"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-DISTRIBUTION": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-AI",
+        "BR-MUTATION",
+        "UC-INIT"
+      ],
+      "actors": [
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "FR-DOCTOR": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANONICAL",
+        "UC-INIT"
+      ],
+      "actors": [
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "FR-ENGINEERING-PORTAL": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-ENGINEERING-PORTAL"
+      ],
+      "actors": [
+        "ACT-ENGINEERING-READER"
+      ]
+    },
+    "FR-EXPLORE": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-AI",
+        "UC-EXPLORE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-EXPLORER-ADDRESSING": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-IDENTITY",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-BUSINESS-LENS": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANONICAL",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-CATALOG": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-IDENTITY",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-ORIENTATION": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANONICAL",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-PAGE": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANONICAL",
+        "CON-NO-GRAPH-DATABASE",
+        "UC-EXPLORER-GENERATE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-ENGINEER",
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "FR-EXPLORER-PROJECTIONS": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-RELATIONSHIPS",
+        "CON-NO-GRAPH-DATABASE",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-READER": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-RELATIONSHIPS",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-SEARCH": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-EXPLORER-TOPOLOGY": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-RELATIONSHIPS",
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "FR-FIX": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-IDENTITY",
+        "UC-FIX"
+      ],
+      "actors": [
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-GRAPH": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-RELATIONSHIPS",
+        "UC-INSPECT"
+      ],
+      "actors": [
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-ID-MIGRATION": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-ID-FORM",
+        "BR-IDENTITY",
+        "UC-ID-MIGRATE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-IMPACT": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-RELATIONSHIPS",
+        "UC-IMPACT"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-INIT-PRESERVE": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANONICAL",
+        "UC-INIT"
+      ],
+      "actors": [
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "FR-INIT-SDD": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-SDD",
+        "CON-SDD-AGNOSTIC",
+        "UC-INIT"
+      ],
+      "actors": [
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "FR-INSPECT": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-IDENTITY",
+        "UC-INSPECT"
+      ],
+      "actors": [
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-OPENSPEC": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-MUTATION",
+        "BR-SDD",
+        "CON-SDD-AGNOSTIC",
+        "UC-CITATIONS-VERIFY"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-PARSE": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CANONICAL",
+        "UC-VALIDATE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-PUBLIC-SITE": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-PUBLIC-SITE"
+      ],
+      "actors": [
+        "ACT-PUBLIC-READER"
+      ]
+    },
+    "FR-RECOVER": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-AI",
+        "UC-RECOVER"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-RELEASE": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-INIT"
+      ],
+      "actors": [
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "FR-SCHEMA": {
+      "type": "functional-requirement",
+      "sources": [
+        "UC-SCHEMA"
+      ],
+      "actors": [
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-SPECKIT": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-CHANGE",
+        "BR-MUTATION",
+        "BR-SDD",
+        "CON-SDD-AGNOSTIC",
+        "UC-CHANGE",
+        "UC-CITATIONS-VERIFY"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-VALIDATE-DIAGNOSTICS": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-AI",
+        "UC-VALIDATE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "FR-VALIDATE-REFERENCES": {
+      "type": "functional-requirement",
+      "sources": [
+        "BR-IDENTITY",
+        "UC-VALIDATE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "QR-ACCESSIBILITY": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "QR-DETERMINISM": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-CITATIONS-VERIFY",
+        "UC-EXPLORER-GENERATE",
+        "UC-IMPACT",
+        "UC-VALIDATE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER",
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "QR-EXPLAINABILITY": {
+      "type": "quality-requirement",
+      "sources": [
+        "BC-PRODUCT-DEFINITION",
+        "JRN-ADOPT"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER",
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "QR-EXTENSIBILITY": {
+      "type": "quality-requirement",
+      "sources": [
+        "BC-DELIVERY-INTEGRATION",
+        "UC-CITATIONS-VERIFY"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER"
+      ]
+    },
+    "QR-PORTABILITY": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-CITE",
+        "UC-INIT",
+        "UC-VALIDATE"
+      ],
+      "actors": [
+        "ACT-AI-ASSISTANT",
+        "ACT-PRODUCT-ENGINEER",
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    },
+    "QR-PRESENTATION": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-EXPLORER-BROWSE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-STAKEHOLDER"
+      ]
+    },
+    "QR-SCALABILITY": {
+      "type": "quality-requirement",
+      "sources": [
+        "UC-EXPLORER-BROWSE",
+        "UC-EXPLORER-GENERATE"
+      ],
+      "actors": [
+        "ACT-PRODUCT-ENGINEER",
+        "ACT-PRODUCT-STAKEHOLDER",
+        "ACT-REPOSITORY-MAINTAINER"
+      ]
+    }
+  }
+}

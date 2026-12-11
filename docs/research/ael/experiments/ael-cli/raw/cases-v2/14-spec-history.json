@@ -1,0 +1,17 @@
+{
+  "label": "spec-history",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-655kn24g",
+    "history",
+    "component.core",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\"items\":[{\"status\":\"ok\",\"target\":\"component.core\",\"history\":{\"entity\":{\"kind\":\"component\",\"id\":\"core\"},\"title\":\"Calculation core\",\"headline\":\"Computes a stable result without depending on the delivery adapter.\",\"loc\":{\"file\":\".ael/system.k\",\"line\":5},\"governing_decisions\":[{\"key\":{\"kind\":\"decision\",\"id\":\"core_independent\"},\"title\":\"Independent core\",\"statement\":\"Keep delivery dependencies outside the pure calculation core.\",\"rationale\":\"The core can be reused without delivery infrastructure.\",\"rejected_alternatives\":{\"core_calls_adapter\":\"Creates an inversion that makes core reuse depend on delivery.\"}}],\"git\":{\"status\":\"history\",\"value\":[{\"hash\":\"a6e27456c02b53ec54ef4a695b26b6bb8a7bb380\",\"short_hash\":\"a6e2745\",\"date\":\"2026-12-11T12:22:26+00:00\",\"author\":\"AEL research fixture\",\"subject\":\"Independent AEL fixture baseline\",\"event\":\"introduced\",\"matched_names\":[\"core\"],\"files\":[\".ael/system.k\"]}]}}}]}\n",
+  "stderr": "",
+  "mutations": {}
+}

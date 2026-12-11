@@ -1,0 +1,46 @@
+[
+  {
+    "name": "self",
+    "source": "/home/juan/.codex/worktrees/ael-research/productshape",
+    "serialization": "v1alpha1",
+    "exit": 0,
+    "seconds": 0.646,
+    "stdout": "Product Explorer written to .product/generated/explorer.html\n",
+    "stderr": "",
+    "sha256": {
+      "diagnostics.json": "07807a11e1f4eafd659380fa1a611db9c907983b6816f956577f5c9d8d58cece",
+      "explorer.html": "9e02f8e57d67ed8f981fa102f004bcb147d7d335bb4e3634baff3e134678b185",
+      "product-graph.json": "92163149260750124505fd484f31ba461bf050d4959fcc8406d0b89710a03230",
+      "traceability.json": "c46aac46a6ac3a7c0c20fe5e0c6cb16ad92b4c0106b29c6884f792bf36b5d660",
+      "product-index.json": "7ad0965a15cc2ccc664a042df91a658f88f0c2ba1be2d51f6a7c0fc0cd2bbfad",
+      "product-graph.mmd": "b820ea3cbfeef60630e8b3ce3563dc045c2a13edea41035cfda55a84a23bd10f"
+    }
+  },
+  {
+    "name": "shop",
+    "source": "/home/juan/.codex/worktrees/ael-research/productshape/examples/shop",
+    "serialization": "v1alpha1",
+    "exit": 0,
+    "seconds": 0.569,
+    "stdout": "Product Explorer written to .product/generated/explorer.html\n",
+    "stderr": "",
+    "sha256": {
+      "diagnostics.json": "07807a11e1f4eafd659380fa1a611db9c907983b6816f956577f5c9d8d58cece",
+      "explorer.html": "f2b016cb7b35b1dd5f669237fecef13b1d1900ce5492a017871195bbae50bbc1",
+      "product-graph.json": "3d2478d3d72606c6589ed2a734ac148fb6b427033f484434c1f16d918d88a794",
+      "traceability.json": "cb354d679ad022714a3f004a5cc8f824d3754a2ad795ffab8c6a7d6825599515",
+      "product-index.json": "809cbe02970025b4d4888b366b605c647755e2d0df03deab41ef238653e37c13",
+      "product-graph.mmd": "cddb0d89eeb46d581357a8c05c3e615c4e3651da14663346f59ac6c577286648"
+    }
+  },
+  {
+    "name": "lifecycle",
+    "source": "/home/juan/.codex/worktrees/ael-research/spec/conformance/cases/lifecycle-body-order/repo",
+    "serialization": "v1alpha2",
+    "exit": 1,
+    "seconds": 0.553,
+    "stdout": "",
+    "stderr": "error PRODUCT009 docs/product/model/lc-a.md [LC-A]: Required section '## Transition Semantics' is out of order (Transition Semantics)\nGraph not generated: 1 blocking diagnostic(s)\n",
+    "sha256": {}
+  }
+]

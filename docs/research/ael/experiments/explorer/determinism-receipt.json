@@ -1,0 +1,11 @@
+{
+  "compilerOutputsRepeatedEqual": {
+    "self": true,
+    "shop": true,
+    "lifecycle": true
+  },
+  "prototypeRepeatedEqual": true,
+  "prototypeSha256": "07ba46a032ca0b461874daa7642d0a70bcbf774ab5bc8c61df39579f3f54ead1",
+  "prototypeBytes": 877105,
+  "prototypeGzipBytes": 150281
+}

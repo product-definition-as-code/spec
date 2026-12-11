@@ -1,0 +1,15 @@
+{
+  "label": "greenfield-init",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-greenfield-ta_qjvvy",
+    "init"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "Initialized AEL workspace `ael_research_greenfield_ta_qjvvy` in /home/juan/.cache/lighthouse/tmp/ael-research-greenfield-ta_qjvvy/.ael\n  created /home/juan/.cache/lighthouse/tmp/ael-research-greenfield-ta_qjvvy/.ael/kcl.mod\n  created /home/juan/.cache/lighthouse/tmp/ael-research-greenfield-ta_qjvvy/.ael/.gitignore\n",
+  "stderr": "",
+  "mutations": {}
+}

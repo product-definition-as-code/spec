@@ -1,0 +1,19 @@
+{
+  "label": "init",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-1yoxipw7",
+    "init",
+    "--name",
+    "pdac_ael_research",
+    "--ignore",
+    "tests/**"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "Initialized AEL workspace `pdac_ael_research` in /home/juan/.cache/lighthouse/tmp/ael-research-cli-1yoxipw7/.ael\n  created /home/juan/.cache/lighthouse/tmp/ael-research-cli-1yoxipw7/.ael/kcl.mod\n  created /home/juan/.cache/lighthouse/tmp/ael-research-cli-1yoxipw7/.ael/.gitignore\n",
+  "stderr": "",
+  "mutations": {}
+}

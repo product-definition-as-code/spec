@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-12-11T12:22:27.329585+00:00",
+  "binary": "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+  "binary_sha256": "709d3c3a6ba1678d7a7762e184a416e9dfdbe69ab4e82b37322315ca87039bc5",
+  "fixture_path": "/home/juan/.cache/lighthouse/tmp/ael-research-cli-655kn24g",
+  "baseline_commit": "a6e27456c02b53ec54ef4a695b26b6bb8a7bb380",
+  "cases": 34,
+  "all_expected": true,
+  "results": [
+    {
+      "label": "git-init",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "git-config",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "git-config",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "version",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "init",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "missing-lock-strict",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "lock",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "git-add",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "git-commit",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "baseline-commit",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "baseline-strict",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "baseline-test",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "file-contract",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "spec-history",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "reconcile",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "map",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "forbidden-import",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "signature-drift",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "verifier-drift",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "unowned-file",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "unresolved-reference",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "wrong-kind-reference",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "invalid-state-transition",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "extension-check",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "readonly-spec",
+      "exit": 3,
+      "expected": 3
+    },
+    {
+      "label": "readonly-self-accept",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "body-semantic-violation",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "body-semantic-violation-strict",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "body-external-test",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "git-add",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "git-commit",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "committed-semantic-violation-strict",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "label": "committed-body-external-test",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "semantic-change-structural-diff",
+      "exit": 0,
+      "expected": 0
+    }
+  ]
+}

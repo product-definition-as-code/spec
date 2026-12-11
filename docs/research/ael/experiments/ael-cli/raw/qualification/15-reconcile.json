@@ -1,0 +1,16 @@
+{
+  "label": "reconcile",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-zfhul739",
+    "reconcile",
+    "--json"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "{\"empty_spec\":false,\"has_c_files\":false,\"component_count\":2,\"owned_files\":2,\"unowned_files\":0,\"multi_owned_files\":0,\"ignored_files\":1,\"git\":{\"git_available\":true,\"disabled\":false,\"shallow\":false,\"commits_scanned\":1},\"unowned_prefixes\":{\"total\":0,\"offset\":0,\"limit\":20,\"items\":[]},\"multi_owned\":{\"total\":0,\"offset\":0,\"limit\":20,\"items\":[]},\"agreements\":{\"total\":1,\"offset\":0,\"limit\":20,\"items\":[{\"from\":\"adapter\",\"to\":\"core\",\"importing_files\":1,\"transitive\":0,\"samples\":[\"src/adapter.js:1\"],\"precision\":\"file-level\"}]},\"divergences\":{\"total\":0,\"offset\":0,\"limit\":20,\"items\":[]},\"absences\":{\"total\":0,\"offset\":0,\"limit\":20,\"items\":[]},\"failing_forbids\":{\"total\":0,\"offset\":0,\"limit\":20,\"items\":[]},\"one_way_edges\":{\"total\":1,\"offset\":0,\"limit\":20,\"items\":[{\"from\":\"adapter\",\"to\":\"core\",\"importing_files\":1,\"transitive\":0,\"samples\":[\"src/adapter.js:1\"],\"precision\":\"file-level\"}]},\"cross_boundary_cochange\":{\"total\":0,\"offset\":0,\"limit\":20,\"items\":[]},\"prod_test_cochange\":[],\"cohesion\":{\"total\":2,\"offset\":0,\"limit\":20,\"items\":[{\"component\":\"adapter\",\"owned_files\":1,\"internal_edges\":0,\"external_edges\":1,\"cohesion\":0.0,\"fan_in\":0,\"fan_out\":1,\"instability\":1.0,\"in_cycle\":false},{\"component\":\"core\",\"owned_files\":1,\"internal_edges\":0,\"external_edges\":0,\"fan_in\":1,\"fan_out\":0,\"instability\":0.0,\"in_cycle\":false}]},\"cycles\":[]}\n",
+  "stderr": "",
+  "mutations": {}
+}

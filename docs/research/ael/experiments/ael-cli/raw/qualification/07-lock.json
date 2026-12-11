@@ -1,0 +1,15 @@
+{
+  "label": "lock",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-zfhul739",
+    "lock"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "ael lock: wrote .ael/ael.lock \u2014 3 entities (1 signatures, 1 verifiers, 1 labels)\ndelta:     3 changed (review each one)\n  - verifier file `tests/answer.test.mjs` on `invariant.answer_is_two` (added)\n  - label `delivery` on `component.adapter` (added)\n  - signature `src::core::answer` on `operation.core::answer` (added)\n",
+  "stderr": "",
+  "mutations": {}
+}

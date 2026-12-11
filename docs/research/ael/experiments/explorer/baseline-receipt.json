@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11T12:26:57.944Z",
+  "errors": [],
+  "screens": [
+    {
+      "name": "overview",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/models/shop/.product/generated/explorer.html#/overview/UC-CHECKOUT",
+      "heading": [
+        "shop’s Product Explorer",
+        "Overview",
+        "Focus",
+        "Columns",
+        "Artifacts",
+        "Search the product",
+        "Keyboard shortcuts"
+      ],
+      "body": "Skip to content\nshop’s Product Explorer\nno revision\nOverview\nFocus\nColumns\nArtifacts\nSearch the product\n/\nBusiness lens\nOVERVIEW\n\n39 artifacts · 105 relationships · 10 kinds · revision unavailable (not generated from a Git checkout)\n\nThis page is a generated, read-only projection of a product model at the revision stamped here. It is regenerated from the authored files at any time and is never authoritative. Nothing here can be edited, and nothing you do is stored.\n\nSearch by identifier, title or phrase\n/\nCounts and the kind-level aggregate ↓\nACT\nActors\n3\nCUSTOMER\nPAYMENT-SERVICE\nSUPPORT-AGENT\nJRN\nJourneys\n3\nFOLLOW-ORDER\nPURCHASE\nREFUND\nUC\nUse Cases\n10\nORDERING\nADD-TO-CART\nCANCEL-ORDER\nBROWSE-CATALOG\nTRACK-ORDER\nCHECKOUT\nVIEW-ORDER-HISTORY\nSEARCH-PRODUCTS\nPAYMENTS\nPAY\nREQUEST-REFUND\nAPPROVE-REFUND\nBC\nBounded Contexts\n2\nORDERING\nPAYMENTS\nBR\nBusiness Rules\n3\nCANCEL\nPAYMENT\nREFUND-001\nTERM\nDomain Terms\n5\nORDERING\nCART\nORDER\nDELIVERY\nPAYMENTS\nPAYMENT\nREFUND\nFR\nFunctional Requirements\n6\nCART\nCANCEL\nORDER-TRACKING\nCHECKOUT\nSEARCH\nREFUND-REQUEST\nQR\nQuality Requirements\n2\nSEARCH-LATENCY\nREFUND-AUDIT\nCON\nConstraints\n2\nORDER-OWNERSHIP\nCARD-DATA\nSB\nStructured Behaviours\n3\nCANCEL\nREFUND-001\nREFUND-002\n\nDrag to pan · wheel or pinch to zoom · hover or Tab onto an artifact to light its neighbours · click or Enter to focus it · arrow keys move between artifacts\n\n+\n−\nFit\nTHE MODEL IN NUMBERS\nARTIFACTS\n39\nRELATIONSHIPS\n105\nARTIFACT KINDS\n10\nCOMPOSITION\nACT\nActors\n3\nJRN\nJourneys\n3\nUC\nUse Cases\n10\nBR\nBusiness Rules\n3\nTERM\nDomain Terms\n5\nBC\nBounded Contexts\n2\nFR\nFunctional Requirements\n6\nQR\nQuality Requirements\n2\nCON\nConstraints\n2\nSB\nStructured Behaviours\n3\nWAYS INTO THE MODEL\nJRN\nJourneys\nuse cases in step order\nFollow an order\n1.\nTrack an order\n2.\nCancel an order\nBuy products\n1.\nBrowse the catalogue\n2.\nSearch products\n3.\nAdd to cart\n4.\nCheck out\n5.\nPay for an order\nGet money back\n1.\nView order history\n2.\nRequest a refund\n3.\nApprove a refund\nBC\nBounded contexts\nartifacts referencing ea"
+    },
+    {
+      "name": "focus",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/models/shop/.product/generated/explorer.html#/focus/UC-CHECKOUT",
+      "heading": [
+        "shop’s Product Explorer",
+        "Overview",
+        "Focus",
+        "Columns",
+        "Artifacts",
+        "Search the product",
+        "Keyboard shortcuts"
+      ],
+      "body": "Skip to content\nshop’s Product Explorer\nno revision\nOverview\nFocus\nColumns\nArtifacts\nSearch the product\n/\nBusiness lens\nFOCUS\nOverview\nUC-CHECKOUT\nACT\nActors\n1\nJRN\nJourneys\n1\nBC\nBounded Contexts\n1\nBR\nBusiness Rules\n1\nTERM\nDomain Terms\n2\nFR\nFunctional Requirements\n1\nACT-CUSTOMER\nCustomer\nprimary-actor →\n+11\nJRN-PURCHASE\nBuy products\n← steps[].use-case\n+5\nBC-ORDERING\nOrdering\nbounded-context →\n+9\nBR-PAYMENT\nPaid before confirmed\ngoverned-by →, ← applies-to\n+4\nTERM-CART\nCart\nuses-terms →\n+3\nTERM-ORDER\nOrder\nuses-terms →\n+14\nFR-CHECKOUT\nConfirm paid orders\n← derived-from\n+2\nUC-CHECKOUT\nCheck out\n\nHover or Tab onto a neighbour to light its relationship · click or Enter to focus it · Enter on the centre reads it · a group heading collapses or expands its kind\n\n+\n−\nFit\nUC\nUC-CHECKOUT\nACTIVE\nCheck out\n\nDeclares 5 · referenced by 3 · 7 direct neighbours\n\nFocus · Read"
+    },
+    {
+      "name": "columns",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/models/shop/.product/generated/explorer.html#/columns/UC-CHECKOUT",
+      "heading": [
+        "shop’s Product Explorer",
+        "Overview",
+        "Focus",
+        "Columns",
+        "Artifacts",
+        "Search the product",
+        "Keyboard shortcuts"
+      ],
+      "body": "Skip to content\nshop’s Product Explorer\nno revision\nOverview\nFocus\nColumns\nArtifacts\nSearch the product\n/\nBusiness lens\nCOLUMNS\n\nOne column per kind; use cases and domain terms grouped by bounded context.\n\nACT\nActors\n3\nJRN\nJourneys\n3\nUC\nUse Cases\n10\nBC\nBounded Contexts\n2\nBR\nBusiness Rules\n3\nTERM\nDomain Terms\n5\nFR\nFunctional Requirements\n6\nQR\nQuality Requirements\n2\nCON\nConstraints\n2\nSB\nStructured Behaviours\n3\nORDERING\nPAYMENTS\nORDERING\nPAYMENTS\nACT-CUSTOMER\nCustomer\nACT-PAYMENT-SERVICE\nPayment Service\nACT-SUPPORT-AGENT\nSupport Agent\nJRN-FOLLOW-ORDER\nFollow an order\nJRN-PURCHASE\nBuy products\nJRN-REFUND\nGet money back\nUC-ADD-TO-CART\nAdd to cart\nUC-CANCEL-ORDER\nCancel an order\nUC-BROWSE-CATALOG\nBrowse the catalogue\nUC-TRACK-ORDER\nTrack an order\nUC-CHECKOUT\nCheck out\nUC-VIEW-ORDER-HISTORY\nView order history\nUC-SEARCH-PRODUCTS\nSearch products\nUC-PAY\nPay for an order\nUC-REQUEST-REFUND\nRequest a refund\nUC-APPROVE-REFUND\nApprove a refund\nBC-ORDERING\nOrdering\nBC-PAYMENTS\nPayments\nBR-CANCEL\nCancel before dispatch\nBR-PAYMENT\nPaid before confirmed\nBR-REFUND-001\nRefund window\nTERM-CART\nCart\nTERM-ORDER\nOrder\nTERM-DELIVERY\nDelivery\nTERM-PAYMENT\nPayment\nTERM-REFUND\nRefund\nFR-CART\nKeep the cart\nFR-CANCEL\nCancel undispatched orders\nFR-ORDER-TRACKING\nShow the order state\nFR-CHECKOUT\nConfirm paid orders\nFR-SEARCH\nSearch by name and category\nFR-REFUND-REQUEST\nAccept refund requests in the window\nQR-SEARCH-LATENCY\nFast search\nQR-REFUND-AUDIT\nAuditable refunds\nCON-ORDER-OWNERSHIP\nOnly the owner acts on an order\nCON-CARD-DATA\nNo stored card data\nSB-CANCEL\nCancel after dispatch\nSB-REFUND-001\nRefund on the last day\nSB-REFUND-002\nRefund one day late\n\nHover or Tab onto an artifact to light its neighbours · click or Enter selects it · double-click or f focuses it · Esc clears\n\n+\n−\nFit"
+    },
+    {
+      "name": "reader",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/models/shop/.product/generated/explorer.html#/artifacts/UC-CHECKOUT",
+      "heading": [
+        "shop’s Product Explorer",
+        "Overview",
+        "Focus",
+        "Columns",
+        "Artifacts",
+        "Search the product",
+        "Keyboard shortcuts"
+      ],
+      "body": "Skip to content\nshop’s Product Explorer\nno revision\nOverview\nFocus\nColumns\nArtifacts\nSearch the product\n/\nBusiness lens\nARTIFACTS\nARTIFACTS\n39\nACT\nActors\n3\nJRN\nJourneys\n3\nUC\nUse Cases\n●\nholds the selected artifact\n10\nAdd to cart\nUC-ADD-TO-CART\nApprove a refund\nUC-APPROVE-REFUND\nBrowse the catalogue\nUC-BROWSE-CATALOG\nCancel an order\nUC-CANCEL-ORDER\nCheck out\nUC-CHECKOUT\nPay for an order\nUC-PAY\nRequest a refund\nUC-REQUEST-REFUND\nSearch products\nUC-SEARCH-PRODUCTS\nTrack an order\nUC-TRACK-ORDER\nView order history\nUC-VIEW-ORDER-HISTORY\nBR\nBusiness Rules\n3\nTERM\nDomain Terms\n5\nBC\nBounded Contexts\n2\nFR\nFunctional Requirements\n6\nQR\nQuality Requirements\n2\nCON\nConstraints\n2\nSB\nStructured Behaviours\n3\ni\nBuild with ProductShape v0.26.1\n\n← All artifacts\n\nPrevious\nNext\n5 of 10 Use Cases\nCopy ID\nCopy link\nFocus\nUC\nUC-CHECKOUT\nUse Cases\nACTIVE\nCheck out\nprimary-actor\nACT\nCustomer\nACT-CUSTOMER\ngoverned-by\nBR\nPaid before confirmed\nBR-PAYMENT\nuses-terms\nTERM\nCart\nTERM-CART\nTERM\nOrder\nTERM-ORDER\nbounded-context\nBC\nOrdering\nBC-ORDERING\n\nRelationships:\nDeclares 5\nReferenced by 3\n\nGoal\n\nThe customer turns a cart into an order.\n\nTrigger\n\nThe actor starts it from the shop.\n\nPreconditions\n\nThe actor is signed in.\n\nMain Flow\nThe actor asks for it.\nThe shop does it and shows the result.\nAlternative Flows\n\nNone.\n\nFailure Conditions\n\nIf the shop cannot complete it, nothing changes and the actor is told why.\n\nPostconditions\n\nThe outcome is visible to the actor.\n\nRelationships\nDECLARES (REFERENCES)\n5\n→\ndeclares\nbounded context\nBC\nBounded Contexts\n1\n→\nBC\nOrdering\nBC-ORDERING\n→\ndeclares\ngoverned by\nBR\nBusiness Rules\n1\n→\nBR\nPaid before confirmed\nBR-PAYMENT\n→\ndeclares\nprimary actor\nACT\nActors\n1\n→\nACT\nCustomer\nACT-CUSTOMER\n→\ndeclares\nuses terms\nTERM\nDomain Terms\n2\n→\nTERM\nCart\nTERM-CART\n→\nTERM\nOrder\nTERM-ORDER\nREFERENCED BY (DERIVED)\n3\n←\nreferenced by\napplies to\nBR\nBusiness Rules\n1\n←\nBR\nPaid before confirmed\nBR-PAYMENT\n←\nreferenced by\nderived from\nFR\nFunctional Requirements\n1\n←\nFR\nConfirm paid orders\nFR-"
+    },
+    {
+      "name": "catalog",
+      "url": "file:///home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/models/shop/.product/generated/explorer.html#/artifacts",
+      "heading": [
+        "shop’s Product Explorer",
+        "Overview",
+        "Focus",
+        "Columns",
+        "Artifacts",
+        "Search the product",
+        "Keyboard shortcuts"
+      ],
+      "body": "Skip to content\nshop’s Product Explorer\nno revision\nOverview\nFocus\nColumns\nArtifacts\nSearch the product\n/\nBusiness lens\nARTIFACTS\nARTIFACTS\n39\nACT\nActors\n3\nJRN\nJourneys\n3\nUC\nUse Cases\n10\nAdd to cart\nUC-ADD-TO-CART\nApprove a refund\nUC-APPROVE-REFUND\nBrowse the catalogue\nUC-BROWSE-CATALOG\nCancel an order\nUC-CANCEL-ORDER\nCheck out\nUC-CHECKOUT\nPay for an order\nUC-PAY\nRequest a refund\nUC-REQUEST-REFUND\nSearch products\nUC-SEARCH-PRODUCTS\nTrack an order\nUC-TRACK-ORDER\nView order history\nUC-VIEW-ORDER-HISTORY\nBR\nBusiness Rules\n3\nTERM\nDomain Terms\n5\nBC\nBounded Contexts\n2\nFR\nFunctional Requirements\n6\nQR\nQuality Requirements\n2\nCON\nConstraints\n2\nSB\nStructured Behaviours\n3\ni\nBuild with ProductShape v0.26.1\n\nSelect an artifact to read it.\n\nPick one from the list, or press / to search the product."
+    }
+  ],
+  "mobile": {
+    "width": 390
+  }
+}

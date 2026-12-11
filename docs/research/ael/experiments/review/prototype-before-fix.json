@@ -1,0 +1,16 @@
+{
+  "sourceStaleGraph": {
+    "builderExit": 0,
+    "displayedChangedState": true,
+    "states": "OPEN\nChanged without recompiling\nInitial · Not terminal\nDONE\nDone\nNot initial · Terminal"
+  },
+  "pathInjection": {
+    "cliValidationExit": 0,
+    "source": {
+      "href": "models/shop/docs/product/model/use-cases/quote",
+      "injected": "yes/uc-checkout.md",
+      "outerHTML": "<a href=\"models/shop/docs/product/model/use-cases/quote\" data-review-injected=\"yes/uc-checkout.md\">Canonical Markdown</a>"
+    }
+  },
+  "errors": []
+}

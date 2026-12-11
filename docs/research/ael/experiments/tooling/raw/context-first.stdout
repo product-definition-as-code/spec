@@ -1,0 +1,57 @@
+{
+  "schema": "product-definition-as-code/context/v1alpha1",
+  "depth": 1,
+  "requested": [
+    {
+      "id": "LC-A",
+      "type": "domain-lifecycle",
+      "title": "LC-A",
+      "file": "docs/product/model/lc-a.md",
+      "digest": "sha256:79d9e79712b5a0cc0475b507a381c396d23dac9a0e21da1813e53745d624209e",
+      "citation": "<!-- pdac:cite id=\"LC-A\" digest=\"sha256:79d9e79712b5a0cc0475b507a381c396d23dac9a0e21da1813e53745d624209e\" -->",
+      "body": "\n## Purpose\n\nProduct meaning for this fixture.\n\n## Invariants\n\nProduct meaning for this fixture.\n\n## State Semantics\n\nProduct meaning for this fixture.\n\n## Transition Semantics\n\nProduct meaning for this fixture.\n\n## Boundaries\n\nProduct meaning for this fixture.\n"
+    }
+  ],
+  "related": [
+    {
+      "id": "ACT-A",
+      "type": "actor",
+      "title": "ACT-A",
+      "file": "docs/product/model/act-a.md",
+      "digest": "sha256:4df50152b97287e7b95452c3ed39e07283cdba44318b39e35786ecef6acb5d3f",
+      "citation": "<!-- pdac:cite id=\"ACT-A\" digest=\"sha256:4df50152b97287e7b95452c3ed39e07283cdba44318b39e35786ecef6acb5d3f\" -->"
+    },
+    {
+      "id": "BR-A",
+      "type": "business-rule",
+      "title": "BR-A",
+      "file": "docs/product/model/br-a.md",
+      "digest": "sha256:3e3e325eabf8c207ee512f9acb6c17b6bf6fd2ca8374b2df4ec5cbeecbfd0d40",
+      "citation": "<!-- pdac:cite id=\"BR-A\" digest=\"sha256:3e3e325eabf8c207ee512f9acb6c17b6bf6fd2ca8374b2df4ec5cbeecbfd0d40\" -->"
+    },
+    {
+      "id": "SB-A",
+      "type": "structured-behaviour",
+      "title": "SB-A",
+      "file": "docs/product/model/sb-a.md",
+      "digest": "sha256:ea5601bcd80438fa6e0c74ee53ed550f0f8147b0fd01c1c356462ea720a8f185",
+      "citation": "<!-- pdac:cite id=\"SB-A\" digest=\"sha256:ea5601bcd80438fa6e0c74ee53ed550f0f8147b0fd01c1c356462ea720a8f185\" -->"
+    },
+    {
+      "id": "TERM-A",
+      "type": "domain-term",
+      "title": "TERM-A",
+      "file": "docs/product/model/term-a.md",
+      "digest": "sha256:3f49dac663b7582b56580e250035db5affe7d1ad035896215c6c5c02917d7c8a",
+      "citation": "<!-- pdac:cite id=\"TERM-A\" digest=\"sha256:3f49dac663b7582b56580e250035db5affe7d1ad035896215c6c5c02917d7c8a\" -->"
+    },
+    {
+      "id": "UC-A",
+      "type": "use-case",
+      "title": "UC-A",
+      "file": "docs/product/model/uc-a.md",
+      "digest": "sha256:3e1b4d20a67b84655c21f4393d474b1c3443dbc7bc0ae0675da8895aa6851e8f",
+      "citation": "<!-- pdac:cite id=\"UC-A\" digest=\"sha256:3e1b4d20a67b84655c21f4393d474b1c3443dbc7bc0ae0675da8895aa6851e8f\" -->"
+    }
+  ]
+}

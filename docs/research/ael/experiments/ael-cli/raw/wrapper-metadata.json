@@ -1,0 +1,90 @@
+{
+  "_id": "@0xff-ai/ael@0.1.0",
+  "_rev": "3-1710b902bf57eb2da5b170c850af2cec",
+  "name": "@0xff-ai/ael",
+  "dist-tags": {
+    "latest": "0.1.0",
+    "next": "0.1.0-rc.1"
+  },
+  "versions": [
+    "0.0.0-stage",
+    "0.1.0-rc.1",
+    "0.1.0"
+  ],
+  "time": {
+    "created": "2026-12-10T21:02:08.599Z",
+    "modified": "2026-12-10T21:43:46.816Z",
+    "0.0.0-stage": "2026-12-10T21:02:08.599Z",
+    "0.1.0-rc.1": "2026-12-10T21:07:16.690Z",
+    "0.1.0": "2026-12-10T21:43:46.448Z"
+  },
+  "bugs": {
+    "url": "https://github.com/0xff-ai/ael/issues"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://ael.sh",
+  "keywords": [
+    "architecture",
+    "kcl",
+    "tree-sitter",
+    "static-analysis",
+    "ai-agents"
+  ],
+  "repository": {
+    "url": "git+https://github.com/0xff-ai/ael.git",
+    "type": "git"
+  },
+  "description": "An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.",
+  "maintainers": [
+    "raul-0xff <raul@0xff.ai>"
+  ],
+  "readmeFilename": "README.md",
+  "_contentLength": 21592,
+  "bin": {
+    "ael": "bin/ael.js"
+  },
+  "dist": {
+    "shasum": "9b715219a15a6607286aa80f8dccc894d7c490d2",
+    "tarball": "https://registry.npmjs.org/@0xff-ai/ael/-/ael-0.1.0.tgz",
+    "fileCount": 4,
+    "integrity": "sha512-cHKvkeiRSrzDBFfzhA/1R85ZEaNZlQ1vlD64Z24s8Kg5g93orZcXGn5RFhQTo6qGwOvLshYdtYbHbA3jDJuXFQ==",
+    "signatures": [
+      {
+        "sig": "MEQCIFvamP+hbE4kisHfu13Q/j1VosRe36fmAN/Ri2HPqgy/AiAEtmcybOIrBo33cryFn9WJ3CxiTOb5in4c5jYUgQe1/Q==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+        "sig": "MEQCIGdKR3oS6HYoOPFyNtsMEmfHwVoWJDv1yA65Ii/RZGp3AiBbC5LFhxsYbjoi2QfF/AeFcU0ya6nHt9K5lTSchaZRdA=="
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/@0xff-ai%2fael@0.1.0",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 29576
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "gitHead": "d16d340e9c676514f8e6a0140ebd9c928a95c106",
+  "version": "0.1.0",
+  "_npmUser": "raul-0xff <raul@0xff.ai>",
+  "_npmVersion": "11.21.3",
+  "directories": {},
+  "_nodeVersion": "24.23.0",
+  "_hasShrinkwrap": false,
+  "optionalDependencies": {
+    "@0xff-ai/ael-darwin-x64": "0.1.0",
+    "@0xff-ai/ael-darwin-arm64": "0.1.0",
+    "@0xff-ai/ael-linux-x64-gnu": "0.1.0",
+    "@0xff-ai/ael-linux-arm64-gnu": "0.1.0"
+  },
+  "_npmOperationalInternal": {
+    "host": "s3://npm-registry-packages-npm-production",
+    "tmp": "tmp/ael_0.1.0_1796939026360_0.7702768503967783"
+  }
+}

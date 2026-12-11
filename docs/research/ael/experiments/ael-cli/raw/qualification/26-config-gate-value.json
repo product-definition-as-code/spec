@@ -1,0 +1,20 @@
+{
+  "label": "config-gate-value",
+  "command": [
+    "/home/juan/.codex/worktrees/ael-research/tools/native/package/bin/ael",
+    "--no-daemon",
+    "--root",
+    "/home/juan/.cache/lighthouse/tmp/ael-research-cli-zfhul739",
+    "check",
+    "--yes",
+    "--strict",
+    "--json"
+  ],
+  "exit": 1,
+  "expected": 1,
+  "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 7,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"model/config-gate\",\n      \"message\": \"constraint.safe_mode config gate on config.core::mode references invalid value(s) [missing]\",\n      \"entity\": {\n        \"kind\": \"constraint\",\n        \"id\": \"safe_mode\"\n      },\n      \"loc\": {\n        \"file\": \".ael/system.k\",\n        \"line\": 48\n      },\n      \"fix_in_code\": \"Update the `when` ConfigGate `any_of` to reference only values declared in the target `Config.values`.\",\n      \"escalate_hint\": \"Escalate if a new configuration mode needs to be added to `Config.values`.\",\n      \"doc\": \"ael doc model/config-gate\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+  "stderr": "",
+  "mutations": {
+    ".ael/system.k": "import ael\nimport ael.impl\nimport ael.ref\n\nael.Component(\"core\") {\n    title = \"Calculation core\"\n    statement = \"Computes a stable result without depending on the delivery adapter.\"\n    forbids = [ael.Forbid(ref.component(\"adapter\")) { per = [ref.decision(\"core_independent\")] }]\n    preserves = [ref.invariant(\"answer_is_two\")]\n}\nael.Component(\"adapter\") {\n    title = \"Delivery adapter\"\n    statement = \"Adapts calculation requests into the public delivery boundary.\"\n    uses = [ael.Use(ref.component(\"core\")) { purpose = \"Delegates calculation to the independent core.\" }]\n}\nael.Operation(ref.component(\"core\"), \"answer\") {\n    title = \"Compute answer\"\n    statement = \"Returns exactly two for each invocation without external side effects.\"\n    post = [\"The returned numeric value is exactly two.\"]\n    preserves = [ref.invariant(\"answer_is_two\")]\n    effects = { forbids = [\"io\", \"blocking\"] }\n}\nael.Invariant(\"answer_is_two\") {\n    title = \"Answer is two\"\n    statement = \"Every successful calculation returns exactly the numeric value two.\"\n    scope = [ref.component(\"core\")]\n    category = \"consistency\"\n}\nael.Decision(\"core_independent\") {\n    title = \"Independent core\"\n    statement = \"Keep delivery dependencies outside the pure calculation core.\"\n    rationale = \"The core can be reused without delivery infrastructure.\"\n    governs = [ref.component(\"core\")]\n    rejected_alternatives = { core_calls_adapter = \"Creates an inversion that makes core reuse depend on delivery.\" }\n}\nimpl.Bind(ref.component(\"core\")) { owns = [impl.glob(\"src/core.js\")] }\nimpl.Bind(ref.component(\"adapter\")) { owns = [impl.glob(\"src/adapter.js\")] }\nimpl.Bind(ref.component(\"adapter\")) { code = [impl.label(\"delivery\")] }\nimpl.Bind(ref.component(\"core\").operation(\"answer\")) { code = [impl.symbol(\"answer\", \"src/core.js\")] }\nimpl.Bind(ref.invariant(\"answer_is_two\")) { verified_by = [impl.file(\"tests/answer.test.mjs\")] }\n\nael.Config(ref.component(\"core\"), \"mode\") {\n    title = \"Calculation mode\"\n    statement = \"Selects the supported calculation policy at process startup.\"\n    values = [\"safe\", \"fast\"]\n    default = \"safe\"\n}\nael.Constraint(\"safe_mode\") {\n    title = \"Safe mode requirement\"\n    statement = \"Restricts the calculation policy to the declared safe execution mode.\"\n    category = \"policy\"\n    scope = [ref.component(\"core\")]\n    when = [ael.ConfigGate { config = ref.component(\"core\").config(\"mode\"), any_of = [\"missing\"] }]\n}\n"
+  }
+}

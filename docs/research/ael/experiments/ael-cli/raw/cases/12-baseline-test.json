@@ -1,0 +1,12 @@
+{
+  "label": "baseline-test",
+  "command": [
+    "node",
+    "tests/answer.test.mjs"
+  ],
+  "exit": 0,
+  "expected": 0,
+  "stdout": "",
+  "stderr": "",
+  "mutations": {}
+}
