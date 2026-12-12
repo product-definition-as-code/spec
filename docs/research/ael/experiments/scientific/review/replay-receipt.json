@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "registrationCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "oracleSha256": "9a5eba6f10c7536e99e13b177a467720cae221cc189ab03ae5e165d87f42e9eb",
+  "independence": "Reviewer role; shared host and visible source; not blind/humanexpert study",
+  "E1": {
+    "command": [
+      "python3",
+      "docs/research/ael/experiments/scientific/e1-assumptions/run.py",
+      "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+      "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+      "docs/research/ael/experiments/scientific/review/replay-e1"
+    ],
+    "semanticSha256": "bbced50726a1a37d078215c405a4789953532ee336c633d28db36efb5505ad30",
+    "caseCount": 12,
+    "passedCases": 12,
+    "matchesAuthor": true,
+    "hashes": {
+      "citation-regression.mjs": "29be9836a114b8f99f3b2e9c29392fe692789217b787a31b3da32e627ed191cb",
+      "post-registration.py": "15c3a2c1a686aaf298307cf00eb8a73f65ad128837b13f97f05936222ca401dc",
+      "run.py": "9457646ddec3bf25ccd2820f738a4ecaf1561c76baa44a76016b2dea8f15f733",
+      "core-bridge.mjs": "c69f6f590e969388574c960ab07c67d80e488c0d5931d6ebf4b7ae7a4381d614"
+    }
+  },
+  "E2": {
+    "command": [
+      "node",
+      "docs/research/ael/experiments/scientific/e2-metamodel/run.mjs",
+      "--output",
+      "docs/research/ael/experiments/scientific/review/replay-e2",
+      "--core",
+      "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js"
+    ],
+    "semanticSha256": "0b049d6f91e153d5df375aec707aecc7eb0e5c89f125ad874ecd48bab1dbc92f",
+    "matchesAuthor": true,
+    "hashes": {
+      "primitives.mjs": "a770e56c0927c773dc5f61a1209be19f454b8b019fa15a395a3d9d9e343036db",
+      "ordinary.mjs": "7e3c0cff49b11959fc87719b4688b1a04230c86e0b1ed7e45751910e400d1464",
+      "descriptor.mjs": "edf1e8480607f609ccff94863c6094070578c1193eb0f9aea436676d373c90fb",
+      "ordinary-config.json": "04783d09e96100d6e58cda99d98c1312d94af92b39952ce7ab01b2f9d0f7087f",
+      "descriptor.json": "1379cda5fe0d5b2adf0869fb51e889ff0d02d13886b84252fd4da56a43a274e4",
+      "run.mjs": "6041273450c24da4dc44d8b6ac58b1e4fd232b5b0dc4e24b954f6b3233a72d89"
+    }
+  },
+  "tools": {
+    "node": "v22.22.1",
+    "python": "Python 3.14.4",
+    "coreEntrySha256": "06c0a184da1c8aa71759b45e1a59bd9d18c06e05a9b55e9b631c1cbee48571ca",
+    "cliEntrySha256": "96bfb462fadcf0035ad521e64e7c3156e2dcb37d8b26e4541e8d3e5e3f7db4da"
+  },
+  "status": "initial frozen implementation replay; supplementary adapter findings retained separately"
+}

@@ -1,0 +1,2135 @@
+{
+  "caseCount": 12,
+  "caseSha256": "9a5eba6f10c7536e99e13b177a467720cae221cc189ab03ae5e165d87f42e9eb",
+  "declaredFactsEqual": true,
+  "limits": [
+    "Case parity is expected with identical facts/shared queries; not general architectural equivalence or human value.",
+    "Current API unsupported exact query is not an incorrect answer; supporting documents still contain the facts.",
+    "Only declared review/context sets; omitted and wrong-but-fresh links remain semantically unassessed.",
+    "Selected external statuses and generic decision chains are not native AEL or PDaC contracts.",
+    "Direct JSON citation API input is not a new normative citation carrier."
+  ],
+  "mechanicalObservations": {
+    "addedNormativeKinds": 0,
+    "baseDependencyDeclarations": 2,
+    "baseGovernedProductDeclarations": 3,
+    "baseline1AddedMechanisms": [
+      "small Markdown indexing convention",
+      "dependency/revision index and closure/validation functions"
+    ],
+    "candidateAddedMechanisms": [
+      "external assumption/decision records",
+      "dependency/revision index using the same functions"
+    ],
+    "entityDefinitionsPerArm": 4,
+    "observedHumanProductivity": "unmeasured",
+    "onePremiseStatementRevision": {
+      "logicalStatementEditsBothArms": 1,
+      "markdownAuthoredFilesChanged": 1,
+      "retainedPriorBindingBecomesStaleBothArms": true,
+      "typedAuthoredFilesChanged": 1
+    }
+  },
+  "passedCases": 12,
+  "protocolCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "researchOnly": true,
+  "rows": [
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "id": "E1-chain",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "dependentEntityIds": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        },
+        "proofOfSemanticImpact": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "unrelatedEntityIds": {
+          "expected": [
+            "D-AUDIT"
+          ],
+          "observed": [
+            "D-AUDIT"
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "contextEntityIds": [
+          "A-CALENDAR",
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "contextEntityIds": [
+          "A-CALENDAR",
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "id": "E1-context",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "contextEntityIds": {
+          "expected": [
+            "A-CALENDAR",
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "A-CALENDAR",
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "proofOfSufficientContext": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "challenged",
+        "premiseStatusVisible": "challenged",
+        "premiseStatuses": {
+          "A-CALENDAR": "challenged",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "challenged",
+        "premiseStatusVisible": "challenged",
+        "premiseStatuses": {
+          "A-CALENDAR": "challenged",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "id": "E1-challenged",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "automaticProductInvalidation": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "dependentEntityIds": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        },
+        "premiseStatusVisible": {
+          "expected": "challenged",
+          "observed": "challenged",
+          "pass": true
+        },
+        "premiseTruth": {
+          "expected": "unassessed",
+          "observed": "unassessed",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "retracted",
+        "premiseStatusVisible": "retracted",
+        "premiseStatuses": {
+          "A-CALENDAR": "retracted",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "retracted",
+        "premiseStatusVisible": "retracted",
+        "premiseStatuses": {
+          "A-CALENDAR": "retracted",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "id": "E1-retracted",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "automaticDeletionOrAcceptance": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "dependentEntityIds": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        },
+        "premiseStatusVisible": {
+          "expected": "retracted",
+          "observed": "retracted",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "D-REQUEST"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "D-REQUEST"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "id": "E1-cycle",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "cycleIsNormativelyInvalid": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "cycleMembers": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "dependentEntityIds": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "duplicates": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        },
+        "terminates": {
+          "expected": true,
+          "observed": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-AUDIT",
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-AUDIT",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          },
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-AUDIT"
+          },
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "QR-REFUND-AUDIT",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": []
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-AUDIT",
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-AUDIT",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          },
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-AUDIT"
+          },
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "QR-REFUND-AUDIT",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": []
+      },
+      "id": "E1-diamond",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "dependentEntityIds": {
+          "expected": [
+            "D-AUDIT",
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-AUDIT",
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "duplicates": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001",
+            "QR-REFUND-AUDIT",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-REFUND-001",
+            "QR-REFUND-AUDIT",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [
+          {
+            "entity": "D-REQUEST",
+            "kind": "unresolved",
+            "target": "D-ABSENT"
+          }
+        ],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "unresolved",
+            "targetId": "D-ABSENT"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "unresolved",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "unresolved",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [
+          {
+            "entity": "D-REQUEST",
+            "kind": "unresolved",
+            "target": "D-ABSENT"
+          }
+        ],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "unresolved",
+            "targetId": "D-ABSENT"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "unresolved",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "unresolved",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "id": "E1-missing-target",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "referenceIntegrity": {
+          "expected": "unresolved",
+          "observed": "unresolved",
+          "pass": true
+        },
+        "semanticCompleteness": {
+          "expected": "unassessed",
+          "observed": "unassessed",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [
+          {
+            "entity": "D-REQUEST",
+            "kind": "invalid-supporting-entity-reference",
+            "target": "BR-REFUND-001"
+          }
+        ],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "unresolved",
+            "targetId": "BR-REFUND-001"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "unresolved",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "invalid-supporting-entity-reference",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [
+          {
+            "entity": "D-REQUEST",
+            "kind": "invalid-supporting-entity-reference",
+            "target": "BR-REFUND-001"
+          }
+        ],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "unresolved",
+            "targetId": "BR-REFUND-001"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "unresolved",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "invalid-supporting-entity-reference",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "id": "E1-wrong-reference-family",
+      "oracleOnlyAnnotations": {
+        "note": "The target is a real PDaC artifact but not an external assumption/decision entity."
+      },
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "referenceIntegrity": {
+          "expected": "invalid-supporting-entity-reference",
+          "observed": "invalid-supporting-entity-reference",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT",
+          "D-REQUEST"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-REFUND-001"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT",
+          "D-REQUEST"
+        ]
+      },
+      "id": "E1-omitted-edge",
+      "oracleOnlyAnnotations": {
+        "knownOmittedReviewCandidate": "UC-REQUEST-REFUND",
+        "note": "No deterministic claim may identify the missing authored edge solely from this graph."
+      },
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "dependentEntityIds": {
+          "expected": [
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001"
+          ],
+          "observed": [
+            "BR-REFUND-001"
+          ],
+          "pass": true
+        },
+        "referenceIntegrity": {
+          "expected": "valid",
+          "observed": "valid",
+          "pass": true
+        },
+        "semanticCompleteness": {
+          "expected": "unassessed",
+          "observed": "unassessed",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-PAYMENT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-PAYMENT",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "governedProductIds": [
+          "BR-PAYMENT",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "id": "E1-wrong-but-fresh-association",
+      "oracleOnlyAnnotations": {
+        "knownPurposeMismatch": true
+      },
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "citationStatus": {
+          "expected": "current",
+          "observed": "current",
+          "pass": true
+        },
+        "dependentEntityIds": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-PAYMENT",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-PAYMENT",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        },
+        "referenceIntegrity": {
+          "expected": "valid",
+          "observed": "valid",
+          "pass": true
+        },
+        "semanticCorrespondence": {
+          "expected": "unassessed",
+          "observed": "unassessed",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 1,
+        "citationResults": [
+          {
+            "diagnostics": [
+              "PRODUCT061"
+            ],
+            "id": "BR-REFUND-001",
+            "status": "stale"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "stale",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "stale",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "stale",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "current",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "current",
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "stale",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true
+      },
+      "id": "E1-citation-stale-is-not-truth",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "automaticPolicyOrPremiseRewrite": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "citationStatus": {
+          "expected": "stale",
+          "observed": "stale",
+          "pass": true
+        },
+        "premiseStatus": {
+          "expected": "active",
+          "observed": "active",
+          "pass": true
+        },
+        "premiseTruth": {
+          "expected": "unassessed",
+          "observed": "unassessed",
+          "pass": true
+        }
+      }
+    },
+    {
+      "arm0": {
+        "available": [
+          "requested canonical bodies",
+          "bounded structural related IDs and citations",
+          "supporting Markdown statements/status/links",
+          "actual per-citation freshness"
+        ],
+        "citationExit": 0,
+        "citationResults": [
+          {
+            "diagnostics": [],
+            "id": "BR-REFUND-001",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "QR-REFUND-AUDIT",
+            "status": "current"
+          },
+          {
+            "diagnostics": [],
+            "id": "UC-REQUEST-REFUND",
+            "status": "current"
+          }
+        ],
+        "contextExit": 0,
+        "exactExternalDependencyQuery": "unsupported-by-current-API; not scored as incorrect",
+        "premiseTruth": "unassessed",
+        "supportingDocuments": 4
+      },
+      "arm1MarkdownIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "stale",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "stale",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "arm2ExternalTypedIndex": {
+        "automaticAcceptance": false,
+        "automaticDeletionOrAcceptance": false,
+        "automaticPolicyOrPremiseRewrite": false,
+        "automaticProductInvalidation": false,
+        "automaticProductRewrite": false,
+        "citationStatus": "current",
+        "cycleIsNormativelyInvalid": false,
+        "cycleMembers": [],
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "diagnostics": [],
+        "duplicates": false,
+        "externalDependencyBindings": [
+          {
+            "source": "D-REQUEST",
+            "status": "current",
+            "targetId": "D-WINDOW"
+          },
+          {
+            "source": "D-WINDOW",
+            "status": "stale",
+            "targetId": "A-CALENDAR"
+          }
+        ],
+        "externalPremiseBinding": "stale",
+        "governedProductIds": [
+          "BR-REFUND-001",
+          "UC-REQUEST-REFUND"
+        ],
+        "premiseStatus": "active",
+        "premiseStatusVisible": "active",
+        "premiseStatuses": {
+          "A-CALENDAR": "active",
+          "D-AUDIT": "active",
+          "D-REQUEST": "active",
+          "D-WINDOW": "active"
+        },
+        "premiseTruth": "unassessed",
+        "productCitationFreshness": "current",
+        "proofOfSemanticImpact": false,
+        "proofOfSufficientContext": false,
+        "referenceIntegrity": "valid",
+        "seedEntityIds": [
+          "A-CALENDAR"
+        ],
+        "semanticCompleteness": "unassessed",
+        "semanticCorrespondence": "unassessed",
+        "terminates": true,
+        "unrelatedEntityIds": [
+          "D-AUDIT"
+        ]
+      },
+      "id": "E1-revised-premise",
+      "oracleOnlyAnnotations": {},
+      "parity": true,
+      "pass": true,
+      "registeredChecks": {
+        "automaticAcceptance": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "automaticProductInvalidation": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "automaticProductRewrite": {
+          "expected": false,
+          "observed": false,
+          "pass": true
+        },
+        "dependentEntityIds": {
+          "expected": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "observed": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "pass": true
+        },
+        "externalPremiseBinding": {
+          "expected": "stale",
+          "observed": "stale",
+          "pass": true
+        },
+        "governedProductIds": {
+          "expected": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "observed": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "pass": true
+        },
+        "premiseStatusVisible": {
+          "expected": "active",
+          "observed": "active",
+          "pass": true
+        },
+        "premiseTruth": {
+          "expected": "unassessed",
+          "observed": "unassessed",
+          "pass": true
+        },
+        "productCitationFreshness": {
+          "expected": "current",
+          "observed": "current",
+          "pass": true
+        }
+      }
+    }
+  ],
+  "semanticSha256": "bbced50726a1a37d078215c405a4789953532ee336c633d28db36efb5505ad30",
+  "sharedQueryAndValidationFunctions": true,
+  "tools": {
+    "cli": "0.26.1",
+    "node": "v22.22.1",
+    "python": "3.14.4"
+  }
+}

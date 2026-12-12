@@ -2,6 +2,8 @@
 
 Status: non-normative research, 2026-12-11. Tracks [A1](https://github.com/product-definition-as-code/spec/issues/162) and [A2](https://github.com/product-definition-as-code/spec/issues/163). No recommendation here changes a released contract.
 
+Version boundary: the native experiments below qualify **0.1.0**. The [2026-12-12 refresh](../experiments/scientific/ael-refresh/README.md) records official 0.2.0 fixes and a newly executed assumption/decision smoke. Older resolver/scope defects are retained as historical observations, not current 0.2.0 claims. The current hosted Workbench was not requalified by that smoke.
+
 ## Identity, sources and access
 
 The starting point was exactly [ael.sh](https://ael.sh/). Its own links identify [0xff-ai/ael](https://github.com/0xff-ai/ael), [0xff-ai/ael-examples](https://github.com/0xff-ai/ael-examples), [documentation](https://ael.sh/docs/) and hosted Workbenches for SQLite, Redis, Tokio, Preact and AEL itself. The website also links `0xff-ai/ael-evals`; that repository was inaccessible during this investigation. The [access/source ledger](../experiments/ael-cli/raw/source-access.json) preserves the official link graph, retrieval representations, snapshot hashes and exact access failure. No similarly named language or unrelated acronym was substituted.

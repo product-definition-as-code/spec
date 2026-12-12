@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "/home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/scientific/e1-assumptions/core-bridge.mjs",
+    "/home/juan/.cache/lighthouse/tmp/pdac-e1-df_b8jm7/E1-challenged",
+    "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+    "assess"
+  ],
+  "exit": 0,
+  "stderr": "",
+  "stdout": "{\n  \"canonicalDiagnostics\": [],\n  \"markdownCitationParseDiagnostics\": [],\n  \"markdownCitations\": [\n    {\n      \"id\": \"BR-REFUND-001\",\n      \"status\": \"current\",\n      \"diagnostics\": []\n    },\n    {\n      \"id\": \"QR-REFUND-AUDIT\",\n      \"status\": \"current\",\n      \"diagnostics\": []\n    },\n    {\n      \"id\": \"UC-REQUEST-REFUND\",\n      \"status\": \"current\",\n      \"diagnostics\": []\n    }\n  ],\n  \"typedCitations\": [\n    {\n      \"id\": \"BR-REFUND-001\",\n      \"status\": \"current\",\n      \"diagnostics\": []\n    },\n    {\n      \"id\": \"QR-REFUND-AUDIT\",\n      \"status\": \"current\",\n      \"diagnostics\": []\n    },\n    {\n      \"id\": \"UC-REQUEST-REFUND\",\n      \"status\": \"current\",\n      \"diagnostics\": []\n    }\n  ],\n  \"graphNodeCount\": 39\n}\n"
+}

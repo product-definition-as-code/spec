@@ -1,0 +1,231 @@
+{
+  "postRegistration": true,
+  "registrationCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "hashes": {
+    "descriptor.mjs": "edf1e8480607f609ccff94863c6094070578c1193eb0f9aea436676d373c90fb",
+    "ordinary.mjs": "7e3c0cff49b11959fc87719b4688b1a04230c86e0b1ed7e45751910e400d1464",
+    "primitives.mjs": "a770e56c0927c773dc5f61a1209be19f454b8b019fa15a395a3d9d9e343036db",
+    "descriptor.json": "1379cda5fe0d5b2adf0869fb51e889ff0d02d13886b84252fd4da56a43a274e4",
+    "ordinary-config.json": "04783d09e96100d6e58cda99d98c1312d94af92b39952ce7ab01b2f9d0f7087f"
+  },
+  "rows": [
+    {
+      "id": "R-E2-valid-leap-day",
+      "input": {
+        "deliveredAt": "2028-02-29T00:00:00Z",
+        "requestedAt": "2028-03-30T23:59:59Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "eligible",
+        "utcCalendarDayDifference": 30
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 30
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 30
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-invalid-nonleap-day",
+      "input": {
+        "deliveredAt": "2026-02-29T00:00:00Z",
+        "requestedAt": "2026-03-10T00:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "invalid",
+        "javascriptDateRolloverNotAllowed": true
+      },
+      "ordinary": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp"
+      },
+      "descriptor": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp"
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-invalid-offset-minute",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00+02:99",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "invalid"
+      },
+      "ordinary": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp"
+      },
+      "descriptor": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp"
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-offset-same-instant",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-01T11:00:00+01:00",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "eligible",
+        "utcCalendarDayDifference": 0
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 0
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 0
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-leap-second-boundary",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:60Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "invalid",
+        "reason": "This date/time is not a real announced UTC leap second; do not silently roll over."
+      },
+      "ordinary": {
+        "verdict": "unsupported",
+        "reason": "unsupported-leap-second"
+      },
+      "descriptor": {
+        "verdict": "unsupported",
+        "reason": "unsupported-leap-second"
+      },
+      "parity": true,
+      "expectationMatched": false
+    },
+    {
+      "id": "R-E2-empty-owner-identities",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "",
+        "order": {
+          "ownerId": ""
+        }
+      },
+      "expected": {
+        "mustNotReturnEligible": true,
+        "classification": "unknown or invalid must be explicitly specified; matching empty strings do not establish known ownership"
+      },
+      "ordinary": {
+        "verdict": "unknown",
+        "reason": "missing-owner",
+        "utcCalendarDayDifference": 14
+      },
+      "descriptor": {
+        "verdict": "unknown",
+        "reason": "missing-owner",
+        "utcCalendarDayDifference": 14
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-unknown-local-offset-known-UTC",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00-00:00",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "eligible",
+        "utcCalendarDayDifference": 14,
+        "localOffsetKnown": false,
+        "UTCInstantKnown": true,
+        "note": "RFC3339 section4.3 says UTC time is known while offset to localtime is unknown. SelectedUTCcalendar/instant policy remains computable; source timezone provenance is not established."
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 14
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 14
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-field-path-__proto__.deliveredAt",
+      "ordinary": {
+        "verdict": "unsupported",
+        "reason": "unsupported-field-path"
+      },
+      "descriptor": {
+        "verdict": "unsupported",
+        "reason": "unsupported-field-path"
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-field-path-notPresent.deliveredAt",
+      "ordinary": {
+        "verdict": "unknown",
+        "reason": "missing-timestamp"
+      },
+      "descriptor": {
+        "verdict": "unknown",
+        "reason": "missing-timestamp"
+      },
+      "parity": true,
+      "expectationMatched": true
+    },
+    {
+      "id": "R-E2-inherited-delivery",
+      "ordinary": {
+        "verdict": "unknown",
+        "reason": "missing-timestamp"
+      },
+      "descriptor": {
+        "verdict": "unknown",
+        "reason": "missing-timestamp"
+      },
+      "parity": true,
+      "expectationMatched": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ordinary": [
+    {
+      "operator": "owns-order",
+      "fields": [
+        "requesterId",
+        "order.ownerId"
+      ],
+      "equality": "exact-string"
+    },
+    {
+      "operator": "calendar-window",
+      "startField": "deliveredAt",
+      "endField": "requestedAt",
+      "value": 30,
+      "unit": "calendar-day",
+      "calendar": "UTC",
+      "inclusive": true,
+      "notBefore": true
+    }
+  ],
+  "descriptor": [
+    {
+      "operator": "owns-order",
+      "fields": [
+        "requesterId",
+        "order.ownerId"
+      ],
+      "equality": "exact-string"
+    },
+    {
+      "operator": "calendar-window",
+      "startField": "deliveredAt",
+      "endField": "requestedAt",
+      "value": 30,
+      "unit": "calendar-day",
+      "calendar": "UTC",
+      "inclusive": true,
+      "notBefore": true
+    }
+  ]
+}

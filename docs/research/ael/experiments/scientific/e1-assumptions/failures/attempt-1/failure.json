@@ -1,0 +1,9 @@
+{
+  "stage": "E1-chain first semantic comparison",
+  "exception": "AssertionError: Cited Markdown index and typed candidate disagree",
+  "cause": "Equivalent binding lists serialized in Markdown filename order versus typed declaration order. Result comparison did not sort this list.",
+  "sourceSha256": {
+    "run.py": "76efd1f784d3d1455d6908a9897834df8073f6eee8d8a5df17a8f601a8fe37b0",
+    "core-bridge.mjs": "c69f6f590e969388574c960ab07c67d80e488c0d5931d6ebf4b7ae7a4381d614"
+  }
+}

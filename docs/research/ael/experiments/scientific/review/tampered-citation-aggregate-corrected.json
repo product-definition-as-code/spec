@@ -1,0 +1,69 @@
+{
+  "postRegistration": true,
+  "sourceSha256": "9457646ddec3bf25ccd2820f738a4ecaf1561c76baa44a76016b2dea8f15f733",
+  "coreVerified": [
+    {
+      "id": "BR-REFUND-001",
+      "status": "tampered",
+      "diagnostics": [
+        "PRODUCT062"
+      ]
+    }
+  ],
+  "aggregate": {
+    "referenceIntegrity": "valid",
+    "diagnostics": [],
+    "cycleMembers": [],
+    "premiseStatuses": {
+      "A-CALENDAR": "active",
+      "D-AUDIT": "active",
+      "D-REQUEST": "active",
+      "D-WINDOW": "active"
+    },
+    "premiseStatus": "active",
+    "premiseStatusVisible": "active",
+    "premiseTruth": "unassessed",
+    "semanticCompleteness": "unassessed",
+    "semanticCorrespondence": "unassessed",
+    "citationStatus": "tampered",
+    "productCitationFreshness": "tampered",
+    "externalDependencyBindings": [
+      {
+        "source": "D-REQUEST",
+        "targetId": "D-WINDOW",
+        "status": "current"
+      },
+      {
+        "source": "D-WINDOW",
+        "targetId": "A-CALENDAR",
+        "status": "current"
+      }
+    ],
+    "externalPremiseBinding": "current",
+    "proofOfSemanticImpact": false,
+    "proofOfSufficientContext": false,
+    "automaticProductInvalidation": false,
+    "automaticDeletionOrAcceptance": false,
+    "automaticPolicyOrPremiseRewrite": false,
+    "automaticAcceptance": false,
+    "automaticProductRewrite": false,
+    "cycleIsNormativelyInvalid": false,
+    "terminates": true,
+    "duplicates": false,
+    "seedEntityIds": [
+      "A-CALENDAR"
+    ],
+    "dependentEntityIds": [
+      "D-REQUEST",
+      "D-WINDOW"
+    ],
+    "governedProductIds": [
+      "BR-REFUND-001",
+      "UC-REQUEST-REFUND"
+    ],
+    "unrelatedEntityIds": [
+      "D-AUDIT"
+    ]
+  },
+  "coreStatusPreserved": true
+}

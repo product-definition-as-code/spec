@@ -1,0 +1,9 @@
+{
+  "stage": "post-registration adversarial marker-block citation",
+  "exception": "Actual core tampered/PRODUCT062 was incorrectly aggregated current by E1 adapter.",
+  "cause": "Freshness reducer handled unresolved and stale but defaulted other statuses to current. Registered cases use payload/inline citations, so 12/12 still passed.",
+  "sourceSha256": {
+    "run.py": "6f1b709da5a2689de736a673fa703fcb97426dc12adcbd9de3eb0a3853b7d34c",
+    "core-bridge.mjs": "c69f6f590e969388574c960ab07c67d80e488c0d5931d6ebf4b7ae7a4381d614"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "postRegistration": true,
+  "purpose": "Fresh release qualification; not a replay of earlier native results",
+  "nativePackage": "@0xff-ai/ael-linux-x64-gnu@0.2.0",
+  "metadata": {
+    "version": "0.2.0",
+    "dist": {
+      "shasum": "3209b6f6efd79dc9d788ee08fbb7a360d3fc66bf",
+      "tarball": "https://registry.npmjs.org/@0xff-ai/ael-linux-x64-gnu/-/ael-linux-x64-gnu-0.2.0.tgz",
+      "fileCount": 4,
+      "integrity": "sha512-+XWkGNgAAnDOlo8Jd4AgGxCyWxXZViqCyO68Pi99o8aAtxCR9i9zOO/+Vrc6lRxS765W/h815EynVv11RqZ4gg==",
+      "signatures": [
+        {
+          "sig": "MEQCIEX8R5HG+wXOaf7xTyF8YfSKoLTmjyY80fsa8YSI0LgxAiA+GHL8hUWy0xGmC/m91eJCAKbYw+SGXxGGod2Hnxs03A==",
+          "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+        },
+        {
+          "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+          "sig": "MEUCIFiiK10xwRGOUo2LHikEIHJ26JtPMI+ukD/kO5WOgOBYAiEAgztszr+ct7qVJKiHyPCjqvIpDq/0WY6zCUIpvHDBMA8="
+        }
+      ],
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@0xff-ai%2fael-linux-x64-gnu@0.2.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 46884164
+    },
+    "gitHead": "35b44825e80e4780a3f8f4cdb07541c476c47593",
+    "license": "Apache-2.0"
+  },
+  "tarballSha256": "7684480336d23b3957e7ea32fb0d4d6df4a391e8e87348e3c0d2fe1134c7dc4d",
+  "binarySha256": "ff46000f92a5188876b5d4d02f449a98fd42a89a87098cfb3cbc1aa3c8c669f8",
+  "version": "ael 0.2.0",
+  "licenseSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "attestationSignatureIndependentlyVerified": false
+}

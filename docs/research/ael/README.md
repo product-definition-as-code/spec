@@ -4,9 +4,15 @@ Non-normative research started 2026-12-11. [Initiative #159](https://github.com/
 
 Initial evidence delivered in [merged PR #168](https://github.com/product-definition-as-code/spec/pull/168), with all repository CI checks passing. Initial A1/A2/B1/B2/C1/C2/D1/D2 slices are complete; the broader research questions remain tracked in the epics.
 
+## Scientific follow-up — 2026-12-12
+
+**Completed:** [registered protocol14](reports/14-scientific-protocol.md), [assumptions/decisions experiment15](reports/15-assumptions-results.md), [executable interpretation experiment16](reports/16-metamodel-results.md), [independent adverse review17](reports/17-scientific-review.md) and [decision synthesis18](reports/18-scientific-synthesis.md). Cited Markdown plus a simple index matches typed premise records; ordinary configuration/functions matches the descriptor. Neither experiment demonstrates a need to change PDaC. Wrong but fresh associations remain possible. A supplementary [qualified AEL0.2.0 smoke](experiments/scientific/ael-refresh/README.md) verifies its actual assumption/decision interaction.
+
+**Pending:** observed human usefulness, real-team authoring/maintenance and broader domain comparisons. Explorer evaluation remains independent in ProductShape. **Not implemented:** production premise indexing, a new product language/metamodel, or a normative extension. These results are engineering comparisons, not proof of human benefit. [PR175](https://github.com/product-definition-as-code/spec/pull/175), research children [172](https://github.com/product-definition-as-code/spec/issues/172), [173](https://github.com/product-definition-as-code/spec/issues/173), [174](https://github.com/product-definition-as-code/spec/issues/174).
+
 ## Owner clarification: current direction
 
-Read [the updated recommendation](reports/10-direction.md): prioritize a cleaner **ProductShape** Explorer, apply the current writing skills to concrete clarity problems, and investigate relational/formal semantics without selecting a new PDaC version. The current Explorer works well; visual polish is independent of new lifecycle functionality.
+Read [the updated recommendation](reports/10-direction.md) with the [scientific follow-up](reports/18-scientific-synthesis.md): a cleaner **ProductShape** Explorer is an independent product direction, current writing skills address concrete clarity problems, and relational/formal semantics have been tested without selecting a new PDaC version. The current Explorer works well; visual polish is independent of new lifecycle functionality or methodological research.
 
 Compare the same compiled model in the [visual gallery](experiments/explorer-clean/index.html) and [working variant](experiments/explorer-clean/variant.html). [Report11](reports/11-visual-cleanup.md) records unchanged data/JS and actual browser checks. [Report12](reports/12-relational-language.md) tests three real refund questions; [independent review13](reports/13-direction-review.md) challenges the interpretation. The collaboration draft is unsent. Research work: [ProductShape339](https://github.com/juangcarmona/productshape/issues/339), [spec170](https://github.com/product-definition-as-code/spec/issues/170), wording proposal338.
 
@@ -25,7 +31,7 @@ Source pins and access limitations are in [sources.json](sources.json). Issue id
 
 ## Initial findings
 
-**AEL's additional mechanical value is implementation grounding.** Its typed KCL entities, source bindings, contracts and deterministic checks connect intent/architecture/behavior/reasoning with declared source structure. It does not execute bound tests or prove prose. The isolated experiment preserves passing and failing cases, including limitations involving body edits, workspace aliases and changes that weaken checked scope. The report distinguishes shipped behavior from proposed upstream fixes.
+**AEL's additional mechanical value is implementation grounding.** Its typed KCL entities, source bindings, contracts and deterministic checks connect intent/architecture/behavior/reasoning with declared source structure. It does not execute bound tests or prove prose. The original 0.1.0 experiment preserves passing and failing cases, including body-edit, workspace-alias and checked-scope limitations. The [0.2.0 refresh](experiments/scientific/ael-refresh/README.md) records published fixes without attributing old defect observations to the new release; only its assumption smoke was executed anew.
 
 **The strongest immediate PDaC opportunities are tooling and visual comprehension.** ProductShape already has cited context, typed relationships, safe change application, citation freshness and external evidence. Its core retains structured lifecycle semantics, but generic graph/inspect/context projections omit fields needed for a lifecycle-specific view. A disposable projection demonstrates that existing validated data can support one without a normative extension.
 

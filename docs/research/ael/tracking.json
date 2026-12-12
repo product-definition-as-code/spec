@@ -207,6 +207,21 @@
       "parent": "https://github.com/product-definition-as-code/spec/issues/161",
       "child": "https://github.com/product-definition-as-code/spec/issues/170",
       "id": 6944366622
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/170",
+      "child": "https://github.com/product-definition-as-code/spec/issues/172",
+      "id": 6945831746
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/170",
+      "child": "https://github.com/product-definition-as-code/spec/issues/173",
+      "id": 6945831746
+    },
+    {
+      "parent": "https://github.com/product-definition-as-code/spec/issues/170",
+      "child": "https://github.com/product-definition-as-code/spec/issues/174",
+      "id": 6945831746
     }
   ],
   "dependencies": [
@@ -233,6 +248,14 @@
     [
       "C3",
       "C2"
+    ],
+    [
+      "E3",
+      "E1"
+    ],
+    [
+      "E3",
+      "E2"
     ]
   ],
   "synthesisInputs": [
@@ -307,6 +330,29 @@
       "id": 6945831746,
       "url": "https://github.com/product-definition-as-code/spec/issues/170",
       "purpose": "Relational expressiveness and minimal product metamodel"
+    }
+  ],
+  "scientificResearch": [
+    {
+      "key": "E1",
+      "repo": "product-definition-as-code/spec",
+      "number": 172,
+      "id": 6969842615,
+      "url": "https://github.com/product-definition-as-code/spec/issues/172"
+    },
+    {
+      "key": "E2",
+      "repo": "product-definition-as-code/spec",
+      "number": 173,
+      "id": 6969842917,
+      "url": "https://github.com/product-definition-as-code/spec/issues/173"
+    },
+    {
+      "key": "E3",
+      "repo": "product-definition-as-code/spec",
+      "number": 174,
+      "id": 6969843207,
+      "url": "https://github.com/product-definition-as-code/spec/issues/174"
     }
   ]
 }

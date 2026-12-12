@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12T19:42:51.605Z",
+  "command": [
+    "/usr/bin/node",
+    "/home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/scientific/e2-metamodel/run.mjs",
+    "--output",
+    "docs/research/ael/experiments/scientific/review/replay-e2",
+    "--core",
+    "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js"
+  ],
+  "node": "v22.22.1",
+  "coreEntry": "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js",
+  "corePackage": {
+    "name": "@prodshape/core",
+    "version": "0.28.0"
+  },
+  "coreEntrySha256": "06c0a184da1c8aa71759b45e1a59bd9d18c06e05a9b55e9b631c1cbee48571ca",
+  "registeredCasesSha256": "9a5eba6f10c7536e99e13b177a467720cae221cc189ab03ae5e165d87f42e9eb",
+  "codeHashes": {
+    "primitives.mjs": "a770e56c0927c773dc5f61a1209be19f454b8b019fa15a395a3d9d9e343036db",
+    "ordinary.mjs": "7e3c0cff49b11959fc87719b4688b1a04230c86e0b1ed7e45751910e400d1464",
+    "descriptor.mjs": "edf1e8480607f609ccff94863c6094070578c1193eb0f9aea436676d373c90fb",
+    "ordinary-config.json": "04783d09e96100d6e58cda99d98c1312d94af92b39952ce7ab01b2f9d0f7087f",
+    "descriptor.json": "1379cda5fe0d5b2adf0869fb51e889ff0d02d13886b84252fd4da56a43a274e4",
+    "run.mjs": "6041273450c24da4dc44d8b6ac58b1e4fd232b5b0dc4e24b954f6b3233a72d89"
+  },
+  "semanticResultsSha256": "0b049d6f91e153d5df375aec707aecc7eb0e5c89f125ad874ecd48bab1dbc92f",
+  "registeredRefundCases": 13,
+  "registeredSelectedReferenceMatches": 12,
+  "registeredKnownCounterfactuals": 1,
+  "registeredLifecycleCases": 3,
+  "postRegistrationSupplementCases": 4
+}

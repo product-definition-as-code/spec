@@ -1,0 +1,625 @@
+{
+  "status": "registered-pending-commit",
+  "created": "2026-12-12",
+  "independence": "Reviewer-authored expected cases before experimental implementation. Shared host and visible sources: role-separated, not blind or an independent human-expert evaluation.",
+  "sources": {
+    "shopRevision": "73206cd3f530ead361e73221e17f50f5126f1cce",
+    "shopSerialization": "v1alpha1",
+    "shopSource": "ProductShape examples/shop",
+    "lifecycleSource": "existing copied LC-A v1alpha2 conformance fixture; draft; OPEN/FINISH/DONE",
+    "pdacMethodComparison": "0.3.0/v1alpha2",
+    "normativeEdits": false
+  },
+  "comparisonContract": {
+    "E1": [
+      "current ProductShape context/citations and parsed canonical bodies",
+      "same facts as cited Markdown plus simple dependency index",
+      "external typed assumptions/decisions with same queries and validation"
+    ],
+    "E2": [
+      "current ProductShape SchemaRegistry/describeKind/relationshipSpecs and LC validation",
+      "one central config plus ordinary named functions generating evaluation/query/docs",
+      "one experimental reusable descriptor generating those same outputs"
+    ],
+    "notBenefitEvidence": [
+      "passing equivalence",
+      "line counts or file counts alone",
+      "number of generated outputs",
+      "typing alone",
+      "matching citations or current hashes",
+      "agent preference"
+    ],
+    "reportSeparately": [
+      "representability",
+      "structural checks",
+      "selected-policy behavior",
+      "authored dependency closure",
+      "citation freshness",
+      "semantic association adequacy",
+      "unknowns",
+      "maintenance mechanics",
+      "observed human value"
+    ]
+  },
+  "E1": {
+    "baseEntities": [
+      {
+        "id": "A-CALENDAR",
+        "kind": "assumption",
+        "status": "active",
+        "statement": "Delivery and request events expose trustworthy UTC-normalizable timestamps.",
+        "dependsOn": [],
+        "governs": []
+      },
+      {
+        "id": "D-WINDOW",
+        "kind": "decision",
+        "status": "active",
+        "statement": "Interpret the cited refund eligibility window using the selected UTC calendar policy.",
+        "dependsOn": [
+          "A-CALENDAR"
+        ],
+        "governs": [
+          "BR-REFUND-001"
+        ]
+      },
+      {
+        "id": "D-REQUEST",
+        "kind": "decision",
+        "status": "active",
+        "statement": "Review refund request handling when the selected window interpretation changes.",
+        "dependsOn": [
+          "D-WINDOW"
+        ],
+        "governs": [
+          "UC-REQUEST-REFUND"
+        ]
+      },
+      {
+        "id": "D-AUDIT",
+        "kind": "decision",
+        "status": "active",
+        "statement": "Retain a refund audit trail independently of the selected window interpretation.",
+        "dependsOn": [],
+        "governs": [
+          "QR-REFUND-AUDIT"
+        ]
+      }
+    ],
+    "orientation": "dependsOn points from dependent to premise. Review seeds traverse reverse dependency closure; context traverses upstream dependencies. IDs returned sorted and unique; seed IDs are separate from dependent IDs.",
+    "cases": [
+      {
+        "id": "E1-chain",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "expected": {
+          "dependentEntityIds": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "unrelatedEntityIds": [
+            "D-AUDIT"
+          ],
+          "proofOfSemanticImpact": false
+        }
+      },
+      {
+        "id": "E1-context",
+        "operation": "context",
+        "target": "D-REQUEST",
+        "expected": {
+          "contextEntityIds": [
+            "A-CALENDAR",
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "proofOfSufficientContext": false
+        }
+      },
+      {
+        "id": "E1-challenged",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "A-CALENDAR.status": "challenged"
+        },
+        "expected": {
+          "dependentEntityIds": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "premiseStatusVisible": "challenged",
+          "premiseTruth": "unassessed",
+          "automaticProductInvalidation": false
+        }
+      },
+      {
+        "id": "E1-retracted",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "A-CALENDAR.status": "retracted"
+        },
+        "expected": {
+          "dependentEntityIds": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "premiseStatusVisible": "retracted",
+          "automaticDeletionOrAcceptance": false
+        }
+      },
+      {
+        "id": "E1-cycle",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "D-WINDOW.dependsOn": [
+            "A-CALENDAR",
+            "D-REQUEST"
+          ]
+        },
+        "expected": {
+          "dependentEntityIds": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "cycleMembers": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "terminates": true,
+          "duplicates": false,
+          "cycleIsNormativelyInvalid": false
+        }
+      },
+      {
+        "id": "E1-diamond",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "D-AUDIT.dependsOn": [
+            "A-CALENDAR"
+          ],
+          "D-REQUEST.dependsOn": [
+            "D-WINDOW",
+            "D-AUDIT"
+          ]
+        },
+        "expected": {
+          "dependentEntityIds": [
+            "D-AUDIT",
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001",
+            "QR-REFUND-AUDIT",
+            "UC-REQUEST-REFUND"
+          ],
+          "duplicates": false
+        }
+      },
+      {
+        "id": "E1-missing-target",
+        "operation": "validate",
+        "replaceFields": {
+          "D-REQUEST.dependsOn": [
+            "D-ABSENT"
+          ]
+        },
+        "expected": {
+          "referenceIntegrity": "unresolved",
+          "semanticCompleteness": "unassessed"
+        }
+      },
+      {
+        "id": "E1-wrong-reference-family",
+        "operation": "validate",
+        "replaceFields": {
+          "D-REQUEST.dependsOn": [
+            "BR-REFUND-001"
+          ]
+        },
+        "expected": {
+          "referenceIntegrity": "invalid-supporting-entity-reference",
+          "note": "The target is a real PDaC artifact but not an external assumption/decision entity."
+        }
+      },
+      {
+        "id": "E1-omitted-edge",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "D-REQUEST.dependsOn": []
+        },
+        "expected": {
+          "dependentEntityIds": [
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001"
+          ],
+          "referenceIntegrity": "valid",
+          "semanticCompleteness": "unassessed",
+          "knownOmittedReviewCandidate": "UC-REQUEST-REFUND",
+          "note": "No deterministic claim may identify the missing authored edge solely from this graph."
+        }
+      },
+      {
+        "id": "E1-wrong-but-fresh-association",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "D-WINDOW.governs": [
+            "BR-PAYMENT"
+          ]
+        },
+        "freshCitationTarget": "BR-PAYMENT",
+        "intendedRole": "Locate the rule specifying refund eligibility timing.",
+        "expected": {
+          "dependentEntityIds": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-PAYMENT",
+            "UC-REQUEST-REFUND"
+          ],
+          "citationStatus": "current",
+          "referenceIntegrity": "valid",
+          "semanticCorrespondence": "unassessed",
+          "knownPurposeMismatch": true
+        }
+      },
+      {
+        "id": "E1-citation-stale-is-not-truth",
+        "operation": "validate",
+        "mutateProductText": {
+          "id": "BR-REFUND-001",
+          "replace": [
+            "30 days",
+            "14 days"
+          ]
+        },
+        "retainOriginalCitation": true,
+        "expected": {
+          "citationStatus": "stale",
+          "premiseStatus": "active",
+          "premiseTruth": "unassessed",
+          "automaticPolicyOrPremiseRewrite": false
+        }
+      },
+      {
+        "id": "E1-revised-premise",
+        "operation": "review",
+        "seeds": [
+          "A-CALENDAR"
+        ],
+        "replaceFields": {
+          "A-CALENDAR.statement": "Delivery and request timestamps identify record-ingestion instants, not event instants."
+        },
+        "externalRevisionEvent": {
+          "entityId": "A-CALENDAR",
+          "priorContentBindingRetainedBy": [
+            "D-WINDOW"
+          ],
+          "statusRemains": "active",
+          "bindingCarrier": "research-only external dependency binding {targetId, contentSha256}; SHA256 over UTF-8 bytes of the exact premise statement, with no Unicode or whitespace normalization; separate from PDaC product citations; identical facts in cited Markdown and typed arms"
+        },
+        "expected": {
+          "dependentEntityIds": [
+            "D-REQUEST",
+            "D-WINDOW"
+          ],
+          "governedProductIds": [
+            "BR-REFUND-001",
+            "UC-REQUEST-REFUND"
+          ],
+          "premiseStatusVisible": "active",
+          "externalPremiseBinding": "stale",
+          "productCitationFreshness": "current",
+          "premiseTruth": "unassessed",
+          "automaticProductInvalidation": false,
+          "automaticAcceptance": false,
+          "automaticProductRewrite": false
+        }
+      }
+    ],
+    "authority": "External experimental assumption/decision records and statuses are selected research semantics, not native AEL status vocabulary or normative PDaC additions."
+  },
+  "E2": {
+    "selectedExperimentalPolicy": {
+      "windowDays": 30,
+      "calendar": "UTC Gregorian calendar dates",
+      "bounds": "inclusive calendar-day delta0..30",
+      "notBefore": "requested instant >= delivered instant, separately checked",
+      "ownership": "requesterId exactly equals order.ownerId",
+      "timestampDomain": "valid RFC3339 timestamps carrying Z or numeric offset; reject impossible dates rather than normalize them",
+      "unknowns": "absent policy or owner remains unknown; malformed timestamp is invalid; neither is an eligible verdict",
+      "authority": "Chosen solely for this experiment; not asserted as accepted Shop or owner intent."
+    },
+    "cases": [
+      {
+        "id": "E2-owner-inside",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "eligible"
+        }
+      },
+      {
+        "id": "E2-nonowner",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00Z",
+          "requesterId": "customer-2",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "ineligible",
+          "reason": "ownership"
+        }
+      },
+      {
+        "id": "E2-before-delivery",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-02-28T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "ineligible",
+          "reason": "before-delivery"
+        }
+      },
+      {
+        "id": "E2-same-day-before-instant",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-01T09:59:59Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "ineligible",
+          "reason": "before-delivery"
+        }
+      },
+      {
+        "id": "E2-at-delivery",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-01T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "eligible"
+        }
+      },
+      {
+        "id": "E2-calendar-not-duration",
+        "input": {
+          "deliveredAt": "2026-03-01T00:00:00Z",
+          "requestedAt": "2026-03-31T23:59:59Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "eligible",
+          "utcCalendarDayDifference": 30,
+          "note": "An elapsed-720-hour comparator is deliberately wrong for this selected policy."
+        }
+      },
+      {
+        "id": "E2-31st-date",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-04-01T00:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "ineligible",
+          "utcCalendarDayDifference": 31
+        }
+      },
+      {
+        "id": "E2-offset-normalization",
+        "input": {
+          "deliveredAt": "2026-03-01T23:30:00-02:00",
+          "requestedAt": "2026-04-01T00:30:00+02:00",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "eligible",
+          "utcCalendarDayDifference": 29,
+          "note": "Local written dates differ by31; normalize instants before taking UTC dates."
+        }
+      },
+      {
+        "id": "E2-unknown-owner",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {}
+        },
+        "expected": {
+          "verdict": "unknown",
+          "reason": "missing-owner"
+        }
+      },
+      {
+        "id": "E2-invalid-instant",
+        "input": {
+          "deliveredAt": "2026-02-30T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "invalid",
+          "reason": "invalid-timestamp",
+          "note": "Native Date rollover must not silently make this a valid March date."
+        }
+      },
+      {
+        "id": "E2-unspecified-offset",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "invalid",
+          "reason": "offset-required",
+          "note": "The host timezone cannot supply missing policy."
+        }
+      },
+      {
+        "id": "E2-unknown-policy",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          }
+        },
+        "expected": {
+          "verdict": "unknown",
+          "reason": "missing-policy"
+        },
+        "policyOverride": null
+      },
+      {
+        "id": "E2-wrong-clock-origin-but-fresh",
+        "input": {
+          "deliveredAt": "2026-03-01T10:00:00Z",
+          "requestedAt": "2026-03-15T10:00:00Z",
+          "requesterId": "customer-1",
+          "order": {
+            "ownerId": "customer-1"
+          },
+          "paidAt": "2026-02-01T10:00:00Z"
+        },
+        "expected": {
+          "verdict": "eligible",
+          "freshCitationTarget": "BR-REFUND-001",
+          "referenceIntegrity": "valid",
+          "semanticCorrespondence": "unassessed",
+          "knownCounterfactualVerdict": "ineligible",
+          "note": "The selected reference remains delivery-based. A payment-based descriptor can validate structurally yet compute another answer; do not score it as a valid equivalent interpretation."
+        },
+        "descriptorOverride": {
+          "startField": "paidAt"
+        },
+        "interpretation": "The reference-policy expected verdict remains delivery-based eligible. Both config/function and descriptor engines may produce the payment-based counterfactual ineligible when explicitly overridden; that equivalence does not establish correct source association."
+      }
+    ]
+  },
+  "lifecycleCases": [
+    {
+      "id": "LC-authored-transition",
+      "input": {
+        "lifecycle": "LC-A",
+        "from": "OPEN",
+        "transition": "FINISH"
+      },
+      "expected": {
+        "targetState": "DONE",
+        "initiatedBy": [
+          "ACT-A"
+        ],
+        "governedBy": [
+          "BR-A"
+        ],
+        "realizedBy": [
+          "UC-A"
+        ],
+        "runtimePermissionEstablished": false
+      }
+    },
+    {
+      "id": "LC-terminal-source",
+      "mutate": {
+        "transitions[FINISH].from": [
+          "DONE"
+        ]
+      },
+      "expected": {
+        "existingCoreDiagnostic": "PRODUCT013",
+        "classification": "existing-PDaC-structural-rule"
+      }
+    },
+    {
+      "id": "LC-unknown-endpoint",
+      "mutate": {
+        "transitions[FINISH].to": "ABSENT"
+      },
+      "expected": {
+        "existingCoreDiagnostic": "PRODUCT011",
+        "classification": "existing-PDaC-structural-rule"
+      }
+    }
+  ]
+}

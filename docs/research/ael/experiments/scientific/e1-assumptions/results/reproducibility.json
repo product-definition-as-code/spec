@@ -1,0 +1,17 @@
+{
+  "codeSha256": {
+    "citation-regression.mjs": "29be9836a114b8f99f3b2e9c29392fe692789217b787a31b3da32e627ed191cb",
+    "core-bridge.mjs": "c69f6f590e969388574c960ab07c67d80e488c0d5931d6ebf4b7ae7a4381d614",
+    "post-registration.py": "15c3a2c1a686aaf298307cf00eb8a73f65ad128837b13f97f05936222ca401dc",
+    "run.py": "9457646ddec3bf25ccd2820f738a4ecaf1561c76baa44a76016b2dea8f15f733"
+  },
+  "finalRegisteredRepeatByteIdentical": true,
+  "mechanicalObservationsFromIdenticalInputSerialization": true,
+  "nativePackagePathsAreHostSpecific": true,
+  "postRegistrationRegressionSha256": "0c3bfaf8cb4ec6454633170f152382a0cc55e0592608dc29a4991ea3af54d6f0",
+  "protocolCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "referenceCaseSha256": "9a5eba6f10c7536e99e13b177a467720cae221cc189ab03ae5e165d87f42e9eb",
+  "registeredResultsSha256": "b33a14cd7deecf6c0c59b77af548e5ae8fdd0f7ffc2b99b403e51df23cda1979",
+  "reviewBeforeFixSource": "failures/attempt-2/",
+  "semanticSha256": "bbced50726a1a37d078215c405a4789953532ee336c633d28db36efb5505ad30"
+}
