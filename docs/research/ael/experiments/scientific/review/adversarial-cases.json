@@ -1,0 +1,187 @@
+{
+  "registrationCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "created": "2026-12-12",
+  "status": "post-registration supplementary expectations; initial independent runs recorded separately",
+  "independence": "Reviewer role, visible shared sources, not blind or human-expert evaluation.",
+  "E1": [
+    {
+      "id": "R-E1-cycle-through-seed",
+      "change": "A-CALENDAR.dependsOn=[D-REQUEST], creating A\u2192D-REQUEST\u2192D-WINDOW\u2192A",
+      "query": "review A-CALENDAR",
+      "expected": {
+        "dependentEntityIds": [
+          "D-REQUEST",
+          "D-WINDOW"
+        ],
+        "seedExcludedFromDependentIds": true,
+        "terminates": true,
+        "cycleReported": true,
+        "automaticProductInvalidation": false
+      }
+    },
+    {
+      "id": "R-E1-duplicate-entity-id",
+      "change": "Append second record with id D-WINDOW but a conflicting statement",
+      "expected": {
+        "representationRejectedOrExplicitDuplicateDiagnostic": true,
+        "silentLastWriteWinsAllowed": false
+      }
+    },
+    {
+      "id": "R-E1-exact-premise-whitespace",
+      "change": "Append one ASCII space to A-CALENDAR statement while retaining D-WINDOW prior premise binding",
+      "expected": {
+        "externalPremiseBinding": "stale",
+        "productCitationFreshness": "current",
+        "premiseTruth": "unassessed",
+        "automaticInvalidation": false
+      }
+    },
+    {
+      "id": "R-E1-unicode-normalization",
+      "change": "Compare exact UTF-8 premise statement containing U+00E9 with otherwise identical e+U+0301 while retaining prior binding",
+      "expected": {
+        "externalPremiseBinding": "stale",
+        "normalizationAllowed": false,
+        "semanticDifferenceEstablished": false
+      }
+    },
+    {
+      "id": "R-E1-existing-but-omitted-governs",
+      "change": "Remove D-REQUEST.governs entry while retaining all valid references and dependencies",
+      "expected": {
+        "structurallyValid": true,
+        "semanticCompleteness": "unassessed",
+        "missingUCNotInferableFromRemainingGraphAlone": true
+      }
+    },
+    {
+      "id": "R-E1-unused-stale-binding",
+      "change": "Leave a stale binding to A-CALENDAR on D-REQUEST but remove that corresponding dependsOn edge",
+      "expected": {
+        "orphanBindingReportedOrRejected": true,
+        "bindingNotCountedAsDependencyUnlessDocumented": true
+      }
+    }
+  ],
+  "E2": [
+    {
+      "id": "R-E2-valid-leap-day",
+      "event": {
+        "deliveredAt": "2028-02-29T00:00:00Z",
+        "requestedAt": "2028-03-30T23:59:59Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "eligible",
+        "utcCalendarDayDifference": 30
+      }
+    },
+    {
+      "id": "R-E2-invalid-nonleap-day",
+      "event": {
+        "deliveredAt": "2026-02-29T00:00:00Z",
+        "requestedAt": "2026-03-10T00:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "invalid",
+        "javascriptDateRolloverNotAllowed": true
+      }
+    },
+    {
+      "id": "R-E2-invalid-offset-minute",
+      "event": {
+        "deliveredAt": "2026-03-01T10:00:00+02:99",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "invalid"
+      }
+    },
+    {
+      "id": "R-E2-offset-same-instant",
+      "event": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-01T11:00:00+01:00",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "eligible",
+        "utcCalendarDayDifference": 0
+      }
+    },
+    {
+      "id": "R-E2-leap-second-boundary",
+      "event": {
+        "deliveredAt": "2026-03-01T10:00:60Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "invalid",
+        "reason": "This date/time is not a real announced UTC leap second; do not silently roll over."
+      }
+    },
+    {
+      "id": "R-E2-empty-owner-identities",
+      "event": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "",
+        "order": {
+          "ownerId": ""
+        }
+      },
+      "expected": {
+        "mustNotReturnEligible": true,
+        "classification": "unknown or invalid must be explicitly specified; matching empty strings do not establish known ownership"
+      }
+    },
+    {
+      "id": "R-E2-prototype-field-access",
+      "change": "Override startField to __proto__.deliveredAt or a missing nested path",
+      "expected": {
+        "noPrototypeTraversal": true,
+        "status": "invalid or unknown according to explicit input/descriptor contract",
+        "noEligibilityFromInheritedValues": true
+      }
+    },
+    {
+      "id": "R-E2-unknown-local-offset-known-UTC",
+      "event": {
+        "deliveredAt": "2026-03-01T10:00:00-00:00",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "expected": {
+        "status": "eligible",
+        "utcCalendarDayDifference": 14,
+        "localOffsetKnown": false,
+        "UTCInstantKnown": true,
+        "note": "RFC3339 section4.3 says UTC time is known while offset to localtime is unknown. SelectedUTCcalendar/instant policy remains computable; source timezone provenance is not established."
+      },
+      "primarySource": "https://www.rfc-editor.org/rfc/rfc3339.html#section-4.3"
+    }
+  ],
+  "interpretation": "Extra cases can expose input-domain limits or unsupported semantics; results must not retroactively alter the frozen oracle. If the declared contract deliberately excludes a case, report that scope boundary rather than silently broadening acceptance."
+}

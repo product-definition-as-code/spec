@@ -1,0 +1,33 @@
+{
+  "inspectionDate": "2026-12-12",
+  "sourceRepository": "https://github.com/0xff-ai/ael",
+  "sourceRevision": "c230c4346063c68baf0f4cee3f8fd1d8e255ac48",
+  "registrationCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "execution": false,
+  "files": {
+    "ontology/ael/reasoning.k": {
+      "sha256": "a931b3c470938f22a6fd817ac897b5f5ae84ea8463e96e6c0c84ba191d027725"
+    },
+    "ontology/ael/intent.k": {
+      "sha256": "1bd449f59f608719306f5d36a85d1fdf886d1db86805d992e858b647e7db5935"
+    },
+    "crates/ael-model/src/change.rs": {
+      "sha256": "3e3803bfcab45be30f6b5fdf92a9fdfaa20e775e970b01be1918c2090ef54b21"
+    },
+    "crates/ael-engine/guides/authoring.md": {
+      "sha256": "2a5af56c474e6109973e713cb26a9dfa2888bbfc6b6d5558832dacd89fe0e196"
+    }
+  },
+  "findings": {
+    "assumptionStatus": [
+      "active",
+      "challenged"
+    ],
+    "decisionAssumes": "AssumptionRef[]",
+    "decisionMotivatedBy": "Ref[] generic; comments name Requirement/Constraint/Invariant/Tradeoff",
+    "decisionHistory": "Active choices only; edit/delete when reversed, Git owns history",
+    "challengedAssumption": "active Change motivated_by required by lint; no premise-truth adjudication",
+    "experimentRetractionStatus": "external selected semantics, not native AEL enum",
+    "experimentDecisionChain": "external selected generic dependsOn, not a verbatim assumes field"
+  }
+}

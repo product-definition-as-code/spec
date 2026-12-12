@@ -1,0 +1,20 @@
+{
+  "baseDefinitions": 4,
+  "baseDependencyDeclarations": 2,
+  "baseGovernedProductDeclarations": 3,
+  "observationScope": "serializer-produced authored research inputs; no human editing or productivity measurement",
+  "repeatResultsByteIdentical": true,
+  "revisedPremiseMarkdownFilesChanged": [
+    "A-CALENDAR.md"
+  ],
+  "revisedPremiseTypedChangedFields": [
+    {
+      "fields": [
+        "statement"
+      ],
+      "id": "A-CALENDAR"
+    }
+  ],
+  "revisedPremiseTypedFilesChanged": 1,
+  "semanticSha256": "bbced50726a1a37d078215c405a4789953532ee336c633d28db36efb5505ad30"
+}

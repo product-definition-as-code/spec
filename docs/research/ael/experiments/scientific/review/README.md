@@ -1,6 +1,6 @@
 # Independent reference cases and review
 
-Status: registered, pending the registration commit. Expected cases reviewed against protocol 14 before experimental implementation. Do not treat this directory as a completed experiment.
+Status: engineering review completed. Registration commit `6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758` freezes protocol 14 and `reference-cases.json`; the reference file remains unchanged. Supplemental cases and correction receipts are post-registration.
 
 `reference-cases.json` records expected cases authored by the review role before implementation. The experiment authors can read them and share this host, so this is a role-separated review, not a blind study or independent human-expert evaluation. Concrete cases use the pinned public Shop model and the existing copied lifecycle conformance model; experimental policy choices do not establish the model owner's intent.
 
@@ -14,3 +14,21 @@ Status: registered, pending the registration commit. Expected cases reviewed aga
 6. Passing equivalence is necessary for the selected comparison, not evidence of novelty or user value. Counts of generated outputs, changed files, lines or dependencies do not demonstrate comprehension, usability or maintenance benefit. Preserve negative results and distinguish measured mechanics from hypotheses.
 
 No new normative carriers, product APIs, production features, research platform or external services are introduced by this review.
+
+## Results and reproduction
+
+See [report 17](../../../reports/17-scientific-review.md), [initial receipt](replay-receipt.json) and [final receipt](final-replay-receipt.json). The registered E1 semantic hash remains `bbced50726a1a37d078215c405a4789953532ee336c633d28db36efb5505ad30`; E2 remains `0b049d6f91e153d5df375aec707aecc7eb0e5c89f125ad874ecd48bab1dbc92f`. Case counts are engineering coverage, not samples or evidence of user benefit.
+
+From the spec research checkout, choose fresh output directories to retain prior receipts:
+
+```bash
+python3 docs/research/ael/experiments/scientific/e1-assumptions/run.py /tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js /tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js /tmp/review-e1-fresh
+node docs/research/ael/experiments/scientific/e2-metamodel/run.mjs --output /tmp/review-e2-fresh --core /tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js
+python3 docs/research/ael/experiments/scientific/review/adversarial-e1.py /tmp/review-e1-adverse.json
+node docs/research/ael/experiments/scientific/review/adversarial-e2.mjs /tmp/review-e2-adverse.json
+python3 docs/research/ael/experiments/scientific/e1-assumptions/post-registration.py /tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js /tmp/review-e1-citation-regression
+node docs/research/ael/experiments/scientific/review/tampered-citation.mjs /tmp/review-tampered-core.json
+python3 docs/research/ael/experiments/scientific/review/tampered-citation-aggregate.py /tmp/review-tampered-aggregate.json
+```
+
+The supplemental E1 script reads actual verified-current statuses from the committed independent `replay-e1` receipt; product sources are not mutated by those probes. The separate tampered aggregate script similarly reads the preserved actual core tamper receipt. Historical initial reviewer scripts/results and failed author adapters remain evidence; they are not the current implementation entrypoints. Hashes in final receipt identify the reviewed source. The tool paths are isolated installed packages whose original provenance is recorded in the research sources; they are not portable prerequisites for a new normative mechanism.

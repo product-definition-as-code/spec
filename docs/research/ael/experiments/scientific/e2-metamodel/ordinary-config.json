@@ -1,0 +1,5 @@
+{
+  "policy": "refund-calendar-ownership/v1",
+  "window": {"startField":"deliveredAt","endField":"requestedAt","value":30,"unit":"calendar-day","calendar":"UTC","inclusive":true,"notBefore":true},
+  "ownership": {"requesterField":"requesterId","ownerField":"order.ownerId"}
+}

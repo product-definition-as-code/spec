@@ -119,5 +119,20 @@
     "accessLimits": [
       "skills.sh and ael.sh not retrievable with web extraction; pinned GitHub sources available"
     ]
+  },
+  "scientificRefresh20261212": {
+    "researchBaseline": "b2426cd9eeeb3b9e3df48505199feab7ab9b6a6d",
+    "registrationCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+    "officialAelMain": "215b0bcb82dfc49e8d3fa6f6698c6d11a600060f",
+    "mainCommitTime": "2026-12-12T13:08:56Z",
+    "conceptualFilesUnchangedFrom": "c230c4346063c68baf0f4cee3f8fd1d8e255ac48",
+    "conceptualFileSha256": {
+      "ontology/ael/reasoning.k": "a931b3c470938f22a6fd817ac897b5f5ae84ea8463e96e6c0c84ba191d027725",
+      "ontology/ael/intent.k": "1bd449f59f608719306f5d36a85d1fdf886d1db86805d992e858b647e7db5935",
+      "crates/ael-engine/guides/authoring.md": "2a5af56c474e6109973e713cb26a9dfa2888bbfc6b6d5558832dacd89fe0e196"
+    },
+    "nativeQualification": "experiments/scientific/ael-refresh/provenance.json",
+    "nativeBehavior": "experiments/scientific/ael-refresh/results.json",
+    "scope": "Supplementary native0.2.0 assumptions smoke; earlier0.1.0 observations retain their version boundary; no current Workbench qualification."
   }
 }

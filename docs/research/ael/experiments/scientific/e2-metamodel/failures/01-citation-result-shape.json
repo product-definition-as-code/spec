@@ -1,0 +1,8 @@
+{
+  "exit": 1,
+  "error": "TypeError: Cannot read properties of undefined (reading 'status')",
+  "location": "run.mjs stale citation assertion",
+  "cause": "Verifier results contain citation.id, not top-level id; case lookup returned undefined.",
+  "beforeCodeSha256": "06f3545904752f7103539195043ee7caf53865788c2ba9395b04be5940bfa7a6",
+  "correction": "Read result.citation.id in lookup and result projections; no expected case or semantic primitive changed."
+}

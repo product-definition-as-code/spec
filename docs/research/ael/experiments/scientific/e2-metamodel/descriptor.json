@@ -1,0 +1,7 @@
+{
+  "operator":"all",
+  "operands":[
+    {"operator":"owns-order","requesterField":"requesterId","ownerField":"order.ownerId"},
+    {"operator":"calendar-window","startField":"deliveredAt","endField":"requestedAt","value":30,"unit":"calendar-day","calendar":"UTC","inclusive":true,"notBefore":true}
+  ]
+}

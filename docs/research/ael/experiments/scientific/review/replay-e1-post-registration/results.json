@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "expected": "current",
+      "id": "native-current",
+      "observed": "current",
+      "pass": true
+    },
+    {
+      "expected": "stale",
+      "id": "native-stale",
+      "observed": "stale",
+      "pass": true
+    },
+    {
+      "expected": "tampered",
+      "id": "native-tampered",
+      "observed": "tampered",
+      "pass": true
+    },
+    {
+      "expected": "unresolved",
+      "id": "native-unresolved",
+      "observed": "unresolved",
+      "pass": true
+    },
+    {
+      "expected": "tampered",
+      "id": "aggregate-precedence-current-stale-tampered",
+      "observed": "tampered",
+      "pass": true
+    },
+    {
+      "expected": "unresolved",
+      "id": "aggregate-precedence-tampered-unresolved",
+      "observed": "unresolved",
+      "pass": true
+    },
+    {
+      "expected": "unassessed",
+      "id": "absence-or-unknown-unassessed",
+      "observed": "unassessed",
+      "pass": true,
+      "scope": "synthetic adapter control, not a native core status"
+    },
+    {
+      "expected": "unknown",
+      "id": "absence-or-unknown-unknown",
+      "observed": "unknown",
+      "pass": true,
+      "scope": "synthetic adapter control, not a native core status"
+    }
+  ],
+  "initialFailure": "failures/attempt-2/",
+  "pass": true,
+  "postRegistration": true,
+  "registeredCaseCountUnchanged": 12,
+  "scope": "Native citation statuses and adapter aggregation only; no new canonical product or citation carrier."
+}

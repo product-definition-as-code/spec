@@ -1,0 +1,14 @@
+{
+  "command": [
+    "node",
+    "/tmp/ael-explorer-tools/node_modules/@prodshape/cli/dist/bin.js",
+    "citations",
+    "verify",
+    "supporting",
+    "--format",
+    "json"
+  ],
+  "exit": 0,
+  "stderr": "",
+  "stdout": "{\n  \"schema\": \"product-definition-as-code/citations/v1alpha1\",\n  \"targets\": [\n    \"supporting\"\n  ],\n  \"citations\": [\n    {\n      \"id\": \"QR-REFUND-AUDIT\",\n      \"digest\": \"sha256:5c344b1569a76b8618c7caf2e11d5c05f4770a859e0495bd1ee5057bf2dc93b5\",\n      \"source\": \"supporting/D-AUDIT.md\",\n      \"line\": 18,\n      \"form\": \"inline\",\n      \"status\": \"current\"\n    },\n    {\n      \"id\": \"UC-REQUEST-REFUND\",\n      \"digest\": \"sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6\",\n      \"source\": \"supporting/D-REQUEST.md\",\n      \"line\": 20,\n      \"form\": \"inline\",\n      \"status\": \"current\"\n    },\n    {\n      \"id\": \"BR-REFUND-001\",\n      \"digest\": \"sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9\",\n      \"source\": \"supporting/D-WINDOW.md\",\n      \"line\": 20,\n      \"form\": \"inline\",\n      \"status\": \"current\"\n    }\n  ],\n  \"diagnostics\": [],\n  \"summary\": {\n    \"total\": 3,\n    \"current\": 3,\n    \"stale\": 0,\n    \"tampered\": 0,\n    \"unresolved\": 0,\n    \"errors\": 0,\n    \"warnings\": 0\n  }\n}\n"
+}

@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "/home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/scientific/e1-assumptions/citation-regression.mjs",
+    "/home/juan/.codex/worktrees/ael-research/spec/docs/research/ael/experiments/explorer/models/shop",
+    "/tmp/ael-tooling-core/node_modules/@prodshape/core/dist/index.js"
+  ],
+  "exit": 0,
+  "stderr": "",
+  "stdout": "{\n  \"inputs\": {\n    \"current\": {\n      \"id\": \"BR-REFUND-001\",\n      \"digest\": \"sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9\",\n      \"source\": \"research-regression.md\",\n      \"line\": 1,\n      \"form\": \"inline\"\n    },\n    \"stale\": {\n      \"id\": \"BR-REFUND-001\",\n      \"digest\": \"sha256:0000000000000000000000000000000000000000000000000000000000000000\",\n      \"source\": \"research-regression.md\",\n      \"line\": 1,\n      \"form\": \"inline\"\n    },\n    \"tampered\": {\n      \"id\": \"BR-REFUND-001\",\n      \"digest\": \"sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9\",\n      \"source\": \"research-regression.md\",\n      \"line\": 1,\n      \"form\": \"marker-block\",\n      \"embeddedText\": \"A deliberately altered projected refund rule.\"\n    },\n    \"unresolved\": {\n      \"id\": \"BR-MISSING-RESEARCH\",\n      \"digest\": \"sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9\",\n      \"source\": \"research-regression.md\",\n      \"line\": 1,\n      \"form\": \"inline\"\n    }\n  },\n  \"results\": {\n    \"current\": [\n      {\n        \"id\": \"BR-REFUND-001\",\n        \"status\": \"current\",\n        \"diagnostics\": []\n      }\n    ],\n    \"stale\": [\n      {\n        \"id\": \"BR-REFUND-001\",\n        \"status\": \"stale\",\n        \"diagnostics\": [\n          \"PRODUCT061\"\n        ]\n      }\n    ],\n    \"tampered\": [\n      {\n        \"id\": \"BR-REFUND-001\",\n        \"status\": \"tampered\",\n        \"diagnostics\": [\n          \"PRODUCT062\"\n        ]\n      }\n    ],\n    \"unresolved\": [\n      {\n        \"id\": \"BR-MISSING-RESEARCH\",\n        \"status\": \"unresolved\",\n        \"diagnostics\": [\n          \"PRODUCT060\"\n        ]\n      }\n    ]\n  }\n}\n"
+}

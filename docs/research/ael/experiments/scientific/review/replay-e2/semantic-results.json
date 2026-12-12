@@ -1,0 +1,962 @@
+{
+  "registrationCommit": "6bed36ebfadfe8e2f7a9d2b4ad992a12cf294758",
+  "registeredCasesSha256": "9a5eba6f10c7536e99e13b177a467720cae221cc189ab03ae5e165d87f42e9eb",
+  "scope": "External chosen interpretation; not canonical product semantics, test evidence or proof of intent",
+  "sourceVersions": {
+    "shop": "v1alpha1",
+    "lifecycle": "v1alpha2",
+    "productshapeSource": "73206cd3f530ead361e73221e17f50f5126f1cce",
+    "core": "0.28.0"
+  },
+  "baseline0": {
+    "shopNodes": 39,
+    "shopEdges": 105,
+    "canonicalFacts": [
+      {
+        "id": "BR-REFUND-001",
+        "digest": "sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9",
+        "frontmatter": {
+          "id": "BR-REFUND-001",
+          "type": "business-rule",
+          "title": "Refund window",
+          "status": "active",
+          "applies-to": [
+            "UC-REQUEST-REFUND",
+            "UC-APPROVE-REFUND"
+          ],
+          "uses-terms": [
+            "TERM-REFUND",
+            "TERM-DELIVERY"
+          ]
+        },
+        "body": "## Rule\n\nRefunds are accepted within 30 days of delivery.\n\n## Rationale\n\nCustomers need a predictable window; finance needs a bounded liability.\n\n## Examples\n\nA delivery on March 1 may be refunded through March 31.\n\n## Exceptions\n\nNone.\n"
+      },
+      {
+        "id": "CON-ORDER-OWNERSHIP",
+        "digest": "sha256:ed33fc9f3887432f5358bfe8ceb641bc4655bfec5b7c32ed57a17631f2efd071",
+        "frontmatter": {
+          "id": "CON-ORDER-OWNERSHIP",
+          "type": "constraint",
+          "title": "Only the owner acts on an order",
+          "status": "active",
+          "applies-to": [
+            "UC-REQUEST-REFUND",
+            "UC-CANCEL-ORDER",
+            "UC-TRACK-ORDER",
+            "UC-VIEW-ORDER-HISTORY"
+          ],
+          "uses-terms": [
+            "TERM-ORDER"
+          ]
+        },
+        "body": "## Constraint\n\nOnly the customer who placed an order may see it, cancel it or request its refund.\n\n## Rationale\n\nSecurity: orders contain personal data and money.\n\n## Consequences\n\nEvery order operation must check the requester is the order owner.\n"
+      },
+      {
+        "id": "SB-REFUND-001",
+        "digest": "sha256:793290a732df597dd1c1537746a67611575d3eb677b05ed43d9b896d00a7c82f",
+        "frontmatter": {
+          "id": "SB-REFUND-001",
+          "type": "structured-behaviour",
+          "title": "Refund on the last day",
+          "status": "active",
+          "illustrates": [
+            "BR-REFUND-001"
+          ],
+          "given": [
+            "An order was delivered on March 1"
+          ],
+          "when": "The customer requests a refund on March 31",
+          "then": [
+            "The request is accepted"
+          ],
+          "uses-terms": [
+            "TERM-REFUND",
+            "TERM-DELIVERY"
+          ]
+        },
+        "body": "## Intent\n\nThe last day of the window is inside the window.\n\n## Boundaries\n\nNone.\n"
+      },
+      {
+        "id": "SB-REFUND-002",
+        "digest": "sha256:dc3b56cde636e39390ff3b81d4bb383fd08a00e3a4773337487e0473662c0fd1",
+        "frontmatter": {
+          "id": "SB-REFUND-002",
+          "type": "structured-behaviour",
+          "title": "Refund one day late",
+          "status": "active",
+          "illustrates": [
+            "BR-REFUND-001"
+          ],
+          "given": [
+            "An order was delivered on March 1"
+          ],
+          "when": "The customer requests a refund on April 1",
+          "then": [
+            "The request is rejected",
+            "The customer is told the window has closed"
+          ],
+          "uses-terms": [
+            "TERM-REFUND",
+            "TERM-DELIVERY"
+          ]
+        },
+        "body": "## Intent\n\nThe day after the window is outside it.\n\n## Boundaries\n\nNone.\n"
+      }
+    ],
+    "citationStatuses": [
+      {
+        "id": "BR-REFUND-001",
+        "status": "current"
+      },
+      {
+        "id": "CON-ORDER-OWNERSHIP",
+        "status": "current"
+      },
+      {
+        "id": "SB-REFUND-001",
+        "status": "current"
+      },
+      {
+        "id": "SB-REFUND-002",
+        "status": "current"
+      }
+    ],
+    "schemaKinds": [
+      "actor",
+      "bounded-context",
+      "business-rule",
+      "citation-sidecar",
+      "config",
+      "constraint",
+      "domain-lifecycle",
+      "domain-term",
+      "functional-requirement",
+      "journey",
+      "product-change",
+      "quality-requirement",
+      "structured-behaviour",
+      "use-case",
+      "verification-evidence"
+    ],
+    "lifecycleDescriptor": {
+      "kind": "domain-lifecycle",
+      "title": "Domain lifecycle",
+      "closed": true,
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "kind": "string",
+          "pattern": "^LC-[A-Z0-9]+(-[A-Z0-9]+)*$"
+        },
+        {
+          "name": "type",
+          "required": true,
+          "kind": "const",
+          "constValue": "domain-lifecycle"
+        },
+        {
+          "name": "title",
+          "required": true,
+          "kind": "string",
+          "minLength": 1
+        },
+        {
+          "name": "status",
+          "required": true,
+          "kind": "enum",
+          "values": [
+            "draft",
+            "active",
+            "deprecated",
+            "retired"
+          ],
+          "description": "Lifecycle of a product artifact."
+        },
+        {
+          "name": "subject",
+          "required": true,
+          "kind": "string",
+          "pattern": "^TERM-[A-Z0-9]+(-[A-Z0-9]+)*$"
+        },
+        {
+          "name": "states",
+          "required": true,
+          "kind": "array",
+          "minItems": 1,
+          "items": {
+            "name": "states[]",
+            "required": true,
+            "kind": "object",
+            "properties": [
+              {
+                "name": "states[].id",
+                "required": true,
+                "kind": "string",
+                "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$"
+              },
+              {
+                "name": "states[].title",
+                "required": true,
+                "kind": "string",
+                "minLength": 1
+              },
+              {
+                "name": "states[].initial",
+                "required": false,
+                "kind": "boolean"
+              },
+              {
+                "name": "states[].terminal",
+                "required": false,
+                "kind": "boolean"
+              }
+            ]
+          }
+        },
+        {
+          "name": "transitions",
+          "required": true,
+          "kind": "array",
+          "items": {
+            "name": "transitions[]",
+            "required": true,
+            "kind": "object",
+            "properties": [
+              {
+                "name": "transitions[].id",
+                "required": true,
+                "kind": "string",
+                "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$"
+              },
+              {
+                "name": "transitions[].title",
+                "required": true,
+                "kind": "string",
+                "minLength": 1
+              },
+              {
+                "name": "transitions[].from",
+                "required": true,
+                "kind": "array",
+                "minItems": 1,
+                "items": {
+                  "name": "transitions[].from[]",
+                  "required": true,
+                  "kind": "string",
+                  "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$"
+                }
+              },
+              {
+                "name": "transitions[].to",
+                "required": true,
+                "kind": "string",
+                "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$"
+              },
+              {
+                "name": "transitions[].trigger",
+                "required": true,
+                "kind": "string",
+                "minLength": 1
+              },
+              {
+                "name": "transitions[].initiated-by",
+                "required": false,
+                "kind": "array",
+                "items": {
+                  "name": "transitions[].initiated-by[]",
+                  "required": true,
+                  "kind": "string",
+                  "pattern": "^ACT-[A-Z0-9]+(-[A-Z0-9]+)*$"
+                }
+              },
+              {
+                "name": "transitions[].governed-by",
+                "required": false,
+                "kind": "array",
+                "items": {
+                  "name": "transitions[].governed-by[]",
+                  "required": true,
+                  "kind": "string",
+                  "pattern": "^BR-[A-Z0-9]+(-[A-Z0-9]+)*$"
+                }
+              },
+              {
+                "name": "transitions[].realized-by",
+                "required": false,
+                "kind": "array",
+                "items": {
+                  "name": "transitions[].realized-by[]",
+                  "required": true,
+                  "kind": "string",
+                  "pattern": "^UC-[A-Z0-9]+(-[A-Z0-9]+)*$"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "uses-terms",
+          "required": false,
+          "kind": "array",
+          "items": {
+            "name": "uses-terms[]",
+            "required": true,
+            "kind": "string",
+            "pattern": "^TERM-[A-Z0-9]+(-[A-Z0-9]+)*$"
+          }
+        },
+        {
+          "name": "provenance",
+          "required": false,
+          "kind": "object",
+          "description": "Evidence behind recovered knowledge. Set on recovered (brownfield) artifacts only.",
+          "properties": [
+            {
+              "name": "provenance.source",
+              "required": true,
+              "kind": "string",
+              "minLength": 1,
+              "description": "Where the knowledge came from: a file path, a URL, a ticket reference, or 'interview: <person>'."
+            },
+            {
+              "name": "provenance.confidence",
+              "required": true,
+              "kind": "enum",
+              "values": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "description": "high: read directly from a specification scenario or a test. medium: inferred from structured prose. low: inferred from indirect evidence such as a variable name."
+            },
+            {
+              "name": "provenance.recovered-from",
+              "required": false,
+              "kind": "enum",
+              "values": [
+                "observation",
+                "inference",
+                "interview",
+                "documentation"
+              ],
+              "description": "How the knowledge was recovered from the evidence."
+            }
+          ]
+        }
+      ],
+      "idPrefix": "LC",
+      "bodySections": [
+        "Purpose",
+        "Invariants",
+        "State Semantics",
+        "Transition Semantics",
+        "Boundaries"
+      ]
+    },
+    "v1PublicRelationshipSpecCount": 21,
+    "v2LifecycleTargetMetadata": [
+      "domain-term"
+    ],
+    "capability": "Schema/authoring docs/typed source/relationship graph/lifecycle structural checks exist already; arbitrary refund event evaluation outside current contract",
+    "eventEvaluation": "unsupported-by-current-core-contract",
+    "productKnowledgeAbsent": false
+  },
+  "registered": [
+    {
+      "id": "E2-owner-inside",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "eligible"
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 14
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 14
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-nonowner",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-2",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "ineligible",
+        "reason": "ownership"
+      },
+      "ordinary": {
+        "verdict": "ineligible",
+        "reason": "ownership",
+        "utcCalendarDayDifference": 14
+      },
+      "descriptor": {
+        "verdict": "ineligible",
+        "reason": "ownership",
+        "utcCalendarDayDifference": 14
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-before-delivery",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-02-28T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "ineligible",
+        "reason": "before-delivery"
+      },
+      "ordinary": {
+        "verdict": "ineligible",
+        "reason": "before-delivery",
+        "utcCalendarDayDifference": -1
+      },
+      "descriptor": {
+        "verdict": "ineligible",
+        "reason": "before-delivery",
+        "utcCalendarDayDifference": -1
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-same-day-before-instant",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-01T09:59:59Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "ineligible",
+        "reason": "before-delivery"
+      },
+      "ordinary": {
+        "verdict": "ineligible",
+        "reason": "before-delivery",
+        "utcCalendarDayDifference": 0
+      },
+      "descriptor": {
+        "verdict": "ineligible",
+        "reason": "before-delivery",
+        "utcCalendarDayDifference": 0
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-at-delivery",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-01T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "eligible"
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 0
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 0
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-calendar-not-duration",
+      "input": {
+        "deliveredAt": "2026-03-01T00:00:00Z",
+        "requestedAt": "2026-03-31T23:59:59Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 30,
+        "note": "An elapsed-720-hour comparator is deliberately wrong for this selected policy."
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 30
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 30
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-31st-date",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-04-01T00:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "ineligible",
+        "utcCalendarDayDifference": 31
+      },
+      "ordinary": {
+        "verdict": "ineligible",
+        "reason": "window",
+        "utcCalendarDayDifference": 31
+      },
+      "descriptor": {
+        "verdict": "ineligible",
+        "reason": "window",
+        "utcCalendarDayDifference": 31
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-offset-normalization",
+      "input": {
+        "deliveredAt": "2026-03-01T23:30:00-02:00",
+        "requestedAt": "2026-04-01T00:30:00+02:00",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 29,
+        "note": "Local written dates differ by31; normalize instants before taking UTC dates."
+      },
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 29
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 29
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-unknown-owner",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {}
+      },
+      "referenceExpected": {
+        "verdict": "unknown",
+        "reason": "missing-owner"
+      },
+      "ordinary": {
+        "verdict": "unknown",
+        "reason": "missing-owner",
+        "utcCalendarDayDifference": 14
+      },
+      "descriptor": {
+        "verdict": "unknown",
+        "reason": "missing-owner",
+        "utcCalendarDayDifference": 14
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-invalid-instant",
+      "input": {
+        "deliveredAt": "2026-02-30T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp",
+        "note": "Native Date rollover must not silently make this a valid March date."
+      },
+      "ordinary": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp"
+      },
+      "descriptor": {
+        "verdict": "invalid",
+        "reason": "invalid-timestamp"
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-unspecified-offset",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "invalid",
+        "reason": "offset-required",
+        "note": "The host timezone cannot supply missing policy."
+      },
+      "ordinary": {
+        "verdict": "invalid",
+        "reason": "offset-required"
+      },
+      "descriptor": {
+        "verdict": "invalid",
+        "reason": "offset-required"
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-unknown-policy",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        }
+      },
+      "referenceExpected": {
+        "verdict": "unknown",
+        "reason": "missing-policy"
+      },
+      "ordinary": {
+        "verdict": "unknown",
+        "reason": "missing-policy"
+      },
+      "descriptor": {
+        "verdict": "unknown",
+        "reason": "missing-policy"
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": true,
+      "counterfactualInterpretation": false,
+      "semanticSourceCorrespondence": "unassessed"
+    },
+    {
+      "id": "E2-wrong-clock-origin-but-fresh",
+      "input": {
+        "deliveredAt": "2026-03-01T10:00:00Z",
+        "requestedAt": "2026-03-15T10:00:00Z",
+        "requesterId": "customer-1",
+        "order": {
+          "ownerId": "customer-1"
+        },
+        "paidAt": "2026-02-01T10:00:00Z"
+      },
+      "referenceExpected": {
+        "verdict": "eligible",
+        "freshCitationTarget": "BR-REFUND-001",
+        "referenceIntegrity": "valid",
+        "semanticCorrespondence": "unassessed",
+        "knownCounterfactualVerdict": "ineligible",
+        "note": "The selected reference remains delivery-based. A payment-based descriptor can validate structurally yet compute another answer; do not score it as a valid equivalent interpretation."
+      },
+      "ordinary": {
+        "verdict": "ineligible",
+        "reason": "window",
+        "utcCalendarDayDifference": 42
+      },
+      "descriptor": {
+        "verdict": "ineligible",
+        "reason": "window",
+        "utcCalendarDayDifference": 42
+      },
+      "equivalent": true,
+      "selectedReferenceConformance": false,
+      "counterfactualInterpretation": true,
+      "semanticSourceCorrespondence": "unassessed"
+    }
+  ],
+  "lcRegistered": [
+    {
+      "id": "LC-authored-transition",
+      "ordinary": {
+        "id": "LC-A",
+        "from": "OPEN",
+        "transition": "FINISH",
+        "targetState": "DONE",
+        "initiatedBy": [
+          "ACT-A"
+        ],
+        "governedBy": [
+          "BR-A"
+        ],
+        "realizedBy": [
+          "UC-A"
+        ],
+        "runtimePermissionEstablished": false
+      },
+      "descriptor": {
+        "id": "LC-A",
+        "from": "OPEN",
+        "transition": "FINISH",
+        "targetState": "DONE",
+        "initiatedBy": [
+          "ACT-A"
+        ],
+        "governedBy": [
+          "BR-A"
+        ],
+        "realizedBy": [
+          "UC-A"
+        ],
+        "runtimePermissionEstablished": false
+      },
+      "existingCoreUsed": true
+    },
+    {
+      "id": "LC-terminal-source",
+      "existingCoreUsed": true,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "PRODUCT013",
+          "file": "docs/product/model/lc-a.md",
+          "artifact": "LC-A",
+          "field": "transitions[FINISH].from",
+          "target": "DONE",
+          "message": "A terminal state cannot be a transition source"
+        }
+      ],
+      "ordinaryAndDescriptorDelegateToSameCore": true
+    },
+    {
+      "id": "LC-unknown-endpoint",
+      "existingCoreUsed": true,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "PRODUCT011",
+          "file": "docs/product/model/lc-a.md",
+          "artifact": "LC-A",
+          "field": "transitions[FINISH].to",
+          "target": "ABSENT",
+          "message": "Transition references an unknown local state"
+        }
+      ],
+      "ordinaryAndDescriptorDelegateToSameCore": true
+    }
+  ],
+  "supplements": [
+    {
+      "id": "invalid-unit",
+      "postRegistration": true,
+      "ordinary": {
+        "verdict": "unsupported",
+        "reason": "unsupported-unit"
+      },
+      "descriptor": {
+        "verdict": "unsupported",
+        "reason": "unsupported-unit"
+      }
+    },
+    {
+      "id": "unknown-semantics",
+      "postRegistration": true,
+      "ordinary": {
+        "verdict": "unsupported",
+        "reason": "unknown-semantics"
+      },
+      "descriptor": {
+        "verdict": "unsupported",
+        "reason": "unknown-semantics"
+      }
+    },
+    {
+      "id": "wrong-but-fresh-source-binding",
+      "postRegistration": true,
+      "intendedRole": "Refund timing and its clock origin",
+      "boundRule": "BR-PAYMENT",
+      "citationStatuses": [
+        {
+          "id": "BR-PAYMENT",
+          "status": "current"
+        },
+        {
+          "id": "CON-ORDER-OWNERSHIP",
+          "status": "current"
+        },
+        {
+          "id": "SB-REFUND-001",
+          "status": "current"
+        },
+        {
+          "id": "SB-REFUND-002",
+          "status": "current"
+        }
+      ],
+      "referenceIntegrity": "valid",
+      "semanticSourceCorrespondence": "unassessed",
+      "knownPurposeMismatch": true,
+      "ordinary": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 14
+      },
+      "descriptor": {
+        "verdict": "eligible",
+        "utcCalendarDayDifference": 14
+      }
+    },
+    {
+      "id": "changed-canonical-rule-retained-citation",
+      "postRegistration": true,
+      "citationStatuses": [
+        {
+          "id": "BR-REFUND-001",
+          "status": "stale"
+        },
+        {
+          "id": "CON-ORDER-OWNERSHIP",
+          "status": "current"
+        },
+        {
+          "id": "SB-REFUND-001",
+          "status": "current"
+        },
+        {
+          "id": "SB-REFUND-002",
+          "status": "current"
+        }
+      ],
+      "automaticInterpretationRewrite": false,
+      "semanticTruth": "unassessed"
+    }
+  ],
+  "queryDocs": {
+    "identical": true,
+    "query": [
+      {
+        "operator": "owns-order",
+        "fields": [
+          "requesterId",
+          "order.ownerId"
+        ],
+        "equality": "exact-string"
+      },
+      {
+        "operator": "calendar-window",
+        "startField": "deliveredAt",
+        "endField": "requestedAt",
+        "value": 30,
+        "unit": "calendar-day",
+        "calendar": "UTC",
+        "inclusive": true,
+        "notBefore": true
+      }
+    ],
+    "documentation": "Requester requesterId must exactly equal owner order.ownerId.\nUse UTC Gregorian calendar-day difference from deliveredAt to requestedAt, inclusive upper bound 30 calendar-day; request instant must not precede start instant."
+  },
+  "editExperiment": {
+    "change": "30→14 selected calendar-day upper bound, source deliberately not rewritten",
+    "ordinaryAuthoredEditSites": [
+      "ordinary-config.json#/window/value"
+    ],
+    "descriptorAuthoredEditSites": [
+      "descriptor.json#/operands/1/value"
+    ],
+    "ordinarySites": 1,
+    "descriptorSites": 1,
+    "runtimeCodeEdits": 0,
+    "generatedOutputsDerived": true,
+    "interpretationSourceAdequacy": "unassessed; changed source requires separately reviewed binding",
+    "postChangeVerdict": {
+      "verdict": "ineligible",
+      "reason": "window",
+      "utcCalendarDayDifference": 19
+    }
+  },
+  "definitionInventory": {
+    "existingMetamodel": "Versioned JSON Schemas+SchemaRegistry+describeKind+relationshipSpecs+named lifecycle validation",
+    "sharedPrimitives": [
+      "RFC3339 selected-subset parser",
+      "exact ownership equality",
+      "UTC calendar window with separate instant ordering",
+      "result combination",
+      "documentation/query formatters",
+      "typed LC projection"
+    ],
+    "ordinaryAdditionalConcepts": [
+      "refund-specific config with one named-function plan shared by validation/evaluation/query/docs"
+    ],
+    "descriptorAdditionalConcepts": [
+      "all composition node",
+      "operator names",
+      "operator registry",
+      "visitor dispatch"
+    ],
+    "semanticDefinitionDuplication": "Both retain canonical prose plus explicitly authored external interpretation, shared executable primitive implementations and human-written descriptions. Neither eliminates adequacy review.",
+    "simplificationDemonstrated": false
+  },
+  "limits": [
+    "Role-separated visible reference expectations, not blind independent human evaluation",
+    "Shared primitives make equivalence expected by construction; registered expected cases assess only selected semantics",
+    "Timestamp leap seconds are explicitly unsupported; arbitrary fractions compared without truncation; no complete RFC3339 implementation claim",
+    "No authoring/productivity/usability or real-team maintenance measurement",
+    "No new schema/LC validator, language decision, production API, acceptance or normative modification"
+  ]
+}

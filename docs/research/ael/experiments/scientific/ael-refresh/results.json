@@ -1,0 +1,168 @@
+{
+  "postRegistration": true,
+  "fixtureRoot": "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+  "records": [
+    {
+      "label": "git-init",
+      "command": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "git-identity-name",
+      "command": [
+        "git",
+        "config",
+        "user.name",
+        "Isolated AEL research"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "git-identity-email",
+      "command": [
+        "git",
+        "config",
+        "user.email",
+        "research@example.invalid"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "init",
+      "command": [
+        "/home/juan/.codex/worktrees/ael-research/tools/native-0.2.0/package/bin/ael",
+        "--no-daemon",
+        "--root",
+        "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+        "init",
+        "--name",
+        "assumption_refresh",
+        "--ignore",
+        "tests/**"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "Initialized AEL workspace `assumption_refresh` in /home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p/.ael\n  created /home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p/.ael/kcl.mod\n  created /home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p/.ael/.gitignore\n",
+      "stderr": ""
+    },
+    {
+      "label": "lock",
+      "command": [
+        "/home/juan/.codex/worktrees/ael-research/tools/native-0.2.0/package/bin/ael",
+        "--no-daemon",
+        "--root",
+        "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+        "lock"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "ael lock: wrote .ael/ael.lock \u2014 3 entities (1 signatures, 1 verifiers, 1 labels)\ndelta:     3 changed (review each one)\n  - verifier file `tests/answer.test.mjs` on `invariant.answer_is_two` (added)\n  - label `delivery` on `component.adapter` (added)\n  - signature `src::core::answer` on `operation.core::answer` (added)\n",
+      "stderr": ""
+    },
+    {
+      "label": "git-add",
+      "command": [
+        "git",
+        "add",
+        "."
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "git-commit",
+      "command": [
+        "git",
+        "commit",
+        "-q",
+        "-m",
+        "Qualified assumptions fixture"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "active-check",
+      "command": [
+        "/home/juan/.codex/worktrees/ael-research/tools/native-0.2.0/package/bin/ael",
+        "--no-daemon",
+        "--root",
+        "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+        "check",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 6,\n  \"active_changes\": [],\n  \"diagnostics\": [],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "decision-inspect",
+      "command": [
+        "/home/juan/.codex/worktrees/ael-research/tools/native-0.2.0/package/bin/ael",
+        "--no-daemon",
+        "--root",
+        "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+        "inspect",
+        "decision.core_independent",
+        "--json"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "stdout": "{\"roots\":[{\"kind\":\"decision\",\"id\":\"core_independent\"}],\"entities\":[{\"key\":{\"kind\":\"invariant\",\"id\":\"answer_is_two\"},\"title\":\"Answer is two\",\"statement\":\"Every successful calculation returns exactly the numeric value two.\",\"body\":{\"Invariant\":{\"category\":\"consistency\",\"scope\":[{\"kind\":\"component\",\"id\":\"core\"}]}},\"loc\":{\"file\":\".ael/system.k\",\"line\":23}},{\"key\":{\"kind\":\"component\",\"id\":\"core\"},\"title\":\"Calculation core\",\"statement\":\"Computes a stable result without depending on the delivery adapter.\",\"body\":{\"Component\":{\"external\":false,\"visibility\":\"public\",\"forbids\":[{\"target\":{\"kind\":\"component\",\"id\":\"adapter\"},\"per\":[{\"kind\":\"decision\",\"id\":\"core_independent\"}]}],\"preserves\":[{\"kind\":\"invariant\",\"id\":\"answer_is_two\"}]}},\"loc\":{\"file\":\".ael/system.k\",\"line\":5}},{\"key\":{\"kind\":\"decision\",\"id\":\"core_independent\"},\"title\":\"Independent core\",\"statement\":\"Keep delivery dependencies outside the pure calculation core.\",\"rationale\":\"The core can be reused without delivery infrastructure.\",\"body\":{\"Decision\":{\"rejected_alternatives\":{\"core_calls_adapter\":\"Creates an inversion that makes core reuse depend on delivery.\"},\"governs\":[{\"kind\":\"component\",\"id\":\"core\"}],\"assumes\":[{\"kind\":\"assumption\",\"id\":\"stable_runtime\"}]}},\"loc\":{\"file\":\".ael/system.k\",\"line\":29}},{\"key\":{\"kind\":\"assumption\",\"id\":\"stable_runtime\"},\"title\":\"Stable execution environment\",\"statement\":\"The deployment runtime preserves the selected arithmetic semantics.\",\"body\":{\"Assumption\":{\"if_broken\":\"The declared answer invariant can no longer be trusted across runtime upgrades.\",\"status\":\"active\"}},\"loc\":{\"file\":\".ael/system.k\",\"line\":43}}],\"resolved_anchors\":[],\"unresolved_anchors\":[],\"component_deps\":{\"component.core\":{\"forbids\":[{\"target\":{\"kind\":\"component\",\"id\":\"adapter\"},\"per\":[{\"kind\":\"decision\",\"id\":\"core_independent\"}]}]}},\"effective_forbids\":{\"component.core\":[{\"target\":{\"kind\":\"component\",\"id\":\"adapter\"}}]},\"impl_bindings\":{\"invariant.answer_is_two\":{\"verified_by\":[{\"kind\":\"file\",\"path\":\"tests/answer.test.mjs\"}]},\"component.core\":{\"owns\":[\"src/core.js\"]}},\"budget\":{\"kind\":\"max\",\"tokens\":2500},\"estimated_tokens\":275,\"truncated\":false,\"hard_clamped\":false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "challenged-check",
+      "command": [
+        "/home/juan/.codex/worktrees/ael-research/tools/native-0.2.0/package/bin/ael",
+        "--no-daemon",
+        "--root",
+        "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+        "check",
+        "--yes",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 6,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"warning\",\n      \"rule\": \"lint/challenged-assumption\",\n      \"message\": \"assumption.stable_runtime is marked `challenged` with no active `Change` motivated by it\",\n      \"entity\": {\n        \"kind\": \"assumption\",\n        \"id\": \"stable_runtime\"\n      },\n      \"loc\": {\n        \"file\": \".ael/system.k\",\n        \"line\": 43\n      },\n      \"fix_in_code\": \"Create or link an active `Change` motivated by the challenged `Assumption`, or resolve the assumption challenge.\",\n      \"escalate_hint\": \"Escalate to an architect to decide whether to accept the broken assumption or migrate away from it.\",\n      \"doc\": \"ael doc lint/challenged-assumption\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 2,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 1,\n  \"total_verifiers\": 1\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "external-status-is-not-native",
+      "command": [
+        "/home/juan/.codex/worktrees/ael-research/tools/native-0.2.0/package/bin/ael",
+        "--no-daemon",
+        "--root",
+        "/home/juan/.cache/lighthouse/tmp/ael-020-assumption-nru39n4p",
+        "check",
+        "--yes",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "stdout": "{\n  \"strict\": true,\n  \"status\": \"evaluated\",\n  \"entities\": 0,\n  \"active_changes\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"rule\": \"model/schema\",\n      \"message\": \"expected str(active) | str(challenged), got str(retracted): variable is defined here, its type is str(active) | str(challenged), but got str(retracted)\",\n      \"entity\": null,\n      \"loc\": {\n        \"file\": \".ael/system.k\",\n        \"line\": 47\n      },\n      \"fix_in_code\": \"Fix the KCL syntax, type, or schema `check:` violation at the reported `.ael/` file and line.\",\n      \"escalate_hint\": \"Escalate if an ontology schema constraint or repo-local extension definition needs an architectural change.\",\n      \"doc\": \"ael doc model/schema\"\n    }\n  ],\n  \"coverage\": {\n    \"modeled_public_symbols\": 0,\n    \"total_public_symbols\": 2\n  },\n  \"coverage_label\": \"public TypeScript symbols covered by component ownership or explicit anchors\",\n  \"resolved_verifiers\": 0,\n  \"total_verifiers\": 0\n}\n",
+      "stderr": ""
+    }
+  ]
+}

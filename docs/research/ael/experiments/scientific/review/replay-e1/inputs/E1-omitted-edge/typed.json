@@ -1,0 +1,84 @@
+{
+  "canonicalProductDefinition": false,
+  "entities": [
+    {
+      "citationPayloads": [],
+      "dependencyBindings": [],
+      "dependsOn": [],
+      "governs": [],
+      "id": "A-CALENDAR",
+      "kind": "assumption",
+      "productCitations": [],
+      "statement": "Delivery and request events expose trustworthy UTC-normalizable timestamps.",
+      "status": "active"
+    },
+    {
+      "citationPayloads": [
+        "pdac:cite id=\"BR-REFUND-001\" digest=\"sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9\""
+      ],
+      "dependencyBindings": [
+        {
+          "contentSha256": "abd677780d600b2af548e5541d721d7edd1ce4c2889355580ec8c8fe1f0c6ea2",
+          "targetId": "A-CALENDAR"
+        }
+      ],
+      "dependsOn": [
+        "A-CALENDAR"
+      ],
+      "governs": [
+        "BR-REFUND-001"
+      ],
+      "id": "D-WINDOW",
+      "kind": "decision",
+      "productCitations": [
+        {
+          "digest": "sha256:b1ae4e4cbc6a19a762a5de5b9e2a46a9acb8e48f5cc7161b8456fa7135bfd2e9",
+          "id": "BR-REFUND-001"
+        }
+      ],
+      "statement": "Interpret the cited refund eligibility window using the selected UTC calendar policy.",
+      "status": "active"
+    },
+    {
+      "citationPayloads": [
+        "pdac:cite id=\"UC-REQUEST-REFUND\" digest=\"sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6\""
+      ],
+      "dependencyBindings": [],
+      "dependsOn": [],
+      "governs": [
+        "UC-REQUEST-REFUND"
+      ],
+      "id": "D-REQUEST",
+      "kind": "decision",
+      "productCitations": [
+        {
+          "digest": "sha256:96b074c6b503d89b9f8d64843f47bdf03fc11cd9218c7e32f2896ede7a932dd6",
+          "id": "UC-REQUEST-REFUND"
+        }
+      ],
+      "statement": "Review refund request handling when the selected window interpretation changes.",
+      "status": "active"
+    },
+    {
+      "citationPayloads": [
+        "pdac:cite id=\"QR-REFUND-AUDIT\" digest=\"sha256:5c344b1569a76b8618c7caf2e11d5c05f4770a859e0495bd1ee5057bf2dc93b5\""
+      ],
+      "dependencyBindings": [],
+      "dependsOn": [],
+      "governs": [
+        "QR-REFUND-AUDIT"
+      ],
+      "id": "D-AUDIT",
+      "kind": "decision",
+      "productCitations": [
+        {
+          "digest": "sha256:5c344b1569a76b8618c7caf2e11d5c05f4770a859e0495bd1ee5057bf2dc93b5",
+          "id": "QR-REFUND-AUDIT"
+        }
+      ],
+      "statement": "Retain a refund audit trail independently of the selected window interpretation.",
+      "status": "active"
+    }
+  ],
+  "format": "research/e1-assumptions/v1"
+}
