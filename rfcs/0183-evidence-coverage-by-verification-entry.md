@@ -1,6 +1,7 @@
 # RFC 0183: Evidence coverage by verification entry
 
-- **Status:** draft
+- **Status:** accepted
+- **Accepted:** 2026-12-19 by Juan G. Carmona
 - **Author(s):** Juan G. Carmona
 - **Created:** 2026-12-19
 - **Issue:** <https://github.com/product-definition-as-code/spec/issues/179>
@@ -73,7 +74,8 @@ The rule for unanchored citations is deliberately conservative. Anchors exist to
 - **Latest result wins.** Evidence has no defined time order, and a revision order would need Git ancestry, so the result would depend on history rather than on the selected documents.
 - **Infer support through relationships** (from a requirement to its Use Case, or from a Structured Behaviour to the requirements that reference it). That turns structure into a verification claim; out of scope.
 
-## Open questions
+## Decision
 
-- Should an unanchored citation of a requirement support all of its inline entries, rather than being reported at requirement level?
-- Should a coverage view also roll results up to Use Cases through `derived-from`? This RFC leaves roll-ups to implementations, because they are a presentation choice over the per-entry data.
+Accepted with the conservative rule: an unanchored citation of a requirement supports only its inline entries without an `id`, and is otherwise reported at requirement level. Anchors exist to express partial scope; counting one broad citation for every scenario would let a single test make every entry look supported.
+
+Roll-ups, for example from requirements to Use Cases, stay a presentation choice for implementations over the per-entry data.
