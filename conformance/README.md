@@ -156,6 +156,8 @@ The three configuration fixtures specify `exitCode` because invalid configuratio
 
 The two active cases add the first coverage for `PRODUCT103` and `PRODUCT107` and pass under the v0.3.0 text. The seven absence cases fail under it: v0.3.0 warns about every non-active artifact in these cases, so an implementation that keeps the old populations fails them with exactly the warning RFC 0182 removes.
 
+Eight existing cases expected one of these warnings on a `draft` artifact: `impact-constraint-empty`, `impact-governance-edge-added`, `impact-governance-edge-removed`, `impact-product-scope-narrow` and `impact-product-scope-widen` (`PRODUCT103` on `CON-A`); `lifecycle-retired-does-not-consume-knowledge` (`PRODUCT105` on `BR-A`, `PRODUCT106` on `TERM-A`); `lifecycle-subject-missing` and `lifecycle-warning-population-retired` (`PRODUCT106` on `TERM-A`). The warned artifact in each is now `active`, in the baseline and in any proposed copy. The expected diagnostics are unchanged, the cases still test what they tested, and they hold under both 0.3.0 and 0.5.0.
+
 The seven absence cases bind 0.5.0 claims only. Both versions use `v1alpha2`, and the case format does not record a version: a claim is attributed by the specification revision it ran against ([RFC 0182 → Version selection](../rfcs/0182-knowledge-warnings-cover-active-artifacts.md#version-selection)). A 0.3.0 claim runs against the released v0.3.0 revision; a 0.5.0 claim runs against the 0.5.0 revision and selects 0.5.0 in the implementation command.
 
 ### RFC 0183 evidence coverage views

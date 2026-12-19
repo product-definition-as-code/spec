@@ -2,7 +2,7 @@
 id: BR-A
 type: business-rule
 title: BR-A
-status: draft
+status: active
 ---
 
 ## Rule

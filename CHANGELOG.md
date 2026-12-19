@@ -4,7 +4,7 @@ All notable changes to the Product Definition as Code specification are document
 
 ## [Unreleased]
 
-- RFC 0182: `PRODUCT103`, `PRODUCT105`, `PRODUCT106` and `PRODUCT107` apply to active artifacts only, as `PRODUCT112` and `PRODUCT113` already do. Draft, deprecated and retired artifacts no longer receive them; sources outside the population still count. Specifications 0.3.0 and 0.5.0 share `v1alpha2`; an invocation that selects no specification version keeps the previous pair, and the tool reports the pair it applied. Nine conformance cases; the first coverage for `PRODUCT103` and `PRODUCT107`.
+- RFC 0182: `PRODUCT103`, `PRODUCT105`, `PRODUCT106` and `PRODUCT107` apply to active artifacts only, as `PRODUCT112` and `PRODUCT113` already do. Draft, deprecated and retired artifacts no longer receive them; sources outside the population still count. Specifications 0.3.0 and 0.5.0 share `v1alpha2`; an invocation that selects no specification version keeps the previous pair, and the tool reports the pair it applied. Eight existing cases that expected these warnings on draft artifacts now mark the warned artifact `active`, with unchanged expectations. Nine new conformance cases; the first coverage for `PRODUCT103` and `PRODUCT107`.
 - RFC 0183: optional evidence coverage views relate results to individual verification entries. Anchored, unanchored and `scenario-ref` entries each have one supporting citation form; unanchored requirement citations with no matching entry are reported at requirement level; a current failure is never hidden by a current pass. Six conformance cases planned, pending a report-capable case format.
 
 ## [0.3.0] - 2026-11-26
