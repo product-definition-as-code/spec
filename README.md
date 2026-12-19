@@ -113,6 +113,8 @@ The comment period is open. Disagreements are the point: open an issue, or an RF
 
 The specification lives in [`spec/`](spec/index.md): normative chapters, terminology to conformance.
 
+Non-normative guides in [`docs/guides/`](docs/guides/) show how to use it: [recording known gaps](docs/guides/known-gaps.md) and [combining PDaC with formal verification](docs/guides/formal-verification.md).
+
 The founding position is [the manifesto](MANIFESTO.md), which you can [sign](SIGNATORIES.md).
 
 ## Implementations
