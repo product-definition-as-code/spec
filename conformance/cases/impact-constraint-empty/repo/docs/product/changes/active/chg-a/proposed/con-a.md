@@ -2,7 +2,7 @@
 id: CON-A
 type: constraint
 title: CON-A
-status: draft
+status: active
 applies-to: []
 ---
 

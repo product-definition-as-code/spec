@@ -1,0 +1,11 @@
+{
+  "exitCode": 0,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "PRODUCT107",
+      "file": "docs/product/model/domain/bounded-contexts/bc-empty.md",
+      "artifact": "BC-EMPTY"
+    }
+  ]
+}
