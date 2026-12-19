@@ -2,6 +2,10 @@
 
 All notable changes to the Product Definition as Code specification are documented here. The specification is versioned with semantic versioning, independently of any implementation.
 
+## [Unreleased]
+
+- RFC 0183: optional evidence coverage views relate results to individual verification entries. Anchored, unanchored and `scenario-ref` entries each have one supporting citation form; unanchored requirement citations with no matching entry are reported at requirement level; a current failure is never hidden by a current pass. Six conformance cases planned, pending a report-capable case format.
+
 ## [0.3.0] - 2026-11-26
 
 - RFC 0116: Domain Lifecycles, lifecycle transitions and Structured Behaviour coverage; optional external Verification Evidence with outcome authenticity separate from citation freshness. Serialization v1alpha2 includes explicit Rule/Use Case governance migration; released v1alpha1 schemas remain unchanged.
