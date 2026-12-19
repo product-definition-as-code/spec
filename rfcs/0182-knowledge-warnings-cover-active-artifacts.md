@@ -1,9 +1,10 @@
-# RFC 0000: Knowledge warnings cover active artifacts only
+# RFC 0182: Knowledge warnings cover active artifacts only
 
 - **Status:** draft
 - **Author(s):** Juan G. Carmona
 - **Created:** 2026-12-19
 - **Issue:** <https://github.com/product-definition-as-code/spec/issues/178>
+- **PR:** [#182](https://github.com/product-definition-as-code/spec/pull/182)
 - **Class:** change (alters four warning populations; removes warnings, adds none)
 - **Proposed target:** PDaC specification 0.5.0 (0.4.0 stays reserved for the concluded formal-verification research, which released nothing), serialization `v1alpha2`; no schema change
 - **Related:** [#106](https://github.com/product-definition-as-code/spec/issues/106) questions the `PRODUCT103` reachability edge set; both decide what the knowledge warnings cover
