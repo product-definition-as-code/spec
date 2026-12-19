@@ -1,6 +1,7 @@
 # RFC 0182: Knowledge warnings cover active artifacts only
 
-- **Status:** draft
+- **Status:** accepted
+- **Accepted:** 2026-12-19 by Juan G. Carmona
 - **Author(s):** Juan G. Carmona
 - **Created:** 2026-12-19
 - **Issue:** <https://github.com/product-definition-as-code/spec/issues/178>
@@ -61,6 +62,8 @@ This proposal adds no diagnostic, schema field or relationship.
 - **Exclude only low-confidence drafts.** This couples `PRODUCT111` with four unrelated warnings, and greenfield drafts would stay noisy.
 - **Leave the warnings as they are.** Repositories then have to choose between `warnings-as-errors` and holding drafts.
 
-## Open questions
+## Decision
 
-- Should this be settled together with #106 in the same release? The two are independent, but both change what `PRODUCT103` reports.
+Accepted with the "active only" population. Excluding drafts alone would fix the reported problem but keep three different population rules, and `PRODUCT103` and `PRODUCT107` would still warn about retired artifacts. One rule, already used by `PRODUCT112` and `PRODUCT113`, is simpler to state, implement and test. The change only removes warnings.
+
+#106 remains a separate question about the `PRODUCT103` reachability edge set and is not decided here.
