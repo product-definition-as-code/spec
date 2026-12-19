@@ -44,6 +44,14 @@ Update the warning-table wording so each condition names its population, for exa
 
 This proposal adds no diagnostic, schema field or relationship.
 
+### Version selection
+
+Specifications 0.3.0 and 0.5.0 both use serialization `v1alpha2`, so the serialization alone no longer identifies the specification version, and a `v1alpha2` repository cannot record which one it follows. This RFC settles how the two are told apart, without changing the serialization:
+
+- **Selection and default.** A tool supporting both versions selects the specification version explicitly. An invocation that selects none keeps the pair the tool applied before it supported 0.5.0, and the tool reports the pair it applied. This extends the existing rule that absence of a selection MUST NOT silently migrate an invocation ([Configuration](../spec/configuration.md)).
+- **No repository pin in 0.5.0.** Recording the specification version in `.product/config.yaml` would change the closed `v1alpha2` configuration schema. A tool MAY read its own setting under `extensions`. The cost is accepted: the same repository can receive different warnings under different selections, and the reported pair says which applied. A portable pin is left to the next serialization.
+- **Conformance claims.** The case format does not change. A claim names the specification revision it ran against: 0.3.0 qualifies against its released revision, 0.5.0 against its own. The seven absence cases bind 0.5.0 claims only.
+
 ## Impact
 
 - **On existing conformant repositories:** no change is required. Warnings disappear for draft, deprecated and, where they applied, retired artifacts; no repository gains a warning. A repository using `warnings-as-errors` may move from failure to success.
@@ -65,5 +73,7 @@ This proposal adds no diagnostic, schema field or relationship.
 ## Decision
 
 Accepted with the "active only" population. Excluding drafts alone would fix the reported problem but keep three different population rules, and `PRODUCT103` and `PRODUCT107` would still warn about retired artifacts. One rule, already used by `PRODUCT112` and `PRODUCT113`, is simpler to state, implement and test. The change only removes warnings.
+
+Version selection, with the default kept on the previous pair, was added before merge after implementation review found that two specification versions now share one serialization.
 
 #106 remains a separate question about the `PRODUCT103` reachability edge set and is not decided here.
