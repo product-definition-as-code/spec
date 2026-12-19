@@ -140,6 +140,19 @@ The planned apply cases (`apply-not-approved`, `apply-baseline-drift`, `apply-in
 
 The three configuration fixtures specify `exitCode` because invalid configuration MUST exit `2` before validation. `pdac-conformance@1.1.0` asserts that exit code independently for every configured implementation command. A skipped case is not conformance evidence.
 
+### RFC 0183 evidence coverage views
+
+Planned, not yet runnable. These cases bind only implementations that claim a coverage view. A flat `repo/` plus `expected.json` cannot express them: like the apply cases, they need the case format to name a report invocation and to compare its output.
+
+| Case | Verifies | Status |
+| --- | --- | --- |
+| `coverage-anchored-entry` | an anchored result supports its entry and not the unanchored sibling | planned |
+| `coverage-unanchored-entry` | an unanchored result supports an inline entry without an `id` | planned |
+| `coverage-requirement-level` | an unanchored result on a requirement with only anchored entries is reported at requirement level | planned |
+| `coverage-scenario-ref` | a `scenario-ref` entry is supported by a Structured Behaviour result, not by a requirement result | planned |
+| `coverage-mixed-outcomes` | a current passed and a current failed result on one entry are both reported | planned |
+| `coverage-stale-passed` | a stale passed result is counted as stale, not current | planned |
+
 ## Diagnostic coverage
 
 Which fixture exercises which diagnostic code, code by code. "Exercises" means the case expects the diagnostic and fails an implementation that does not emit it; the zero-diagnostic cases (`artifact-kinds-valid`, `citation-current`, `configuration-custom-root`, `digest-bytes-not-text`, `greenfield-first-increment`, `dedicated-topology`, `structured-behaviour-quality-reference`, `structured-behaviour-change-add`, `structured-behaviour-change-modify`, `structured-behaviour-citation-current`, `structured-behaviour-citation-unaffected` and `use-case-without-journey`) additionally fail an implementation that emits any of these codes where none is warranted, and `citation-tampered-and-stale` asserts the *absence* of `PRODUCT061` next to the `PRODUCT062` it expects. Codes marked not yet covered are honest gaps: a badge computed from these tests says nothing about them. The retired codes (`PRODUCT030`-`PRODUCT032`, `PRODUCT040`-`PRODUCT041`, `PRODUCT043`-`PRODUCT044`, `PRODUCT102`, `PRODUCT109`, `PRODUCT110`) and the reserved `PRODUCT070`-`PRODUCT079` band are never issued, so they have nothing to cover.

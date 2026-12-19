@@ -24,7 +24,7 @@ The same test identifier MAY appear in different run documents. Evidence revisio
 
 Evidence citations MUST resolve to Structured Behaviour, Functional Requirement or Quality Requirement artifacts. The shared citation schema permits all Product Artifact ID prefixes syntactically; resolved target-kind restriction is semantic. Structured Behaviours are cited as whole artifacts without anchors. FR/QR citations MAY select an existing inline scenario anchor. Citation meaning, whole-artifact hashing and precedence are defined once in the [Citation Contract](citation-contract.md).
 
-An adapter MUST preserve the provider's outcome independently of citation status. A passed result whose citation is stale remains an external passed claim about earlier intent; it MUST NOT be presented as evidence of current verification. Optional coverage views MUST retain this distinction and keep verification level separate from outcome.
+An adapter MUST preserve the provider's outcome independently of citation status. A passed result whose citation is stale remains an external passed claim about earlier intent; it MUST NOT be presented as evidence of current verification. Optional coverage views MUST retain this distinction and keep verification level separate from outcome; [Coverage views](#coverage-views) defines how they relate results to verification entries.
 
 Evaluation proceeds as follows:
 
@@ -40,3 +40,28 @@ Evidence diagnostics name the evidence file and MUST NOT carry `artifact` or `ch
 An implementation claiming evidence integration MUST document explicit adapter selection/discovery and support the envelope and diagnostics above. It MUST NOT scan arbitrary JSON as evidence or require a duplicate `citations.yml` carrier for the same evidence. An evidence citation MUST NOT be indexed twice through multiple adapters.
 
 Immutable historical run documents are excluded from the live consumer population. An adapter MAY include explicitly current evidence documents in its documented live population. When it does, verification and the [affected-citation forecast](product-changes.md#affected-citations) MUST use the same population, citation attribution and status rules. The applying change's container remains excluded. External outcome never changes an apply precondition. Evidence neither creates Product Graph edges nor silently refreshes citation pins.
+
+## Coverage views
+
+A coverage view is an optional report that relates evidence results to the verification entries of Functional Requirements, Quality Requirements and Structured Behaviours ([RFC 0183](../rfcs/0183-evidence-coverage-by-verification-entry.md)). An implementation that provides one MUST follow this section. Providing one is never required.
+
+**Entries.** Each `verification` entry of a Functional or Quality Requirement is one entry, identified by its one-based position and, when present, its `id` or `scenario-ref`. A Structured Behaviour has exactly one implicit entry: itself.
+
+**Support.** Only results from the live evidence population count, and only through citations that pass the evaluation above. A result citation supports an entry as follows:
+
+| Entry | Supported by a citation of |
+| --- | --- |
+| inline scenario with an `id` | the requirement, with `anchor` equal to that `id` |
+| inline scenario without an `id` | the requirement, with no `anchor` |
+| `scenario-ref` | the referenced Structured Behaviour |
+| a Structured Behaviour's implicit entry | that Structured Behaviour |
+
+No other citation supports an entry. An unanchored citation of a requirement does not support its anchored entries or its `scenario-ref` entries, and support is never inferred through relationships to or from other artifacts. This follows [Structured Behaviour reliance](citation-contract.md#structured-behaviour-reliance-and-projections): citing the parent requirement records reliance on the obligation, not on the referenced behaviour.
+
+**Requirement-level results.** A citation of a requirement with no `anchor` supports that requirement's inline entries without an `id`. When the requirement has no such entry, the citation supports no entry, and the view MUST still report it, as a requirement-level result.
+
+**Report.** For each entry, the view MUST report the supporting results whose citation status is `current`, counted by outcome and by level, and separately the number whose status is `stale`. It MUST NOT combine outcomes, levels or entries into a single score, percentage or verdict. A `failed` or `inconclusive` current result MUST be reported even when a `passed` current result supports the same entry: evidence records a revision, not a time order, so no result supersedes another.
+
+**Determinism.** Identical repository content, configuration and selected evidence documents MUST produce identical views. Entries are ordered by artifact ID in Unicode code-point order, then by entry position.
+
+A coverage view records which external claims exist. It MUST NOT be presented as proof that a test ran, that behaviour is implemented, or that intent is correctly verified.
