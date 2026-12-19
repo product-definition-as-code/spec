@@ -1,0 +1,11 @@
+{
+  "exitCode": 0,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "PRODUCT103",
+      "file": "docs/product/model/requirements/functional/fr-orphan.md",
+      "artifact": "FR-ORPHAN"
+    }
+  ]
+}

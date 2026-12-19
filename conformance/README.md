@@ -1,6 +1,6 @@
 # Conformance tests
 
-**Status: published and runnable, not yet a complete normative set.** This directory holds the portable conformance tests: a set of fixture repositories plus expected-diagnostics files that any implementation, in any language, can run to verify conformance with the specification. All 147 cases execute via [`pdac-conformance@1.1.0`](https://www.npmjs.com/package/pdac-conformance); operation cases require an explicitly supplied trusted adapter.
+**Status: published and runnable, not yet a complete normative set.** This directory holds the portable conformance tests: a set of fixture repositories plus expected-diagnostics files that any implementation, in any language, can run to verify conformance with the specification. All 156 cases execute via [`pdac-conformance@1.1.0`](https://www.npmjs.com/package/pdac-conformance); operation cases require an explicitly supplied trusted adapter.
 
 ## Design
 
@@ -140,6 +140,22 @@ The planned apply cases (`apply-not-approved`, `apply-baseline-drift`, `apply-in
 
 The three configuration fixtures specify `exitCode` because invalid configuration MUST exit `2` before validation. `pdac-conformance@1.1.0` asserts that exit code independently for every configured implementation command. A skipped case is not conformance evidence.
 
+### RFC 0182 knowledge warning populations
+
+| Case | Verifies | Status |
+| --- | --- | --- |
+| `knowledge-warning-103-active` | an active requirement no actor reaches produces `PRODUCT103` | runnable |
+| `knowledge-warning-103-draft` | a draft requirement no actor reaches produces no diagnostic | runnable |
+| `knowledge-warning-103-deprecated` | a deprecated requirement no actor reaches produces no diagnostic | runnable |
+| `knowledge-warning-105-draft` | a draft Business Rule with no consumer produces no diagnostic | runnable |
+| `knowledge-warning-106-draft` | a draft Domain Term nothing uses produces no diagnostic; its `defined-in` still gives the active context owned language | runnable |
+| `knowledge-warning-107-active` | an active Bounded Context with no owned language produces `PRODUCT107` | runnable |
+| `knowledge-warning-107-draft` | a draft Bounded Context with no owned language produces no diagnostic | runnable |
+| `knowledge-warning-107-retired` | a retired Bounded Context with no owned language produces no diagnostic | runnable |
+| `knowledge-warning-draft-source-counts` | an active Business Rule consumed only by a draft requirement produces no `PRODUCT105` | runnable |
+
+The two active cases add the first coverage for `PRODUCT103` and `PRODUCT107` and pass under the v0.3.0 text. The seven absence cases fail under it: v0.3.0 warns about every non-active artifact in these cases, so an implementation that keeps the old populations fails them with exactly the warning RFC 0182 removes.
+
 ### RFC 0183 evidence coverage views
 
 Planned, not yet runnable. These cases bind only implementations that claim a coverage view. A flat `repo/` plus `expected.json` cannot express them: like the apply cases, they need the case format to name a report invocation and to compare its output.
@@ -191,11 +207,11 @@ Which fixture exercises which diagnostic code, code by code. "Exercises" means t
 | `PRODUCT067` | malformed, orphaned or conflicting citation carrier | not yet covered |
 | `PRODUCT101` | file name not aligned with ID | not yet covered |
 | `PRODUCT102` | retired by [RFC 0112](../rfcs/0112-optional-use-case-journey-context.md); never issued | nothing to cover; `use-case-without-journey` asserts its absence |
-| `PRODUCT103` | requirement unreachable from any actor | not yet covered |
+| `PRODUCT103` | active requirement unreachable from any actor | `knowledge-warning-103-active`; absence for draft and deprecated requirements in `knowledge-warning-103-draft`, `knowledge-warning-103-deprecated` |
 | `PRODUCT104` | deprecated artifact still referenced | not yet covered |
-| `PRODUCT105` | business rule with no consumers | `structured-behaviour-illustrates-no-consumer`, `structured-behaviour-retired-governed-by-no-consumer` |
-| `PRODUCT106` | domain term with no incoming `uses-terms` relationship | `artifact-kinds-valid` demonstrates every permitted semantic source kind; `structured-behaviour-retired-uses-terms-no-usage` |
-| `PRODUCT107` | bounded context with no owned language | not yet covered |
+| `PRODUCT105` | active business rule with no consumers | `structured-behaviour-illustrates-no-consumer`, `structured-behaviour-retired-governed-by-no-consumer`; absence for a draft rule in `knowledge-warning-105-draft` |
+| `PRODUCT106` | active domain term with no incoming `uses-terms` relationship | `artifact-kinds-valid` demonstrates every permitted semantic source kind; `structured-behaviour-retired-uses-terms-no-usage`; absence for a draft term in `knowledge-warning-106-draft` |
+| `PRODUCT107` | active bounded context with no owned language | `knowledge-warning-107-active`; absence for draft and retired contexts in `knowledge-warning-107-draft`, `knowledge-warning-107-retired` |
 | `PRODUCT108` | `approved` change with unresolved open questions | `change-open-questions` |
 | `PRODUCT111` | draft artifact with low-confidence provenance | not yet covered |
 
