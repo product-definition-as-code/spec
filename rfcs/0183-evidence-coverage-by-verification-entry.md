@@ -1,9 +1,10 @@
-# RFC 0000: Evidence coverage by verification entry
+# RFC 0183: Evidence coverage by verification entry
 
 - **Status:** draft
 - **Author(s):** Juan G. Carmona
 - **Created:** 2026-12-19
 - **Issue:** <https://github.com/product-definition-as-code/spec/issues/179>
+- **PR:** [#183](https://github.com/product-definition-as-code/spec/pull/183)
 - **Class:** determination (fills a gap the specification left open; binds only implementations that offer an evidence coverage view, and none does today)
 - **Proposed target:** PDaC specification 0.5.0 (0.4.0 stays reserved for the concluded formal-verification research, which released nothing), serialization `v1alpha2`; no schema or evidence-envelope change
 
