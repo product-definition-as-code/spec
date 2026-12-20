@@ -2,7 +2,7 @@
 id: TERM-A
 type: domain-term
 title: TERM-A
-status: draft
+status: active
 defined-in: BC-A
 ---
 

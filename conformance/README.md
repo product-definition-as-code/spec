@@ -1,6 +1,6 @@
 # Conformance tests
 
-**Status: published and runnable, not yet a complete normative set.** This directory holds the portable conformance tests: a set of fixture repositories plus expected-diagnostics files that any implementation, in any language, can run to verify conformance with the specification. All 147 cases execute via [`pdac-conformance@1.1.0`](https://www.npmjs.com/package/pdac-conformance); operation cases require an explicitly supplied trusted adapter.
+**Status: published and runnable, not yet a complete normative set.** This directory holds the portable conformance tests: a set of fixture repositories plus expected-diagnostics files that any implementation, in any language, can run to verify conformance with the specification. All 156 cases execute via [`pdac-conformance@1.1.0`](https://www.npmjs.com/package/pdac-conformance); operation cases require an explicitly supplied trusted adapter.
 
 ## Design
 
@@ -140,6 +140,39 @@ The planned apply cases (`apply-not-approved`, `apply-baseline-drift`, `apply-in
 
 The three configuration fixtures specify `exitCode` because invalid configuration MUST exit `2` before validation. `pdac-conformance@1.1.0` asserts that exit code independently for every configured implementation command. A skipped case is not conformance evidence.
 
+### RFC 0182 knowledge warning populations
+
+| Case | Verifies | Status |
+| --- | --- | --- |
+| `knowledge-warning-103-active` | an active requirement no actor reaches produces `PRODUCT103` | runnable |
+| `knowledge-warning-103-draft` | a draft requirement no actor reaches produces no diagnostic | runnable |
+| `knowledge-warning-103-deprecated` | a deprecated requirement no actor reaches produces no diagnostic | runnable |
+| `knowledge-warning-105-draft` | a draft Business Rule with no consumer produces no diagnostic | runnable |
+| `knowledge-warning-106-draft` | a draft Domain Term nothing uses produces no diagnostic; its `defined-in` still gives the active context owned language | runnable |
+| `knowledge-warning-107-active` | an active Bounded Context with no owned language produces `PRODUCT107` | runnable |
+| `knowledge-warning-107-draft` | a draft Bounded Context with no owned language produces no diagnostic | runnable |
+| `knowledge-warning-107-retired` | a retired Bounded Context with no owned language produces no diagnostic | runnable |
+| `knowledge-warning-draft-source-counts` | an active Business Rule consumed only by a draft requirement produces no `PRODUCT105` | runnable |
+
+The two active cases add the first coverage for `PRODUCT103` and `PRODUCT107` and pass under the v0.3.0 text. The seven absence cases fail under it: v0.3.0 warns about every non-active artifact in these cases, so an implementation that keeps the old populations fails them with exactly the warning RFC 0182 removes.
+
+Eight existing cases expected one of these warnings on a `draft` artifact: `impact-constraint-empty`, `impact-governance-edge-added`, `impact-governance-edge-removed`, `impact-product-scope-narrow` and `impact-product-scope-widen` (`PRODUCT103` on `CON-A`); `lifecycle-retired-does-not-consume-knowledge` (`PRODUCT105` on `BR-A`, `PRODUCT106` on `TERM-A`); `lifecycle-subject-missing` and `lifecycle-warning-population-retired` (`PRODUCT106` on `TERM-A`). The warned artifact in each is now `active`, in the baseline and in any proposed copy. The expected diagnostics are unchanged, the cases still test what they tested, and they hold under both 0.3.0 and 0.5.0.
+
+The seven absence cases bind 0.5.0 claims only. Both versions use `v1alpha2`, and the case format does not record a version: a claim is attributed by the specification revision it ran against ([RFC 0182 → Version selection](../rfcs/0182-knowledge-warnings-cover-active-artifacts.md#version-selection)). A 0.3.0 claim runs against the released v0.3.0 revision; a 0.5.0 claim runs against the 0.5.0 revision and selects 0.5.0 in the implementation command.
+
+### RFC 0183 evidence coverage views
+
+Planned, not yet runnable. These cases bind only implementations that claim a coverage view. A flat `repo/` plus `expected.json` cannot express them: like the apply cases, they need the case format to name a report invocation and to compare its output.
+
+| Case | Verifies | Status |
+| --- | --- | --- |
+| `coverage-anchored-entry` | an anchored result supports its entry and not the unanchored sibling | planned |
+| `coverage-unanchored-entry` | an unanchored result supports an inline entry without an `id` | planned |
+| `coverage-requirement-level` | an unanchored result on a requirement with only anchored entries is reported at requirement level | planned |
+| `coverage-scenario-ref` | a `scenario-ref` entry is supported by a Structured Behaviour result, not by a requirement result | planned |
+| `coverage-mixed-outcomes` | a current passed and a current failed result on one entry are both reported | planned |
+| `coverage-stale-passed` | a stale passed result is counted as stale, not current | planned |
+
 ## Diagnostic coverage
 
 Which fixture exercises which diagnostic code, code by code. "Exercises" means the case expects the diagnostic and fails an implementation that does not emit it; the zero-diagnostic cases (`artifact-kinds-valid`, `citation-current`, `configuration-custom-root`, `digest-bytes-not-text`, `greenfield-first-increment`, `dedicated-topology`, `structured-behaviour-quality-reference`, `structured-behaviour-change-add`, `structured-behaviour-change-modify`, `structured-behaviour-citation-current`, `structured-behaviour-citation-unaffected` and `use-case-without-journey`) additionally fail an implementation that emits any of these codes where none is warranted, and `citation-tampered-and-stale` asserts the *absence* of `PRODUCT061` next to the `PRODUCT062` it expects. Codes marked not yet covered are honest gaps: a badge computed from these tests says nothing about them. The retired codes (`PRODUCT030`-`PRODUCT032`, `PRODUCT040`-`PRODUCT041`, `PRODUCT043`-`PRODUCT044`, `PRODUCT102`, `PRODUCT109`, `PRODUCT110`) and the reserved `PRODUCT070`-`PRODUCT079` band are never issued, so they have nothing to cover.
@@ -178,11 +211,11 @@ Which fixture exercises which diagnostic code, code by code. "Exercises" means t
 | `PRODUCT067` | malformed, orphaned or conflicting citation carrier | not yet covered |
 | `PRODUCT101` | file name not aligned with ID | not yet covered |
 | `PRODUCT102` | retired by [RFC 0112](../rfcs/0112-optional-use-case-journey-context.md); never issued | nothing to cover; `use-case-without-journey` asserts its absence |
-| `PRODUCT103` | requirement unreachable from any actor | not yet covered |
+| `PRODUCT103` | active requirement unreachable from any actor | `knowledge-warning-103-active`; absence for draft and deprecated requirements in `knowledge-warning-103-draft`, `knowledge-warning-103-deprecated` |
 | `PRODUCT104` | deprecated artifact still referenced | not yet covered |
-| `PRODUCT105` | business rule with no consumers | `structured-behaviour-illustrates-no-consumer`, `structured-behaviour-retired-governed-by-no-consumer` |
-| `PRODUCT106` | domain term with no incoming `uses-terms` relationship | `artifact-kinds-valid` demonstrates every permitted semantic source kind; `structured-behaviour-retired-uses-terms-no-usage` |
-| `PRODUCT107` | bounded context with no owned language | not yet covered |
+| `PRODUCT105` | active business rule with no consumers | `structured-behaviour-illustrates-no-consumer`, `structured-behaviour-retired-governed-by-no-consumer`; absence for a draft rule in `knowledge-warning-105-draft` |
+| `PRODUCT106` | active domain term with no incoming `uses-terms` relationship | `artifact-kinds-valid` demonstrates every permitted semantic source kind; `structured-behaviour-retired-uses-terms-no-usage`; absence for a draft term in `knowledge-warning-106-draft` |
+| `PRODUCT107` | active bounded context with no owned language | `knowledge-warning-107-active`; absence for draft and retired contexts in `knowledge-warning-107-draft`, `knowledge-warning-107-retired` |
 | `PRODUCT108` | `approved` change with unresolved open questions | `change-open-questions` |
 | `PRODUCT111` | draft artifact with low-confidence provenance | not yet covered |
 

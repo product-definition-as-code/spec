@@ -7,9 +7,9 @@ This page is the single source of truth for what each public surface of Product 
 | Surface | Status |
 | --- | --- |
 | PDaC methodology | Experimental, open RFC |
-| PDaC specification | v0.3.0 released, serialization v1alpha2, extracted from one implementation, not yet independently implemented. Every chapter is at most `draft` until v1.0 |
+| PDaC specification | v0.5.0 released, serialization v1alpha2, extracted from one implementation, not yet independently implemented. Every chapter is at most `draft` until v1.0 |
 | ProductShape | Reference implementation and design origin |
-| Conformance | 147/147 executable v0.3.0/v1alpha2 cases pass against published ProductShape 0.26.1 with runner 1.1.0 and its trusted operation adapter. No skips. The suite does not cover every normative rule. Exact revisions, legacy regression and limitations: [release evidence](docs/releases/v0.3.0.md). |
+| Conformance | 156/156 executable v0.5.0/v1alpha2 cases pass against published ProductShape 0.27.0 with runner 1.1.0 and its trusted operation adapter. No skips. The suite does not cover every normative rule. Exact revisions, the 0.3.0 regression and limitations: [release evidence](docs/releases/v0.5.0.md). |
 | Adoption | One listed adopter (ProductShape itself) |
 | Governance | Founder-led, pro tempore, with published decision records |
 
@@ -19,7 +19,7 @@ These are different dimensions, not one number. Every conformance claim MUST ide
 
 | Dimension | Current | Governs |
 | --- | --- | --- |
-| Method / spec version | 0.3.0 | Semantic rules |
+| Method / spec version | 0.5.0 | Semantic rules |
 | Serialization version | v1alpha2 | File representation and authoritative schemas; paired with the method/spec version to select the accepted document set |
 | Conformance suite | the conformance tests in this repository, run by [`pdac-conformance`](https://www.npmjs.com/package/pdac-conformance) | Executable rule fixtures |
 | Reference implementation | `@prodshape/cli` (see [npm](https://www.npmjs.com/package/@prodshape/cli) for current) | Tool behaviour |
@@ -37,7 +37,7 @@ These are release gates, not aspirations to be waived:
 
 Until every gate is met, the accurate description of this work is: an open RFC methodology with a working reference implementation.
 
-v0.3.0 selects serialization `v1alpha2`, including the explicit Rule/Use Case governance migration. Releasing this pair does not satisfy the independent-implementation or other v1.0 maturity gates. See the [release evidence](docs/releases/v0.3.0.md) and [migration guide](docs/migrations/v0.3.0.md).
+v0.3.0 selected serialization `v1alpha2`, including the explicit Rule/Use Case governance migration. v0.5.0 keeps `v1alpha2` and changes semantics only; a tool selects the specification version explicitly. Releasing these pairs does not satisfy the independent-implementation or other v1.0 maturity gates. See the [v0.5.0 release evidence](docs/releases/v0.5.0.md) and the [v0.3.0 migration guide](docs/migrations/v0.3.0.md).
 
 ## Completed formal-verification research
 

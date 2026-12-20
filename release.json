@@ -1,7 +1,7 @@
 {
-  "methodVersion": "0.3.0",
+  "methodVersion": "0.5.0",
   "serializationVersion": "v1alpha2",
-  "specRevision": "197353d4ab82e107ec277458bf81354617d62e7b",
+  "specRevision": "3b5b9ca77d36f65657c07686f2ec855400af4b17",
   "runner": {
     "package": "pdac-conformance",
     "version": "1.1.0",
@@ -9,10 +9,10 @@
   },
   "implementation": {
     "package": "@prodshape/cli",
-    "version": "0.26.1",
-    "revision": "91a9bcb7cc1eb48abb6647d89f8c28c4489dd24a",
-    "sha256": "e4664bb263e821b595ff72e1b44bf7c39d6be840e9d3123326b23b448912dfa3"
+    "version": "0.27.0",
+    "revision": "8a805886b10919c60ed224b2bbcaac7baf84f488",
+    "sha256": "27c253f0290946363a941b91f164ef2007c47c33cb40d36a98b791ca7e09da7d"
   },
-  "evidence": "docs/releases/v0.3.0-evidence/v030-registry-conformance.json",
-  "cases": 147
+  "evidence": "docs/releases/v0.5.0-evidence/v050-registry-conformance.json",
+  "cases": 156
 }

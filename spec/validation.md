@@ -93,11 +93,11 @@ Diagnostic codes are stable and are never renumbered or reused. `PRODUCT030`-`PR
 | `PRODUCT029` | Unacknowledged model-impact cause during Product Change validation |
 | `PRODUCT061` | Stale citation: target resolves but canonical content changed since the citation                                                                                   |
 | `PRODUCT101` | Artifact file name not aligned with its ID                                                                                                                         |
-| `PRODUCT103` | Requirement not reachable from any actor (see [Relationships → Reachability](relationships.md#reachability)); product-wide constraints are reachable by definition |
+| `PRODUCT103` | Active requirement not reachable from any actor (see [Relationships → Reachability](relationships.md#reachability)); product-wide constraints are reachable by definition |
 | `PRODUCT104` | Deprecated artifact still referenced by an active artifact                                                                                                         |
-| `PRODUCT105` | Business rule with no consumers                                                                                                                                    |
-| `PRODUCT106` | Domain term unused under the canonical usage relationship set                                                                                                           |
-| `PRODUCT107` | Bounded context with no owned domain language                                                                                                                      |
+| `PRODUCT105` | Active business rule with no consumers                                                                                                                             |
+| `PRODUCT106` | Active domain term unused under the canonical usage relationship set                                                                                                           |
+| `PRODUCT107` | Active bounded context with no owned domain language                                                                                                               |
 | `PRODUCT108` | Product Change in status `approved` with an unresolved question (a list item) under `## Open Questions`                                                            |
 | `PRODUCT111` | Draft artifact whose `provenance.confidence` is `low`                                                                                                              |
 | `PRODUCT112` | Non-initial state unreachable from the initial state in an active Domain Lifecycle |
@@ -111,7 +111,7 @@ Existing diagnostics apply to Structured Behaviour and its relationships without
 
 `PRODUCT007` covers a source relationship entry whose resolved target has a known but disallowed artifact type. When prefix typing also makes that target artifact violate ID/type alignment, an implementation MUST emit both `PRODUCT004` against the target artifact and `PRODUCT007` against the source relationship entry.
 
-Retired Business Rules and Domain Terms MUST be excluded from the `PRODUCT105` and `PRODUCT106` warning populations. An active Structured Behaviour that references one still produces `PRODUCT008`, but the retired target does not receive either warning. The exact relationships that count as consumption and usage are defined in [Relationships](relationships.md#knowledge-warning-relationship-sets).
+The `PRODUCT103`, `PRODUCT105`, `PRODUCT106` and `PRODUCT107` warning populations contain `active` artifacts only: a `draft`, `deprecated` or `retired` artifact MUST NOT receive any of these warnings ([RFC 0182](../rfcs/0182-knowledge-warnings-cover-active-artifacts.md)). An artifact outside a population still counts as the source of a relationship that makes another artifact reachable, consumed or used. An active Structured Behaviour that references a retired Business Rule or Domain Term still produces `PRODUCT008`, but the retired target receives neither `PRODUCT105` nor `PRODUCT106`. The exact relationships that count as consumption and usage are defined in [Relationships](relationships.md#knowledge-warning-relationship-sets).
 
 ## Emission granularity and attribution
 

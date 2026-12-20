@@ -1,6 +1,6 @@
 # Schemas
 
-**These JSON Schemas are normative.** They define the serialization contract (PDaC v0.3.0: `v1alpha2`; retained v0.2.0: `v1alpha1`) for every artifact kind, repository configuration and citation sidecar: closed shapes, allowed values and required fields that the specification text describes in prose. Where prose and schema disagree, the schema wins and the prose has a bug.
+**These JSON Schemas are normative.** They define the serialization contract (PDaC v0.5.0 and v0.3.0: `v1alpha2`; retained v0.2.0: `v1alpha1`) for every artifact kind, repository configuration and citation sidecar: closed shapes, allowed values and required fields that the specification text describes in prose. Where prose and schema disagree, the schema wins and the prose has a bug.
 
 They were extracted from the reference implementation ([ProductShape](https://github.com/juangcarmona/productshape), commit `e00f67e`), which developed and validated them against a self-hosted product model. From this point forward this repository is their home: implementations, including the reference one, consume released schema versions from here. Migrating ProductShape to consume these released schemas instead of its internal copies is tracked work, not an assumption.
 
@@ -14,4 +14,4 @@ The RFC 0084 expansion of `v1alpha1` is backward compatible under that rule. Rep
 
 The case-insensitive form of the `structuredBehaviourClause` keyword prohibition is not an exception to that rule. No released `v1alpha1` schema set contained `structuredBehaviourClause` at all, so narrowing it before release invalidates no document any released set accepted. It is narrowed now precisely because doing so after release would not be backward compatible.
 
-Specification 0.3.0 uses the complete `v1alpha2` set, including Domain Lifecycle and external Verification Evidence. `v1alpha1` remains unchanged for v0.2. Removing Use Case targets from Business Rule `applies-to` is a breaking serialization change, so this is not an additive update to v1alpha1. The evidence envelope has its own initial format label, `pdac-verification-evidence/v1alpha1`, independent of the model schema directory. See the [migration guide](../docs/migrations/v0.3.0.md).
+Specifications 0.3.0 and 0.5.0 use the complete `v1alpha2` set, including Domain Lifecycle and external Verification Evidence. `v1alpha1` remains unchanged for v0.2. Removing Use Case targets from Business Rule `applies-to` is a breaking serialization change, so this is not an additive update to v1alpha1. The evidence envelope has its own initial format label, `pdac-verification-evidence/v1alpha1`, independent of the model schema directory. See the [migration guide](../docs/migrations/v0.3.0.md).
