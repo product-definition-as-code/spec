@@ -4,7 +4,7 @@ Known implementations of the Product Definition as Code specification.
 
 | Implementation | Language | Spec version targeted | Conformance | Notes |
 | --- | --- | --- | --- | --- |
-| [ProductShape](https://github.com/juangcarmona/productshape) | TypeScript | 0.3.0 / v1alpha2 | 147/147 cases; zero failures, errors or skips. Published `@prodshape/cli@0.26.1`, runner 1.1.0, trusted operation adapter; 2026-11-26. [Raw evidence and reproduction](docs/releases/v0.3.0.md). | Reference implementation; optional external Verification Evidence included; no claim of independent validation or complete normative coverage. |
+| [ProductShape](https://github.com/juangcarmona/productshape) | TypeScript | 0.5.0 / v1alpha2 (also 0.3.0) | 156/156 cases under 0.5.0; zero failures, errors or skips. Published `@prodshape/cli@0.27.0`, runner 1.1.0, trusted operation adapter; 2026-12-20. The same package passes the 147 v0.3.0 cases with no version selected. [Raw evidence and reproduction](docs/releases/v0.5.0.md). | Reference implementation; optional external Verification Evidence included; no claim of independent validation or complete normative coverage. |
 
 ### Historical v0.2.0 record
 

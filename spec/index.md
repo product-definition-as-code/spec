@@ -1,6 +1,6 @@
 # Product Definition as Code: Specification
 
-> **Status: v0.3.0 released; serialization `v1alpha2`.** See the [release and qualification record](../docs/releases/v0.3.0.md). Released v0.2.0/v1alpha1 remains available unchanged.
+> **Status: v0.5.0 released; serialization `v1alpha2`.** See the [release and qualification record](../docs/releases/v0.5.0.md). Released v0.3.0/v1alpha2 and v0.2.0/v1alpha1 remain available unchanged.
 
 This is the normative specification for Product Definition as Code; the chapters below define its terms, contracts and conformance criteria.
 
