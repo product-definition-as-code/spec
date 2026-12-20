@@ -105,6 +105,7 @@ The following cases complete the executable RFC 0084 matrix:
 | `structured-behaviour-illustrates-no-consumer` | `illustrates` does not suppress `PRODUCT105` | runnable |
 | `structured-behaviour-retired-governed-by-no-consumer` | retired `governed-by` source does not suppress `PRODUCT105` | runnable |
 | `structured-behaviour-retired-uses-terms-no-usage` | retired Structured Behaviour term use does not suppress `PRODUCT106` | runnable |
+| `domain-term-prose-only-no-usage` | a Domain Term named only in body prose still produces `PRODUCT106` | runnable |
 
 The retired Business Rule and Domain Term target cases assert `PRODUCT008` alone because retired targets are outside the `PRODUCT105` and `PRODUCT106` warning populations. Each relationship-negative case asserts the source artifact, exact field and target, including the exact `verification[].scenario-ref` spelling.
 
@@ -122,7 +123,7 @@ The two Structured Behaviour semantic-keyword cases also assert `field: /given/0
 
 No new-field fixture isolates `PRODUCT007`. The new schemas admit only allowed target prefixes, so a resolving artifact with an admitted prefix but a disallowed type also violates that artifact's ID/type alignment. A conforming implementation emits both `PRODUCT004` against the target artifact and `PRODUCT007` against the source relationship entry, but the two subjects prevent one fixture from isolating one normative clause under the case convention.
 
-The prose-only case the RFC promised, a Domain Term named only in body prose and in no `uses-terms` list, still producing `PRODUCT106`, is not yet added. [#95](https://github.com/product-definition-as-code/spec/issues/95) tracks adding it.
+`domain-term-prose-only-no-usage` is the prose-only case the RFC promised: a Domain Term named only in body prose and in no `uses-terms` list still produces `PRODUCT106`.
 
 ### RFC 0112 optional journey context
 
@@ -214,7 +215,7 @@ Which fixture exercises which diagnostic code, code by code. "Exercises" means t
 | `PRODUCT103` | active requirement unreachable from any actor | `knowledge-warning-103-active`; absence for draft and deprecated requirements in `knowledge-warning-103-draft`, `knowledge-warning-103-deprecated` |
 | `PRODUCT104` | deprecated artifact still referenced | not yet covered |
 | `PRODUCT105` | active business rule with no consumers | `structured-behaviour-illustrates-no-consumer`, `structured-behaviour-retired-governed-by-no-consumer`; absence for a draft rule in `knowledge-warning-105-draft` |
-| `PRODUCT106` | active domain term with no incoming `uses-terms` relationship | `artifact-kinds-valid` demonstrates every permitted semantic source kind; `structured-behaviour-retired-uses-terms-no-usage`; absence for a draft term in `knowledge-warning-106-draft` |
+| `PRODUCT106` | active domain term with no incoming `uses-terms` relationship | `artifact-kinds-valid` demonstrates every permitted semantic source kind; `structured-behaviour-retired-uses-terms-no-usage`; `domain-term-prose-only-no-usage`; absence for a draft term in `knowledge-warning-106-draft` |
 | `PRODUCT107` | active bounded context with no owned language | `knowledge-warning-107-active`; absence for draft and retired contexts in `knowledge-warning-107-draft`, `knowledge-warning-107-retired` |
 | `PRODUCT108` | `approved` change with unresolved open questions | `change-open-questions` |
 | `PRODUCT111` | draft artifact with low-confidence provenance | not yet covered |
