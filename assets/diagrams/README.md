@@ -32,7 +32,18 @@ Nothing is ever re-uploaded to another host. A diagram that needs to appear some
 | `pdac-7-definition-ahead-of-implementation.png` | Why should the product definition not trail the code? |
 | `pdac-8-verification-derivation-and-continuity.png` | How do we know the implementation still satisfies the accepted definition? |
 
+PDaC-9 to PDaC-12 draw the four values of the [manifesto](../../MANIFESTO.md). The green tick marks the side valued more; the side in grey still has value.
+
+| File | Value |
+| --- | --- |
+| `pdac-9-defined-product.png` | A defined product over a queue of tickets |
+| `pdac-10-explicit-change.png` | Explicit change over casual edits |
+| `pdac-11-typed-relationships.png` | Typed relationships over organized documents |
+| `pdac-12-human-judgment.png` | Human judgment over machine confidence |
+
 ## Conventions
+
+Each artifact kind has the colour that the ProductShape Product Explorer gives it in its light theme. Navy marks everything that is not a kind. Green, amber and red mark states, and a word or a shape always says the same thing.
 
 File names are lowercase kebab-case, prefixed `pdac-<n>-`, matching the diagram number. The number is part of the identity: `PDaC-6` is referred to by number in prose and in captions.
 
@@ -40,13 +51,17 @@ Each embedded figure carries a caption naming the question it answers, its non-n
 
 ## Changing a diagram
 
-There are no vector sources. A correction means regenerating the PNG upstream and replacing the file here under the same name, so that every reference picks it up. Re-run the optimization below before committing; the unoptimized exports are roughly ten times larger.
+Each PNG has an SVG with the same name beside it. Edit the SVG, render it in a browser at its own width and height, and save the result over the PNG so that every reference picks it up. Commit both files, and update the text alternative wherever the figure appears.
+
+Optimize the PNG before committing:
 
 ```
 sharp(src).png({ palette: true, colors: 128, dither: 0, effort: 10 })
 ```
 
-`dither: 0` is load-bearing. At the default the whiteboard grid dithers into noise that triples the file size for no visual gain.
+The SVGs embed the Nunito Sans and JetBrains Mono fonts, reduced to basic Latin characters. Both fonts use the [SIL Open Font License](https://openfontlicense.org/). A character outside that set falls back to another font, so check the render.
+
+Keep a figure to names, arrow labels and states. Questions, notes and conclusions belong in the caption or the page around it.
 
 ## Licence
 
