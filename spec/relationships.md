@@ -2,7 +2,7 @@
 
 The relationships are the methodology: they connect intent (actors), behaviour (journeys, use cases), knowledge (rules, terms, contexts) and obligations (requirements), and they carry traceability through Product Changes.
 
-![Impact analysis drawn as a blast radius around a changed rule. BR-REFUND-001, now 14 days and marked changed, sits at the centre. It governs UC-REFUND-002, inside the depth 1 ring. That appears in JRN-CUSTOMER-001, inside the depth 2 ring. Both are marked affected. The journey involves ACT-CUSTOMER-001, which lies outside the rings and is marked not reached. Outside the rings, an SDD spec cites the rule and is marked stale, because the rule it cites has changed. A note reads: you choose the direction and the depth. The closing line reads: PDaC detects impact, consumers decide what to do.](../assets/diagrams/pdac-6-impact-analysis.png)
+![Impact analysis drawn as a blast radius around a changed rule. BR-REFUND-001, now 14 days and marked changed, sits at the centre. It governs UC-REFUND-002, inside the depth 1 ring. That appears in JRN-CUSTOMER-001, inside the depth 2 ring. Both are marked affected. The journey involves ACT-CUSTOMER-001, which lies outside the rings and is marked not reached. Outside the rings, an SDD spec cites the rule and is marked stale, because the rule it cites has changed.](../assets/diagrams/pdac-6-impact-analysis.png)
 
 _Figure PDaC-6 - what happens when one part of the product changes? Non-normative: the arrows are readable prose and some point in the derived direction. The canonical vocabulary below is authoritative._
 
