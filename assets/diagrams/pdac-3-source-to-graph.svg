@@ -30,21 +30,21 @@
 <text x="64" y="350" font-size="20" class="mono" style="fill:#00246b" text-anchor="start">…</text>
 <path d="M357 190h92l18 18v122h-110z" fill="#fff" stroke="#00246b" stroke-width="3" stroke-linejoin="round" /><path d="M371 220h82" stroke="#00246b" stroke-width="4"/><path d="M371 235h66" stroke="#00246b" stroke-width="4"/><path d="M371 250h82" stroke="#00246b" stroke-width="4"/><path d="M371 265h66" stroke="#00246b" stroke-width="4"/>
 <circle cx="462" cy="322" r="28" fill="#22734c"/><path d="M449.4 322l9.24 10.08l16.8 -19.599999999999998" fill="none" stroke="#fff" stroke-width="6.72"/>
-<rect x="588" y="132" width="98" height="40" rx="8" fill="#fff" stroke="#22734c" stroke-width="2.6" /><text x="637" y="161" font-size="22" class="mono c" style="fill:#22734c">ACT-</text>
-<rect x="692" y="132" width="98" height="40" rx="8" fill="#fff" stroke="#1440c8" stroke-width="2.6" /><text x="741" y="161" font-size="22" class="mono c" style="fill:#1440c8">JRN-</text>
-<rect x="588" y="178" width="98" height="40" rx="8" fill="#fff" stroke="#6d28c9" stroke-width="2.6" /><text x="637" y="207" font-size="22" class="mono c" style="fill:#6d28c9">UC-</text>
-<rect x="692" y="178" width="98" height="40" rx="8" fill="#fff" stroke="#d98f0e" stroke-width="2.6" /><text x="741" y="207" font-size="22" class="mono c" style="fill:#d98f0e">BR-</text>
-<rect x="588" y="224" width="98" height="40" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2.6" /><text x="637" y="253" font-size="22" class="mono c" style="fill:#c2410c">TERM-</text>
-<rect x="692" y="224" width="98" height="40" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2.6" /><text x="741" y="253" font-size="22" class="mono c" style="fill:#c2410c">BC-</text>
-<rect x="588" y="270" width="98" height="40" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="2.6" /><text x="637" y="299" font-size="22" class="mono c" style="fill:#b91c1c">FR-</text>
-<rect x="692" y="270" width="98" height="40" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="2.6" /><text x="741" y="299" font-size="22" class="mono c" style="fill:#b91c1c">QR-</text>
-<rect x="588" y="316" width="98" height="40" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="2.6" /><text x="637" y="345" font-size="22" class="mono c" style="fill:#b91c1c">CON-</text>
-<rect x="692" y="316" width="98" height="40" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2.6" /><text x="741" y="345" font-size="22" class="mono c" style="fill:#0f766e">SB-</text>
+<rect x="588" y="132" width="98" height="40" rx="8" fill="#fff" stroke="#2359b5" stroke-width="2.6" /><text x="637" y="161" font-size="22" class="mono c" style="fill:#2359b5">ACT-</text>
+<rect x="692" y="132" width="98" height="40" rx="8" fill="#fff" stroke="#6941c6" stroke-width="2.6" /><text x="741" y="161" font-size="22" class="mono c" style="fill:#6941c6">JRN-</text>
+<rect x="588" y="178" width="98" height="40" rx="8" fill="#fff" stroke="#18794e" stroke-width="2.6" /><text x="637" y="207" font-size="22" class="mono c" style="fill:#18794e">UC-</text>
+<rect x="692" y="178" width="98" height="40" rx="8" fill="#fff" stroke="#b54708" stroke-width="2.6" /><text x="741" y="207" font-size="22" class="mono c" style="fill:#b54708">BR-</text>
+<rect x="588" y="224" width="98" height="40" rx="8" fill="#fff" stroke="#8a6100" stroke-width="2.6" /><text x="637" y="253" font-size="22" class="mono c" style="fill:#8a6100">TERM-</text>
+<rect x="692" y="224" width="98" height="40" rx="8" fill="#fff" stroke="#0b7285" stroke-width="2.6" /><text x="741" y="253" font-size="22" class="mono c" style="fill:#0b7285">BC-</text>
+<rect x="588" y="270" width="98" height="40" rx="8" fill="#fff" stroke="#b0287a" stroke-width="2.6" /><text x="637" y="299" font-size="22" class="mono c" style="fill:#b0287a">FR-</text>
+<rect x="692" y="270" width="98" height="40" rx="8" fill="#fff" stroke="#56607a" stroke-width="2.6" /><text x="741" y="299" font-size="22" class="mono c" style="fill:#56607a">QR-</text>
+<rect x="588" y="316" width="98" height="40" rx="8" fill="#fff" stroke="#b42318" stroke-width="2.6" /><text x="637" y="345" font-size="22" class="mono c" style="fill:#b42318">CON-</text>
+<rect x="692" y="316" width="98" height="40" rx="8" fill="#fff" stroke="#466c10" stroke-width="2.6" /><text x="741" y="345" font-size="22" class="mono c" style="fill:#466c10">SB-</text>
 <rect x="640" y="362" width="98" height="40" rx="8" fill="#fff" stroke="#8a2fb0" stroke-width="2.6" /><text x="689" y="391" font-size="22" class="mono c" style="fill:#8a2fb0">LC-</text>
-<rect x="872" y="150" width="188" height="64" rx="8" fill="#d98f0e" stroke="#d98f0e" stroke-width="2.6" /><text x="966" y="191" font-size="25" class="mono c" style="fill:#fff">BR-014</text>
+<rect x="872" y="150" width="188" height="64" rx="8" fill="#b54708" stroke="#b54708" stroke-width="2.6" /><text x="966" y="191" font-size="25" class="mono c" style="fill:#fff">BR-014</text>
 <path d="M910,214L910,295" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M910,310L919 293L901 293Z" fill="#00246b"/>
 <text x="928" y="270" font-size="25" class="m" style="fill:#00246b" text-anchor="start">applies to</text>
-<rect x="872" y="312" width="188" height="64" rx="8" fill="#6d28c9" stroke="#6d28c9" stroke-width="2.6" /><text x="966" y="353" font-size="25" class="mono c" style="fill:#fff">UC-003</text>
+<rect x="872" y="312" width="188" height="64" rx="8" fill="#18794e" stroke="#18794e" stroke-width="2.6" /><text x="966" y="353" font-size="25" class="mono c" style="fill:#fff">UC-003</text>
 <g transform="translate(1160 266) scale(0.77)"><path d="M0,0L70,-34" stroke="#00246b" stroke-width="3.2"/><path d="M0,0L70,34" stroke="#00246b" stroke-width="3.2"/><path d="M70,-34L145,0" stroke="#00246b" stroke-width="3.2"/><path d="M70,34L145,0" stroke="#00246b" stroke-width="3.2"/><path d="M145,0L215,-34" stroke="#00246b" stroke-width="3.2"/><path d="M145,0L215,34" stroke="#00246b" stroke-width="3.2"/><circle cx="0" cy="0" r="13" fill="#fff" stroke="#00246b" stroke-width="3.2"/><circle cx="70" cy="-34" r="13" fill="#fff" stroke="#00246b" stroke-width="3.2"/><circle cx="70" cy="34" r="13" fill="#fff" stroke="#00246b" stroke-width="3.2"/><circle cx="145" cy="0" r="13" fill="#fff" stroke="#00246b" stroke-width="3.2"/><circle cx="215" cy="-34" r="13" fill="#fff" stroke="#00246b" stroke-width="3.2"/><circle cx="215" cy="34" r="13" fill="#fff" stroke="#00246b" stroke-width="3.2"/></g>
 <rect x="1405" y="24" width="225" height="390" rx="28" fill="#f3f6fd" stroke="#c9d5f2" stroke-width="3" />
 <text x="1517" y="68" font-size="30" class="b" style="fill:#00246b" text-anchor="middle">Views</text>

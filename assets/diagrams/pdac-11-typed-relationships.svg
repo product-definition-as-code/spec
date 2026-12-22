@@ -3,16 +3,16 @@
 <rect width="1000" height="600" fill="#fefefe"/>
 <text x="500" y="62" text-anchor="middle" font-size="43"><tspan class="b" style="fill:#00246b">Typed relationships</tspan><tspan class="m" style="fill:#7b8496"> over organized documents.</tspan></text>
 <rect x="20" y="100" width="620" height="480" rx="28" fill="#f3f6fd" stroke="#c9d5f2" stroke-width="3" /><rect x="664" y="100" width="316" height="480" rx="28" fill="#f6f7f9" stroke="#c5cad4" stroke-width="3" /><circle cx="330" cy="100" r="29" fill="#fefefe"/><circle cx="330" cy="100" r="23" fill="#22734c"/><path d="M319.65 100l7.590000000000001 8.28l13.799999999999999 -16.099999999999998" fill="none" stroke="#fff" stroke-width="5.52"/><circle cx="652" cy="340" r="32" fill="#fff" stroke="#00246b" stroke-width="3"/><text x="652" y="350" font-size="31" class="b" style="fill:#00246b" text-anchor="middle">vs</text>
-<rect x="60" y="308" width="250" height="64" rx="8" fill="#d98f0e" stroke="#d98f0e" stroke-width="2.6" /><text x="185" y="349" font-size="27" class="mono c" style="fill:#fff">BR-REFUND-001</text>
+<rect x="60" y="308" width="250" height="64" rx="8" fill="#b54708" stroke="#b54708" stroke-width="2.6" /><text x="185" y="349" font-size="27" class="mono c" style="fill:#fff">BR-REFUND-001</text>
 <path d="M185,308L185 190Q185 176 199 176L351,176" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M366,176L349 167L349 185Z" fill="#00246b"/>
 <text x="204" y="160" font-size="30" class="m" style="fill:#00246b" text-anchor="start">applies to</text>
-<rect x="370" y="145" width="240" height="62" rx="8" fill="#6d28c9" stroke="#6d28c9" stroke-width="2.6" /><text x="490" y="185" font-size="27" class="mono c" style="fill:#fff">UC-REFUND</text>
+<rect x="370" y="145" width="240" height="62" rx="8" fill="#18794e" stroke="#18794e" stroke-width="2.6" /><text x="490" y="185" font-size="27" class="mono c" style="fill:#fff">UC-REFUND</text>
 <path d="M310 340L349 340" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M366 340L349 331L349 349Z" fill="#00246b"/>
-<rect x="370" y="308" width="240" height="64" rx="8" fill="#c2410c" stroke="#c2410c" stroke-width="2.6" /><text x="490" y="349" font-size="26" class="mono c" style="fill:#fff">TERM-DELIVERY</text>
+<rect x="370" y="308" width="240" height="64" rx="8" fill="#8a6100" stroke="#8a6100" stroke-width="2.6" /><text x="490" y="349" font-size="26" class="mono c" style="fill:#fff">TERM-DELIVERY</text>
 <text x="490" y="414" font-size="30" class="m" style="fill:#00246b" text-anchor="middle">uses term</text>
 <path d="M370,502L199 502Q185 502 185 488L185,391" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M185,376L176 393L194 393Z" fill="#00246b"/>
 <text x="204" y="486" font-size="30" class="m" style="fill:#00246b" text-anchor="start">illustrates</text>
-<rect x="370" y="471" width="240" height="62" rx="8" fill="#0f766e" stroke="#0f766e" stroke-width="2.6" /><text x="490" y="511" font-size="27" class="mono c" style="fill:#fff">SB-LAST-DAY</text>
+<rect x="370" y="471" width="240" height="62" rx="8" fill="#466c10" stroke="#466c10" stroke-width="2.6" /><text x="490" y="511" font-size="27" class="mono c" style="fill:#fff">SB-LAST-DAY</text>
 <path d="M706 138h14l5 6h17v24h-36z" fill="#c5cad4" stroke="#7b8496" stroke-width="3"/><text x="756" y="164" font-size="30" class="m" style="fill:#7b8496" text-anchor="start">rules</text>
 <path d="M748 206h18l8 8v24h-26z" fill="#fff" stroke="#7b8496" stroke-width="3"/><text x="798" y="234" font-size="30" class="m" style="fill:#7b8496" text-anchor="start">refund.md</text>
 <path d="M706 278h14l5 6h17v24h-36z" fill="#c5cad4" stroke="#7b8496" stroke-width="3"/><text x="756" y="304" font-size="30" class="m" style="fill:#7b8496" text-anchor="start">terms</text>

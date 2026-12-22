@@ -43,6 +43,8 @@ PDaC-9 to PDaC-12 draw the four values of the [manifesto](../../MANIFESTO.md). T
 
 ## Conventions
 
+Each artifact kind has the colour that the ProductShape Product Explorer gives it in its light theme. Navy marks everything that is not a kind. Green, amber and red mark states, and a word or a shape always says the same thing.
+
 File names are lowercase kebab-case, prefixed `pdac-<n>-`, matching the diagram number. The number is part of the identity: `PDaC-6` is referred to by number in prose and in captions.
 
 Each embedded figure carries a caption naming the question it answers, its non-normative status, and the chapter that is authoritative for its subject.

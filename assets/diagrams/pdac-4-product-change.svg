@@ -26,15 +26,15 @@
 <text x="1070" y="352" font-size="25" class="m" style="fill:#00246b" text-anchor="start">derived effect</text>
 <rect x="20" y="402" width="1610" height="300" rx="28" fill="#fffbf2" stroke="#d98f0e" stroke-width="3" stroke-dasharray="11 7"/>
 <text x="60" y="452" font-size="34" class="b" style="fill:#00246b" text-anchor="start">Graph diff</text>
-<rect x="150" y="500" width="230" height="96" rx="8" fill="#d98f0e" stroke="#d98f0e" stroke-width="2.6" /><text x="265" y="557" font-size="25" class="mono c" style="fill:#fff">BR-014</text>
+<rect x="150" y="500" width="230" height="96" rx="8" fill="#b54708" stroke="#b54708" stroke-width="2.6" /><text x="265" y="557" font-size="25" class="mono c" style="fill:#fff">BR-014</text>
 <rect x="189.6" y="614" width="150.8" height="36" rx="6" fill="#00246b"/><text x="265" y="640" font-size="23" class="b c w" >MODIFIED</text>
 <path d="M380 548L539 548" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M556 548L539 539L539 557Z" fill="#00246b"/>
 <text x="466" y="532" font-size="25" class="m" style="fill:#00246b" text-anchor="middle">governs</text>
-<rect x="558" y="500" width="230" height="96" rx="8" fill="#6d28c9" stroke="#6d28c9" stroke-width="2.6" /><text x="673" y="557" font-size="25" class="mono c" style="fill:#fff">UC-003</text>
+<rect x="558" y="500" width="230" height="96" rx="8" fill="#18794e" stroke="#18794e" stroke-width="2.6" /><text x="673" y="557" font-size="25" class="mono c" style="fill:#fff">UC-003</text>
 <rect x="597.6" y="614" width="150.8" height="36" rx="18" fill="#fff6e2" stroke="#d98f0e" stroke-width="2.4" stroke-dasharray="7 4"/><text x="673" y="640" font-size="23" class="b c" >AFFECTED</text>
 <path d="M788 548L947 548" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M964 548L947 539L947 557Z" fill="#00246b"/>
 <text x="872" y="532" font-size="25" class="m" style="fill:#00246b" text-anchor="middle">appears in</text>
-<rect x="966" y="500" width="230" height="96" rx="8" fill="#1440c8" stroke="#1440c8" stroke-width="2.6" /><text x="1081" y="557" font-size="25" class="mono c" style="fill:#fff">JRN-002</text>
+<rect x="966" y="500" width="230" height="96" rx="8" fill="#6941c6" stroke="#6941c6" stroke-width="2.6" /><text x="1081" y="557" font-size="25" class="mono c" style="fill:#fff">JRN-002</text>
 <rect x="1005.6" y="614" width="150.8" height="36" rx="18" fill="#fff6e2" stroke="#d98f0e" stroke-width="2.4" stroke-dasharray="7 4"/><text x="1081" y="640" font-size="23" class="b c" >AFFECTED</text>
 <rect x="1360" y="500" width="230" height="96" rx="8" fill="#00246b" stroke="#00246b" stroke-width="2.6" /><text x="1475" y="557" font-size="25" class="b c" style="fill:#fff">SDD spec</text>
 <rect x="1421.5" y="614" width="107" height="36" fill="#fff6e2" stroke="#d98f0e" stroke-width="2.4"/><rect x="1421.5" y="614" width="9" height="36" fill="#d98f0e"/><text x="1479" y="640" font-size="23" class="b c" >STALE</text>

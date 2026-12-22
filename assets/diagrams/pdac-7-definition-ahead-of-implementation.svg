@@ -5,7 +5,7 @@
 <circle cx="320" cy="92" r="14" fill="#00246b"/><path d="M320 92H1604" stroke="#00246b" stroke-width="8"/><path d="M1630 92l-36 -17v34z" fill="#00246b"/>
 <path d="M470 77v30" stroke="#00246b" stroke-width="4"/><text x="470" y="62" font-size="27" class="m" style="fill:#00246b" text-anchor="middle">accepted intent</text>
 <path d="M1430 77v30" stroke="#00246b" stroke-width="4"/><text x="1430" y="62" font-size="27" class="m" style="fill:#00246b" text-anchor="middle">definition evolves</text>
-<text x="20" y="502" font-size="34" class="b" style="fill:#1440c8" text-anchor="start">Software delivery</text>
+<text x="20" y="502" font-size="34" class="b" style="fill:#00246b" text-anchor="start">Software delivery</text>
 <circle cx="440" cy="492" r="14" fill="#00246b"/><path d="M440 492H1214" stroke="#00246b" stroke-width="8"/><path d="M1240 492l-36 -17v34z" fill="#00246b"/>
 <path d="M620 477v30" stroke="#00246b" stroke-width="4"/><text x="620" y="540" font-size="27" class="m" style="fill:#00246b" text-anchor="middle">delivery work</text>
 <path d="M890 477v30" stroke="#00246b" stroke-width="4"/><text x="890" y="540" font-size="27" class="m" style="fill:#00246b" text-anchor="middle">implementation</text>

@@ -3,20 +3,20 @@
 <rect width="1000" height="600" fill="#fefefe"/>
 <text x="500" y="62" text-anchor="middle" font-size="43"><tspan class="b" style="fill:#00246b">A defined product</tspan><tspan class="m" style="fill:#7b8496"> over a queue of tickets.</tspan></text>
 <rect x="20" y="100" width="620" height="480" rx="28" fill="#f3f6fd" stroke="#c9d5f2" stroke-width="3" /><rect x="664" y="100" width="316" height="480" rx="28" fill="#f6f7f9" stroke="#c5cad4" stroke-width="3" /><circle cx="330" cy="100" r="29" fill="#fefefe"/><circle cx="330" cy="100" r="23" fill="#22734c"/><path d="M319.65 100l7.590000000000001 8.28l13.799999999999999 -16.099999999999998" fill="none" stroke="#fff" stroke-width="5.52"/><circle cx="652" cy="340" r="32" fill="#fff" stroke="#00246b" stroke-width="3"/><text x="652" y="350" font-size="31" class="b" style="fill:#00246b" text-anchor="middle">vs</text>
-<rect x="60" y="150" width="210" height="50" rx="8" fill="#22734c" stroke="#22734c" stroke-width="2.6" /><text x="165" y="184" font-size="27" class="mono c" style="fill:#fff">ACT-</text>
+<rect x="60" y="150" width="210" height="50" rx="8" fill="#2359b5" stroke="#2359b5" stroke-width="2.6" /><text x="165" y="184" font-size="27" class="mono c" style="fill:#fff">ACT-</text>
 <text x="165" y="234" font-size="30" class="m" style="fill:#00246b" text-anchor="middle">Customer</text>
 <path d="M270 175L369 175" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M386 175L369 166L369 184Z" fill="#00246b"/>
-<rect x="390" y="150" width="210" height="50" rx="8" fill="#1440c8" stroke="#1440c8" stroke-width="2.6" /><text x="495" y="184" font-size="27" class="mono c" style="fill:#fff">JRN-</text>
+<rect x="390" y="150" width="210" height="50" rx="8" fill="#6941c6" stroke="#6941c6" stroke-width="2.6" /><text x="495" y="184" font-size="27" class="mono c" style="fill:#fff">JRN-</text>
 <text x="495" y="234" font-size="30" class="m" style="fill:#00246b" text-anchor="middle">Get money back</text>
 <path d="M495,252L495,301" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M495,316L504 299L486 299Z" fill="#00246b"/>
-<rect x="390" y="320" width="210" height="50" rx="8" fill="#6d28c9" stroke="#6d28c9" stroke-width="2.6" /><text x="495" y="354" font-size="27" class="mono c" style="fill:#fff">UC-</text>
+<rect x="390" y="320" width="210" height="50" rx="8" fill="#18794e" stroke="#18794e" stroke-width="2.6" /><text x="495" y="354" font-size="27" class="mono c" style="fill:#fff">UC-</text>
 <text x="495" y="404" font-size="30" class="m" style="fill:#00246b" text-anchor="middle">Request a refund</text>
 <path d="M390,345L289,345" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M274,345L291 354L291 336Z" fill="#00246b"/>
-<rect x="60" y="320" width="210" height="50" rx="8" fill="#d98f0e" stroke="#d98f0e" stroke-width="2.6" /><text x="165" y="354" font-size="27" class="mono c" style="fill:#fff">BR-</text>
+<rect x="60" y="320" width="210" height="50" rx="8" fill="#b54708" stroke="#b54708" stroke-width="2.6" /><text x="165" y="354" font-size="27" class="mono c" style="fill:#fff">BR-</text>
 <text x="165" y="404" font-size="30" class="m" style="fill:#00246b" text-anchor="middle">Refund window</text>
 <path d="M165,424L165,467" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M165,482L174 465L156 465Z" fill="#00246b"/>
 <path d="M495,424L495 446Q495 460 481 460L168.5 460Q165 460 165 463.5L165,467" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M165,482L174 465L156 465Z" fill="#00246b"/>
-<rect x="60" y="486" width="210" height="50" rx="8" fill="#0f766e" stroke="#0f766e" stroke-width="2.6" /><text x="165" y="520" font-size="27" class="mono c" style="fill:#fff">SB-</text>
+<rect x="60" y="486" width="210" height="50" rx="8" fill="#466c10" stroke="#466c10" stroke-width="2.6" /><text x="165" y="520" font-size="27" class="mono c" style="fill:#fff">SB-</text>
 
 <text x="292" y="522" font-size="30" class="m" style="fill:#00246b" text-anchor="start">Refund on the last day</text>
 <rect x="694" y="128" width="256" height="70" rx="8" fill="#fff" stroke="#c5cad4" stroke-width="3"/>

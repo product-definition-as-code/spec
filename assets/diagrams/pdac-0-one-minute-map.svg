@@ -6,8 +6,8 @@
 <g transform="translate(82 98) scale(1)" fill="#22734c"><circle cx="0" cy="-20" r="15"/><path d="M-29 26a29 26 0 0 1 58 0z"/></g>
 <text x="130" y="88" font-size="36" class="b" style="fill:#22734c" text-anchor="start">Product thinking</text>
 <text x="130" y="122" font-size="25" class="m" style="fill:#00246b" text-anchor="start">what the product means</text>
-<path d="M1020 82l-18 18l18 18M1062 82l18 18l-18 18M1048 74l-14 52" stroke="#1440c8" stroke-width="5" fill="none"/>
-<text x="1104" y="88" font-size="36" class="b" style="fill:#1440c8" text-anchor="start">Software delivery</text>
+<path d="M1020 82l-18 18l18 18M1062 82l18 18l-18 18M1048 74l-14 52" stroke="#00246b" stroke-width="5" fill="none"/>
+<text x="1104" y="88" font-size="36" class="b" style="fill:#00246b" text-anchor="start">Software delivery</text>
 <text x="1104" y="122" font-size="25" class="m" style="fill:#00246b" text-anchor="start">how the product is built</text>
 <g><rect x="80" y="195" width="540" height="170" rx="8" fill="#fff" stroke="#00246b" stroke-width="2.6"/><path d="M80 257V203a8 8 0 0 1 8-8H612a8 8 0 0 1 8 8V257Z" fill="#00246b"/><text x="350" y="237.52" font-size="32" class="b c w" >Accepted product definition</text><text x="350" y="319" font-size="27" class="m c" >versioned · related · reviewable</text></g>
 <path d="M620 280L991 280" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M1008 280L991 271L991 289Z" fill="#00246b"/>
