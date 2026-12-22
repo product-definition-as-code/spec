@@ -2,7 +2,7 @@
 
 The relationships are the methodology: they connect intent (actors), behaviour (journeys, use cases), knowledge (rules, terms, contexts) and obligations (requirements), and they carry traceability through Product Changes.
 
-![Impact analysis over a small graph neighbourhood, before and after a change. Before: BR-REFUND-001 connects to UC-REFUND-002, which is cited by an SDD spec and appears in JRN-CUSTOMER-001, which involves ACT-CUSTOMER-001. After: modifying BR-REFUND-001 walks the relationships to reach the affected product artifacts and the affected citations, each drawn with a dashed amber border labelled affected or stale. The closing line reads: PDaC detects impact, consumers decide what to do.](../assets/diagrams/pdac-6-impact-analysis.png)
+![Impact analysis over a small graph neighbourhood, before and after a change. Before: BR-REFUND-001 is cited by an SDD spec and governs UC-REFUND-002, which appears in JRN-CUSTOMER-001, which involves ACT-CUSTOMER-001. After: modifying BR-REFUND-001 reaches the artifact one hop away, UC-REFUND-002, and the citation of the changed rule in the SDD spec, each drawn with a dashed amber border labelled affected or stale. JRN-CUSTOMER-001 and ACT-CUSTOMER-001 are drawn outside that border, labelled not reached: more than one hop away. The closing line reads: PDaC detects impact, consumers decide what to do.](../assets/diagrams/pdac-6-impact-analysis.png)
 
 _Figure PDaC-6 - what happens when one part of the product changes? Non-normative: the arrows are readable prose and some point in the derived direction. The canonical vocabulary below is authoritative._
 
