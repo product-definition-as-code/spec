@@ -4,7 +4,7 @@ All notable changes to the Product Definition as Code specification are document
 
 ## [Unreleased]
 
-- Non-normative diagram corrections; no normative text changes. PDaC-2 now shows all eleven artifact kinds by adding the Domain Lifecycle. PDaC-5 labels the arrow from the SDD specification to the implementation "implemented by". In PDaC-6 the stale citation now cites the artifact that changed, and a blast radius note says that reach depends on the chosen depth. The figures' text alternatives match.
+- Non-normative diagram corrections; no normative text changes. PDaC-2 now shows all eleven artifact kinds by adding the Domain Lifecycle. PDaC-5 labels the arrow from the SDD specification to the implementation "implemented by". PDaC-6 is redrawn as a blast radius: reach depends on the chosen direction and depth, affected artifacts and stale citations are marked separately, and the stale citation cites the artifact that changed. The figures' text alternatives match.
 
 ## [0.5.0] - 2026-12-20
 
