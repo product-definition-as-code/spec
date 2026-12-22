@@ -40,7 +40,7 @@
 <rect x="692" y="270" width="98" height="40" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="2.6" /><text x="741" y="299" font-size="22" class="mono c" style="fill:#b91c1c">QR-</text>
 <rect x="588" y="316" width="98" height="40" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="2.6" /><text x="637" y="345" font-size="22" class="mono c" style="fill:#b91c1c">CON-</text>
 <rect x="692" y="316" width="98" height="40" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2.6" /><text x="741" y="345" font-size="22" class="mono c" style="fill:#0f766e">SB-</text>
-<rect x="640" y="362" width="98" height="40" rx="8" fill="#fff" stroke="#c2410c" stroke-width="2.6" /><text x="689" y="391" font-size="22" class="mono c" style="fill:#c2410c">LC-</text>
+<rect x="640" y="362" width="98" height="40" rx="8" fill="#fff" stroke="#8a2fb0" stroke-width="2.6" /><text x="689" y="391" font-size="22" class="mono c" style="fill:#8a2fb0">LC-</text>
 <rect x="872" y="150" width="188" height="64" rx="8" fill="#d98f0e" stroke="#d98f0e" stroke-width="2.6" /><text x="966" y="191" font-size="25" class="mono c" style="fill:#fff">BR-014</text>
 <path d="M910,214L910,295" fill="none" stroke="#00246b" stroke-width="3.2" /><path d="M910,310L919 293L901 293Z" fill="#00246b"/>
 <text x="928" y="270" font-size="25" class="m" style="fill:#00246b" text-anchor="start">applies to</text>
