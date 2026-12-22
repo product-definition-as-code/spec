@@ -2,6 +2,10 @@
 
 All notable changes to the Product Definition as Code specification are documented here. The specification is versioned with semantic versioning, independently of any implementation.
 
+## [Unreleased]
+
+- Non-normative diagram corrections; no normative text changes. PDaC-2 now shows all eleven artifact kinds by adding the Domain Lifecycle. PDaC-5 labels the arrow from the SDD specification to the implementation "implemented by". PDaC-6 is redrawn as a blast radius: reach depends on the chosen direction and depth, affected artifacts and stale citations are marked separately, and the stale citation cites the artifact that changed. The figures' text alternatives match.
+
 ## [0.5.0] - 2026-12-20
 
 Serves 0.5.0/v1alpha2; no schema change. There is no 0.4.0: the number stays with the concluded formal-verification research, which released nothing. ProductShape `@prodshape/cli@0.27.0` passes all 156 cases. See the [release record](docs/releases/v0.5.0.md).
